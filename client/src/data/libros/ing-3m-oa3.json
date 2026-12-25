@@ -4,256 +4,481 @@
   "curso": "3.º Medio",
   "asignatura": "Inglés",
   "capituloEtiqueta": "OA 3 · Módulo 1 · Reading & Global Perspectives",
-  "fuenteMineduc": "Referencia curricular: manual escolar de Inglés 3.º y 4.º Medio (Mineduc / Santillana), guías docentes y temario oficial de exámenes libres. Redacción, ejemplos y actividades de elaboración propia.",
+  "fuenteMineduc": "Referencia: Student's Book Inglés 3.º medio (MINEDUC, 2026), págs. 21 a 33, y temario oficial de exámenes libres. Redacción, textos y ejemplos propios.",
   "paginas": [
     {
       "numero": 1,
-      "tituloCorto": "Portada de la guía",
-      "subtituloIndice": "Portada",
-      "textoVoz": "Portada de la guía. Analizar vocabulario específico, estructuras gramaticales clave y redactar resúmenes claros que comuniquen una postura fundamentada..",
+      "tituloCorto": "Should I believe this?",
+      "subtituloIndice": "Leer medios en inglés",
+      "textoVoz": "En esta guía aprenderás a evaluar información, resumir y expresar una postura.",
       "bloques": [
         {
           "tipo": "apertura",
-          "numeroCapitulo": "3",
+          "numeroCapitulo": "2",
           "etiquetaUnidad": "Módulo 1 · Reading & Global Perspectives · OA 3",
           "titulo": "Critical Reading and Summarizing"
         },
         {
-          "tipo": "parrafo",
-          "texto": "Leer con mirada crítica en inglés consiste en preguntarte quién escribe, con qué propósito y qué evidencia respalda su opinión. Esto resulta indispensable al revisar noticias sobre inteligencia artificial, empleo juvenil o medio ambiente."
+          "tipo": "bajada",
+          "texto": "«Doctors HATE this trick!». El título grita. Pero no dice qué doctores, qué truco ni quién lo comprobó."
         },
         {
-          "tipo": "parrafo",
-          "texto": "En esta guía aprenderás a distinguir hechos de opiniones, reconocer estructuras como la voz pasiva y los modales de recomendación, y sintetizar un artículo sin copiar frases completas."
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "La idea principal reúne detalles",
+            "Los conectores muestran relaciones"
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Distinguir fact y opinion",
+            "Reconocer la voz pasiva",
+            "Escribir un summary",
+            "Responder con una postura crítica"
+          ]
         },
         {
           "tipo": "recuadro",
-          "titulo": "Meta de aprendizaje",
+          "titulo": "Media literacy",
           "parrafos": [
-            "Analizarás un artículo breve en inglés, identificarás su audiencia y propósito, y construirás un resumen propio con postura argumentada."
+            "Es la capacidad de **comprender y evaluar** la información de los medios."
           ]
         }
       ]
     },
     {
       "numero": 2,
-      "tituloCorto": "Hechos, opiniones y propósito",
-      "subtituloIndice": "Concepto",
-      "textoVoz": "Hechos, opiniones y propósito. Módulo 1 · Reading & Global Perspectives.",
+      "tituloCorto": "Fact or opinion?",
+      "subtituloIndice": "¿Se puede comprobar?",
+      "textoVoz": "Un hecho se verifica; una opinión se justifica.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Hechos, opiniones y propósito"
-        },
-        {
-          "tipo": "subtitulo_h3",
-          "texto": "Cómo detectar la intención del texto"
-        },
-        {
-          "tipo": "parrafo",
-          "texto": "Un hecho (fact) puede comprobarse con datos o registros: 'Solar panels generated 18% of local electricity in 2024'. Una opinión (opinion) expresa una valoración o juicio: 'Cities should invest faster in clean transport'."
-        },
-        {
-          "tipo": "parrafo",
-          "texto": "Identificar el público objetivo (audience) y el propósito (to inform, to persuade, to compare) te ayuda a evaluar cuán neutral o persuasivo es el artículo."
-        },
-        {
-          "tipo": "subtitulo_h3",
-          "texto": "Marcadores lingüísticos frecuentes"
+          "texto": "Señales"
         },
         {
           "tipo": "tabla",
           "columnas": [
-            "Recurso",
-            "Señales en inglés",
-            "Efecto comunicativo"
+            "Fact",
+            "Opinion"
           ],
           "filas": [
             [
-              "Voz pasiva",
-              "is produced / was designed / are recycled",
-              "Enfoca la atención en el proceso más que en la persona"
+              "The school has 300 students.",
+              "The school is too big."
             ],
             [
-              "Verbos modales",
-              "should / must / ought to / might",
-              "Expresa recomendación, obligación o posibilidad"
+              "The film was made in Chile.",
+              "It is the best Chilean film."
             ],
             [
-              "Expresiones de postura",
-              "In my view / Evidence suggests / Critics argue",
-              "Presenta y contrasta puntos de vista"
+              "The survey was done in May.",
+              "People should read it."
             ]
           ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Algunas palabras anuncian una opinión: **I think, in my view, should, best, worst, too**. Pero no siempre aparecen. Pregúntate: «can I check this?»"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Caso 1 · Mixed sentence",
+          "enunciado": "«The boring museum opened in 1998».",
+          "pasos": [
+            "Fact: it opened in 1998.",
+            "Opinion: it is boring.",
+            "Una misma oración puede contener **ambas**."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Un hecho siempre es verdadero?",
+          "respuesta": "Una afirmación puede presentarse como hecho y ser falsa. Por eso hay que verificarla."
         }
       ]
     },
     {
       "numero": 3,
-      "tituloCorto": "Artículo breve: Screen Time or Smart Time?",
-      "subtituloIndice": "Concepto",
-      "textoVoz": "Artículo breve: Screen Time or Smart Time?. Módulo 1 · Reading & Global Perspectives.",
+      "tituloCorto": "How sure are we?",
+      "subtituloIndice": "Modales y certeza",
+      "textoVoz": "Los modales muestran cuánta seguridad tiene quien escribe.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Artículo breve: Screen Time or Smart Time?"
+          "texto": "De más a menos seguridad"
         },
         {
-          "tipo": "recuadro",
-          "titulo": "Article Excerpt",
-          "parrafos": [
-            "Digital platforms are used daily by teenagers to study languages, edit videos and coordinate school projects. However, sleep researchers warn that late-night notifications interrupt deep rest and lower concentration the next morning. Several schools in Uruguay and Canada introduced phone-free study blocks during class hours. In my view, banning devices completely is unrealistic; instead, students should be taught clear habits to balance online research with offline focus."
+          "tipo": "tabla",
+          "columnas": [
+            "Expresión",
+            "Certeza",
+            "Ejemplo"
+          ],
+          "filas": [
+            [
+              "is / will",
+              "Alta",
+              "It is false."
+            ],
+            [
+              "must",
+              "Deducción fuerte",
+              "It must be false."
+            ],
+            [
+              "could / may / might",
+              "Posibilidad",
+              "It might be false."
+            ]
           ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los textos responsables evitan afirmar de más. «Screens **may** affect sleep» es más prudente que «Screens **destroy** sleep»."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Caso 2 · The missing dog",
+          "enunciado": "«The door is open and the dog isn't here».",
+          "pasos": [
+            "«It **must** be outside»: hay una pista fuerte.",
+            "«It **might** be in the park»: es solo una posibilidad."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Qué ocurre si cambias «might» por «will»?",
+          "respuesta": "La posibilidad se convierte en certeza. El sentido cambia mucho."
         }
       ]
     },
     {
       "numero": 4,
-      "tituloCorto": "Cómo elaborar un resumen paso a paso",
-      "subtituloIndice": "Ejemplo",
-      "textoVoz": "Cómo elaborar un resumen paso a paso. Módulo 1 · Reading & Global Perspectives.",
+      "tituloCorto": "Passive voice",
+      "subtituloIndice": "Foco en lo que ocurrió",
+      "textoVoz": "La pasiva destaca la acción o quien la recibe.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Cómo elaborar un resumen paso a paso"
+          "texto": "Be + past participle"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Tiempo",
+            "Active",
+            "Passive"
+          ],
+          "filas": [
+            [
+              "Present",
+              "People share news.",
+              "News is shared."
+            ],
+            [
+              "Past",
+              "They removed the photo.",
+              "The photo was removed."
+            ],
+            [
+              "Plural",
+              "They removed the photos.",
+              "The photos were removed."
+            ]
+          ]
         },
         {
           "tipo": "ejemplo",
-          "kicker": "Del artículo al resumen crítico",
-          "enunciado": "Resume el fragmento Screen Time or Smart Time? en tres oraciones manteniendo objetividad y agregando tu postura.",
+          "kicker": "Caso 3 · Step by step",
+          "enunciado": "Activa: «A student wrote the article».",
           "pasos": [
-            "Paso 1: Señala el tema y el beneficio inicial (Teens rely on digital tools for learning and creative tasks).",
-            "Paso 2: Incorpora el problema respaldado por evidencia (Yet late-night alerts harm sleep quality and focus).",
-            "Paso 3: Sintetiza la solución propuesta (Rather than total bans, balanced digital habits are recommended).",
-            "Paso 4: Suma una postura personal breve con conector (From my perspective, phone-free study blocks help because they reduce distractions).",
-            "Conclusión: Un resumen fiel, breve, parafraseado y con postura propia bien fundamentada."
+            "Objeto: the article.",
+            "Verbo en pasado: was written.",
+            "Pasiva: «The article **was written** by a student»."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Se usa «by» para indicar quién hizo la acción, solo si importa. «My bike **was stolen**» no lo necesita: no se sabe quién fue."
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Una pregunta crítica",
+          "parrafos": [
+            "«Mistakes were made». ¿Quién cometió los errores? A veces, la pasiva **oculta al responsable**."
           ]
         }
       ]
     },
     {
       "numero": 5,
-      "tituloCorto": "Estructuras útiles para argumentar",
-      "subtituloIndice": "Concepto",
-      "textoVoz": "Estructuras útiles para argumentar. Módulo 1 · Reading & Global Perspectives.",
+      "tituloCorto": "Spot fake news",
+      "subtituloIndice": "Verificar en cinco pasos",
+      "textoVoz": "Una noticia confiable permite saber de dónde viene la información.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Estructuras útiles para argumentar"
-        },
-        {
-          "tipo": "subtitulo_h3",
-          "texto": "Fórmulas breves para construir postura crítica"
+          "texto": "A checklist"
         },
         {
           "tipo": "lista_numerada",
           "items": [
-            "To introduce the topic: The article examines how...",
-            "To report evidence: According to researchers, ...",
-            "To contrast views: On the one hand..., on the other hand...",
-            "To state your stance: I agree with... because... / I partly disagree since..."
+            "**Source:** who published it?",
+            "**Author:** is there a name?",
+            "**Date:** is it recent?",
+            "**Evidence:** are there data or quotes?",
+            "**Other sources:** who else reports it?"
           ]
         },
         {
-          "tipo": "alerta",
-          "titulo": "Regla de oro del resumen",
-          "parrafos": [
-            "Un buen resumen tiene aproximadamente un tercio de la extensión del original, conserva las ideas clave y usa tus propias palabras."
+          "tipo": "ejemplo",
+          "kicker": "Caso 4 · «Chocolate cures colds!»",
+          "enunciado": "No author. No date.",
+          "pasos": [
+            "«Scientists say», pero no indica cuáles.",
+            "Ningún medio confiable lo informa.",
+            "Conclusión: **do not share it**."
           ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Biases"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "**Confirmation bias** es creer con más facilidad lo que coincide con nuestras ideas. Para compensarlo, busca también una fuente que piense distinto."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué una noticia falsa se comparte tan rápido?",
+          "respuesta": "Porque suele provocar sorpresa, miedo o rabia, y muchas personas reaccionan antes de verificar."
         }
       ]
     },
     {
       "numero": 6,
-      "tituloCorto": "Equilibrio de un buen resumen crítico",
-      "subtituloIndice": "Concepto",
-      "textoVoz": "Equilibrio de un buen resumen crítico. Módulo 1 · Reading & Global Perspectives.",
+      "tituloCorto": "Reading adverts",
+      "subtituloIndice": "Persuadir sin decirlo",
+      "textoVoz": "Un aviso combina imágenes y palabras para influir en una decisión.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Equilibrio de un buen resumen crítico"
+          "texto": "Common techniques"
         },
         {
-          "tipo": "figura",
-          "figura": {
-            "tipo": "barras_comparacion",
-            "rotulo": "Distribución recomendada en una respuesta crítica breve",
-            "pie": "Representación proporcional en escala de 10 unidades.",
-            "totalPartes": 10,
-            "barras": [
-              {
-                "etiqueta": "Síntesis del artículo",
-                "pintadas": 4,
-                "color": "primario"
-              },
-              {
-                "etiqueta": "Postura personal clara",
-                "pintadas": 3,
-                "color": "naranja"
-              },
-              {
-                "etiqueta": "Razón o ejemplo propio",
-                "pintadas": 3,
-                "color": "primario"
-              }
+          "tipo": "tabla",
+          "columnas": [
+            "Técnica",
+            "Ejemplo"
+          ],
+          "filas": [
+            [
+              "Famous person",
+              "A singer uses the product"
+            ],
+            [
+              "Emotion",
+              "A happy family at dinner"
+            ],
+            [
+              "Urgency",
+              "Only today!"
+            ],
+            [
+              "Everyone does it",
+              "Join millions of users"
             ]
-          }
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Caso 5 · Perfect skin",
+          "enunciado": "Image: a model with perfect skin.",
+          "pasos": [
+            "Text: «Be the real you».",
+            "Mensaje implícito: tu piel actual no basta.",
+            "Pregunta crítica: **was the photo edited?**"
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Pregunta también quién **no aparece**. La falta de edades, cuerpos o culturas diversas transmite una idea de lo «normal»."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Todo aviso engaña?",
+          "respuesta": "No. También hay campañas que informan o sensibilizan. En ambos casos hay que mirar quién habla y qué busca."
         }
       ]
     },
     {
       "numero": 7,
-      "tituloCorto": "Práctica de análisis crítico",
-      "subtituloIndice": "Practica",
-      "textoVoz": "Práctica de análisis crítico. Módulo 1 · Reading & Global Perspectives.",
+      "tituloCorto": "Write a summary",
+      "subtituloIndice": "Menos palabras, misma idea",
+      "textoVoz": "Un summary conserva lo esencial con palabras propias.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Práctica de análisis crítico"
+          "texto": "Cuatro pasos"
         },
         {
-          "tipo": "subtitulo_h3",
-          "texto": "Ejercita tu lectura crítica"
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "De un texto a un resumen",
+            "pie": "No agregues tu opinión en el resumen.",
+            "pasos": [
+              {
+                "etiqueta": "Read",
+                "expresion": "Comprende el texto",
+                "detalle": "What is it about?"
+              },
+              {
+                "etiqueta": "Select",
+                "expresion": "Elige lo esencial",
+                "detalle": "Main idea + key points"
+              },
+              {
+                "etiqueta": "Rewrite",
+                "expresion": "Usa tus palabras",
+                "detalle": "Cambia estructura y vocabulario"
+              },
+              {
+                "etiqueta": "Check",
+                "expresion": "Compara",
+                "detalle": "Same meaning?"
+              }
+            ]
+          }
         },
         {
-          "tipo": "pausa_reflexiva",
-          "pregunta": "Desafío 1: Identifica una oración en voz pasiva dentro del texto Screen Time or Smart Time? y explica qué proceso destaca.",
-          "respuesta": "Orientación: Busca la estructura 'are + participio pasado' o 'should be + participio'."
+          "tipo": "ejemplo",
+          "kicker": "Caso 6 · Memes",
+          "enunciado": "Original: «Many students learn about the news from memes. They are fun, but they often leave out important facts».",
+          "pasos": [
+            "Idea 1: students get news from memes.",
+            "Idea 2: memes are incomplete.",
+            "Summary: «Memes inform many students, **although** they give incomplete information»."
+          ]
         },
         {
-          "tipo": "pausa_reflexiva",
-          "pregunta": "Desafío 2: Clasifica como Fact u Opinion: 'Banning devices completely is unrealistic.' Justifica en una línea.",
-          "respuesta": "Orientación: Fíjate en la frase introductoria 'In my view'."
-        },
-        {
-          "tipo": "pausa_reflexiva",
-          "pregunta": "Desafío 3: Redacta en inglés una oración de postura personal usando 'should' y 'because' sobre el uso del celular en horarios de estudio.",
-          "respuesta": "Orientación: Sigue el modelo: Students should ... because ..."
+          "tipo": "alerta",
+          "titulo": "Copiar no es resumir",
+          "parrafos": [
+            "Tampoco basta con cambiar una palabra. Cierra el texto y escribe lo que entendiste."
+          ]
         }
       ]
     },
     {
       "numero": 8,
-      "tituloCorto": "Cierre y vocabulario clave",
-      "subtituloIndice": "Cierre",
-      "textoVoz": "Cierre y vocabulario clave. Módulo 1 · Reading & Global Perspectives.",
+      "tituloCorto": "Your critical response",
+      "subtituloIndice": "Tomar una postura",
+      "textoVoz": "Una respuesta crítica presenta una postura y la apoya.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Cierre y vocabulario clave"
+          "texto": "Useful phrases"
         },
         {
-          "tipo": "subtitulo_h3",
-          "texto": "Términos clave"
+          "tipo": "tabla",
+          "columnas": [
+            "Función",
+            "Frase"
+          ],
+          "filas": [
+            [
+              "Opinar",
+              "In my view, … / I believe that …"
+            ],
+            [
+              "Acordar en parte",
+              "I partly agree because …"
+            ],
+            [
+              "Discrepar",
+              "I see it differently, since …"
+            ],
+            [
+              "Dar evidencia",
+              "The text says that …"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Caso 7 · Homework",
+          "enunciado": "Text: «Homework should disappear».",
+          "pasos": [
+            "Stance: «I partly agree».",
+            "Reason: «Too much homework affects sleep».",
+            "Limit: «**However**, short practice can help us learn».",
+            "La respuesta tiene **postura, razón y matiz**."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Critica las ideas, no a las personas. «The article has no data» ayuda a discutir. «The writer is silly», no."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Cuál es la diferencia entre summary y critical response?",
+          "respuesta": "El summary dice lo que plantea el autor. La respuesta crítica dice qué piensas tú y por qué."
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Errores frecuentes y síntesis",
+      "subtituloIndice": "Lo esencial antes de practicar",
+      "textoVoz": "Revisa las confusiones comunes y las ideas que debes dominar.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Confusiones comunes"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Error",
+            "Corrección"
+          ],
+          "filas": [
+            [
+              "Un título en mayúsculas es importante",
+              "Busca llamar la atención"
+            ],
+            [
+              "Was + adjetivo es pasiva",
+              "Se necesita un participio"
+            ],
+            [
+              "Might = seguro",
+              "Might = posible"
+            ],
+            [
+              "El resumen incluye mi opinión",
+              "La opinión va aparte"
+            ],
+            [
+              "Una celebridad prueba la calidad",
+              "Solo busca persuadir"
+            ]
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Cinco ideas para recordar"
         },
         {
           "tipo": "lista_numerada",
           "items": [
-            "Summary: síntesis breve que conserva solo lo esencial del texto fuente.",
-            "Passive voice: estructura centrada en la acción recibida (are used, should be taught).",
-            "Modal verb: verbo auxiliar que matiza recomendación o posibilidad (should, might).",
-            "Audience: grupo de lectores al que se dirige el texto.",
-            "Critical stance: posición personal fundamentada en evidencia y razones."
+            "Un hecho se comprueba.",
+            "Los modales expresan certeza.",
+            "La pasiva usa be y participio.",
+            "Verifica autor, fecha y evidencia.",
+            "Resume primero, opina después."
           ]
         }
       ]

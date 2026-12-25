@@ -4,13 +4,13 @@
   "curso": "3.º Medio",
   "asignatura": "Inglés",
   "capituloEtiqueta": "OA 1 · Módulo 1 · Reading & Global Perspectives",
-  "fuenteMineduc": "Referencia curricular: manual escolar de Inglés 3.º y 4.º Medio (Mineduc / Santillana), guías docentes y temario oficial de exámenes libres. Redacción, ejemplos y actividades de elaboración propia.",
+  "fuenteMineduc": "Referencia: Student's Book Inglés 3.º medio (MINEDUC, 2026), págs. 7 a 19, 36 y 37, y temario oficial de exámenes libres. Redacción, textos y ejemplos propios.",
   "paginas": [
     {
       "numero": 1,
-      "tituloCorto": "Portada de la guía",
-      "subtituloIndice": "Portada",
-      "textoVoz": "Portada de la guía. Identificar ideas centrales, detalles relevantes y conectores en artículos, perfiles y reseñas breves en inglés..",
+      "tituloCorto": "What is it really about?",
+      "subtituloIndice": "Encontrar la idea central",
+      "textoVoz": "En esta guía aprenderás a reconocer la idea principal de textos en inglés y a compararlos.",
       "bloques": [
         {
           "tipo": "apertura",
@@ -19,277 +19,479 @@
           "titulo": "Central Ideas Across Cultures"
         },
         {
-          "tipo": "parrafo",
-          "texto": "Leer en inglés en 3.º Medio significa mucho más que traducir palabra por palabra: implica captar el mensaje central de un artículo sobre tecnología, música, voluntariado o vida urbana y compararlo con nuestra propia realidad en Chile."
+          "tipo": "bajada",
+          "texto": "Una persona te cuenta una historia durante cinco minutos. Después alguien pregunta: «¿De qué hablaba?». Tu respuesta corta es la idea principal."
         },
         {
-          "tipo": "parrafo",
-          "texto": "En esta guía aprenderás a localizar la tesis principal (main idea), distinguir evidencia clave (supporting details), clasificar datos en organizadores gráficos y reconocer cómo los conectores enlazan argumentos."
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Reconoces palabras parecidas al español",
+            "El título entrega pistas"
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Usar skimming",
+            "Separar idea principal y detalles",
+            "Seguir los conectores",
+            "Comparar textos de dos comunidades"
+          ]
         },
         {
           "tipo": "recuadro",
-          "titulo": "Lo que lograrás",
+          "titulo": "Pregunta guía",
           "parrafos": [
-            "Al terminar, podrás leer un texto informativo en inglés de nivel intermedio, extraer su idea central en una tabla comparativa y completar enunciados con conectores precisos."
+            "**What is the writer saying about the topic?** El tema es una palabra; la idea principal es lo que se dice de él."
           ]
         }
       ]
     },
     {
       "numero": 2,
-      "tituloCorto": "Antes de leer: activar pistas",
-      "subtituloIndice": "Concepto",
-      "textoVoz": "Antes de leer: activar pistas. Módulo 1 · Reading & Global Perspectives.",
+      "tituloCorto": "Skim first",
+      "subtituloIndice": "Una primera mirada",
+      "textoVoz": "Skimming permite anticipar el tema antes de leer con detalle.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Antes de leer: activar pistas"
+          "texto": "Tres pasos en treinta segundos"
         },
         {
-          "tipo": "subtitulo_h3",
-          "texto": "Skimming y Scanning aplicados"
-        },
-        {
-          "tipo": "parrafo",
-          "texto": "Antes de leer cada línea, explora el titular, los subtítulos y las cifras. Esa primera mirada rápida se llama skimming y responde una sola pregunta: ¿de qué trata este texto en general?"
-        },
-        {
-          "tipo": "parrafo",
-          "texto": "Luego aplica scanning cuando buscas un dato puntual, como una fecha, un porcentaje o el nombre de un programa juvenil."
-        },
-        {
-          "tipo": "subtitulo_h3",
-          "texto": "Dos estrategias de lectura veloz"
-        },
-        {
-          "tipo": "tabla",
-          "columnas": [
-            "Estrategia",
-            "Qué buscas",
-            "Dónde mirar primero"
-          ],
-          "filas": [
-            [
-              "Skimming",
-              "Tema global y propósito del autor",
-              "Título, primer párrafo y oración final"
-            ],
-            [
-              "Scanning",
-              "Dato exacto (año, cifra, lugar, nombre)",
-              "Mayúsculas, números y palabras clave"
-            ],
-            [
-              "Context clues",
-              "Sentido aproximado de una palabra nueva",
-              "Oración anterior y posterior al término"
-            ]
+          "tipo": "lista_numerada",
+          "items": [
+            "Lee el **título** y los subtítulos.",
+            "Mira las **imágenes** y las palabras destacadas.",
+            "Lee la **primera oración** de cada párrafo."
           ]
-        }
-      ]
-    },
-    {
-      "numero": 3,
-      "tituloCorto": "Lectura breve: Youth Innovation Hubs",
-      "subtituloIndice": "Concepto",
-      "textoVoz": "Lectura breve: Youth Innovation Hubs. Módulo 1 · Reading & Global Perspectives.",
-      "bloques": [
-        {
-          "tipo": "subtitulo",
-          "texto": "Lectura breve: Youth Innovation Hubs"
-        },
-        {
-          "tipo": "recuadro",
-          "titulo": "Reading Passage",
-          "parrafos": [
-            "Across cities like Melbourne, Helsinki and Valparaíso, high school students are transforming empty public spaces into creative media labs. Although each city faces different budgets, young organizers share a clear goal: giving peers free access to audio studios, coding workshops and bilingual libraries. In Helsinki, municipal libraries lend cameras and musical instruments to teenagers every afternoon. Meanwhile, a youth collective in Valparaíso refurbished an old warehouse into a weekend study hub where students mentor younger neighbors. Consequently, school attendance in nearby neighborhoods has grown steadily over the past three years."
-          ]
-        },
-        {
-          "tipo": "parrafo",
-          "texto": "Observa cómo cada oración cumple un rol: la primera anuncia la idea central (jóvenes creando espacios comunitarios de aprendizaje); las siguientes aportan ejemplos concretos de Helsinki y Valparaíso; la última muestra la consecuencia verificable."
-        }
-      ]
-    },
-    {
-      "numero": 4,
-      "tituloCorto": "Organizar la información leída",
-      "subtituloIndice": "Ejemplo",
-      "textoVoz": "Organizar la información leída. Módulo 1 · Reading & Global Perspectives.",
-      "bloques": [
-        {
-          "tipo": "subtitulo",
-          "texto": "Organizar la información leída"
         },
         {
           "tipo": "ejemplo",
-          "kicker": "Cómo construir un organizador comparativo",
-          "enunciado": "Clasifica los datos del texto Youth Innovation Hubs en una matriz de comparación cultural.",
+          "kicker": "Caso 1 · A quick look",
+          "enunciado": "Title: «Small Hands, Big Changes». Photo: children planting trees.",
           "pasos": [
-            "Paso 1: Identifica la idea central global (young people create free learning hubs in different cities).",
-            "Paso 2: Extrae qué ofrece Helsinki (public libraries lend cameras and instruments).",
-            "Paso 3: Extrae qué hace Valparaíso (a refurbished warehouse for weekend study and peer mentoring).",
-            "Paso 4: Registra el impacto común (higher attendance and stronger community ties).",
-            "Conclusión: La matriz evidencia similitudes (acceso gratuito y liderazgo juvenil) y diferencias (gestión municipal frente a colectivo vecinal)."
+            "Las manos pequeñas pueden ser niños.",
+            "La foto muestra árboles.",
+            "Predicción: niños que ayudan al medioambiente.",
+            "Al leer, **confirma o corrige** tu predicción."
           ]
-        }
-      ]
-    },
-    {
-      "numero": 5,
-      "tituloCorto": "Conectores para unir y contrastar ideas",
-      "subtituloIndice": "Concepto",
-      "textoVoz": "Conectores para unir y contrastar ideas. Módulo 1 · Reading & Global Perspectives.",
-      "bloques": [
-        {
-          "tipo": "subtitulo",
-          "texto": "Conectores para unir y contrastar ideas"
-        },
-        {
-          "tipo": "parrafo",
-          "texto": "Los conectores (linking words) funcionan como señales de tránsito dentro del párrafo: avisan si el autor va a sumar un ejemplo, introducir un contraste o explicar un resultado."
-        },
-        {
-          "tipo": "subtitulo_h3",
-          "texto": "Conectores esenciales de 3.º Medio"
-        },
-        {
-          "tipo": "tabla",
-          "columnas": [
-            "Función",
-            "Conectores en inglés",
-            "Ejemplo breve"
-          ],
-          "filas": [
-            [
-              "Contraste",
-              "Although / However / Meanwhile",
-              "Although funds were limited, the lab opened on time."
-            ],
-            [
-              "Causa",
-              "Because / Since / Due to",
-              "Attendance rose because mentoring was free."
-            ],
-            [
-              "Consecuencia",
-              "Consequently / Therefore / As a result",
-              "The studio stayed open; therefore, more teens joined."
-            ],
-            [
-              "Adición",
-              "Moreover / In addition / Furthermore",
-              "They offer books; moreover, they host coding clubs."
-            ]
-          ]
-        }
-      ]
-    },
-    {
-      "numero": 6,
-      "tituloCorto": "Mapa visual de comprensión",
-      "subtituloIndice": "Concepto",
-      "textoVoz": "Mapa visual de comprensión. Módulo 1 · Reading & Global Perspectives.",
-      "bloques": [
-        {
-          "tipo": "subtitulo",
-          "texto": "Mapa visual de comprensión"
-        },
-        {
-          "tipo": "figura",
-          "figura": {
-            "tipo": "barras_comparacion",
-            "rotulo": "Peso de cada pista al identificar la idea central",
-            "pie": "Representación proporcional en escala de 10 unidades.",
-            "totalPartes": 10,
-            "barras": [
-              {
-                "etiqueta": "Titular y oración inicial",
-                "pintadas": 4,
-                "color": "primario"
-              },
-              {
-                "etiqueta": "Ejemplos repetidos",
-                "pintadas": 3,
-                "color": "naranja"
-              },
-              {
-                "etiqueta": "Conectores de cierre",
-                "pintadas": 3,
-                "color": "primario"
-              }
-            ]
-          }
         },
         {
           "tipo": "alerta",
           "titulo": "Error frecuente",
           "parrafos": [
-            "Evita elegir como idea central un detalle curioso que aparece solo una vez. La idea central cubre todo el artículo."
+            "Detenerte en la primera palabra desconocida. Sigue: quizás la próxima oración la explica."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Una predicción equivocada es un problema?",
+          "respuesta": "No. Te da una pregunta para leer. Lo importante es cambiarla cuando el texto muestra otra cosa."
+        }
+      ]
+    },
+    {
+      "numero": 3,
+      "tituloCorto": "Topic, main idea, details",
+      "subtituloIndice": "Tres niveles",
+      "textoVoz": "El tema nombra, la idea principal afirma y los detalles apoyan.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Del tema a la idea"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Nivel",
+            "Pregunta",
+            "Ejemplo"
+          ],
+          "filas": [
+            [
+              "Topic",
+              "What is it about?",
+              "Volunteering"
+            ],
+            [
+              "Main idea",
+              "What does it say?",
+              "Volunteering builds confidence"
+            ],
+            [
+              "Detail",
+              "How do we know?",
+              "Ana now speaks in public"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Caso 2 · The night library",
+          "enunciado": "«Our library opens until midnight. Workers can study after their shift. Last month, 200 people came. A longer day gives more people a chance to learn».",
+          "pasos": [
+            "Tema: una biblioteca.",
+            "Detalles: horario, trabajadores, 200 personas.",
+            "Idea: **longer hours help more people learn**."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿La idea principal siempre está al comienzo?",
+          "respuesta": "No. En el Caso 2 aparece en la última oración. Otras veces hay que deducirla."
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Follow the connectors",
+      "subtituloIndice": "Señales en el camino",
+      "textoVoz": "Los conectores anuncian qué relación viene.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cuatro direcciones"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Relación",
+            "Conectores",
+            "Ejemplo"
+          ],
+          "filas": [
+            [
+              "Add",
+              "also, in addition",
+              "It is cheap. Also, it is safe."
+            ],
+            [
+              "Contrast",
+              "but, however, although",
+              "It is old, but it works."
+            ],
+            [
+              "Result",
+              "so, therefore, consequently",
+              "It rained, so we left."
+            ],
+            [
+              "Cause",
+              "because, since",
+              "We left because it rained."
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Caso 3 · «So» or «because»?",
+          "enunciado": "«The bus was late, **so** I missed the class».",
+          "pasos": [
+            "«I missed the class **because** the bus was late».",
+            "Ambas cuentan lo mismo.",
+            "Con «so» sigue el resultado; con «because», la causa."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Although no va con but",
+          "parrafos": [
+            "Se dice «Although it was cold, we went» o «It was cold, but we went». No uses los dos juntos."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué ayuda reconocer «however»?",
+          "respuesta": "Porque avisa un cambio. A menudo, la idea más importante aparece después."
+        }
+      ]
+    },
+    {
+      "numero": 5,
+      "tituloCorto": "Then and now",
+      "subtituloIndice": "Historias de cambio",
+      "textoVoz": "Los tiempos verbales muestran qué terminó y qué continúa.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Tres formas útiles"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Forma",
+            "Uso",
+            "Ejemplo"
+          ],
+          "filas": [
+            [
+              "Past simple",
+              "Hecho terminado",
+              "She moved in 2020."
+            ],
+            [
+              "Used to",
+              "Hábito que ya no existe",
+              "She used to live here."
+            ],
+            [
+              "Present simple",
+              "Hábito actual",
+              "She works in Osorno."
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Caso 4 · Diego's challenge",
+          "enunciado": "«Diego used to hide when people asked questions. In 2024, he joined a debate club. Today, he helps new members».",
+          "pasos": [
+            "Antes: se escondía.",
+            "Cambio: entró a un club.",
+            "Ahora: ayuda a otros.",
+            "Idea: **a challenge changed his life**."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Para hablar de una acción que ocurre en este momento se usa el presente continuo: «They **are cleaning** the beach now»."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "«I used to play football». ¿Todavía juega?",
+          "respuesta": "No. «Used to» indica que era un hábito del pasado."
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Kindness and purpose",
+      "subtituloIndice": "Por qué se escribe",
+      "textoVoz": "El propósito explica por qué el autor eligió ese texto y esas palabras.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Reconocer la intención"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Purpose",
+            "Señales"
+          ],
+          "filas": [
+            [
+              "To inform",
+              "Datos, fechas, lugares"
+            ],
+            [
+              "To persuade",
+              "Should, must, razones"
+            ],
+            [
+              "To request",
+              "Could you please…?"
+            ],
+            [
+              "To tell a story",
+              "Personajes y hechos"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Caso 5 · An email",
+          "enunciado": "«Dear Ms Soto, I am writing on behalf of my class. Our bike park is broken. Could you please help us repair it?».",
+          "pasos": [
+            "Destinatario: Ms Soto.",
+            "Problema: el estacionamiento está roto.",
+            "Petición: ayuda para repararlo.",
+            "Propósito: **to request help**."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Pay it forward",
+          "parrafos": [
+            "No es devolver el favor a la misma persona, sino **ayudar a otra**. «Pay back» sí significa devolver."
           ]
         }
       ]
     },
     {
       "numero": 7,
-      "tituloCorto": "Práctica de lectura y conectores",
-      "subtituloIndice": "Practica",
-      "textoVoz": "Práctica de lectura y conectores. Módulo 1 · Reading & Global Perspectives.",
+      "tituloCorto": "Two communities",
+      "subtituloIndice": "Comparar perspectivas",
+      "textoVoz": "Comparar es encontrar semejanzas y diferencias con el mismo criterio.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Práctica de lectura y conectores"
+          "texto": "Words to compare"
         },
         {
-          "tipo": "subtitulo_h3",
-          "texto": "Aplica lo aprendido"
+          "tipo": "tabla",
+          "columnas": [
+            "Función",
+            "Palabras"
+          ],
+          "filas": [
+            [
+              "Semejanza",
+              "both, similarly, like"
+            ],
+            [
+              "Diferencia",
+              "but, while, unlike"
+            ]
+          ]
         },
         {
-          "tipo": "pausa_reflexiva",
-          "pregunta": "Desafío 1: Según el texto Youth Innovation Hubs, ¿cuál es el propósito compartido por los jóvenes de Helsinki y Valparaíso?",
-          "respuesta": "Orientación: Revisa la segunda oración del texto."
+          "tipo": "parrafo",
+          "texto": "**Text A:** «In our town, young musicians rap in Mapudungun to teach the language.» **Text B:** «In our village, elders tell stories to children on Fridays.»"
         },
         {
-          "tipo": "pausa_reflexiva",
-          "pregunta": "Desafío 2: Completa la oración con el conector adecuado (Although / Consequently / Because): '____ the warehouse was old, students repaired it together.'",
-          "respuesta": "Orientación: Observa que hay una relación de contraste entre las dos ideas."
+          "tipo": "tabla",
+          "columnas": [
+            "Criterio",
+            "Text A",
+            "Text B"
+          ],
+          "filas": [
+            [
+              "Goal",
+              "Keep a language alive",
+              "Keep stories alive"
+            ],
+            [
+              "People",
+              "Young musicians",
+              "Elders and children"
+            ],
+            [
+              "Method",
+              "Rap",
+              "Stories"
+            ]
+          ]
         },
         {
-          "tipo": "pausa_reflexiva",
-          "pregunta": "Desafío 3: Menciona una diferencia concreta entre el modelo de Helsinki y el de Valparaíso usando tus propias palabras.",
-          "respuesta": "Orientación: Fíjate quién administra cada espacio."
+          "tipo": "ejemplo",
+          "kicker": "Caso 6 · One sentence",
+          "enunciado": "Semejanza: ambos cuidan su cultura.",
+          "pasos": [
+            "Diferencia: usan medios distintos.",
+            "«**Both** communities protect their culture, **but** one uses music **while** the other uses stories»."
+          ]
         }
       ]
     },
     {
       "numero": 8,
-      "tituloCorto": "Síntesis y vocabulario clave",
-      "subtituloIndice": "Cierre",
-      "textoVoz": "Síntesis y vocabulario clave. Módulo 1 · Reading & Global Perspectives.",
+      "tituloCorto": "Read, prove, respond",
+      "subtituloIndice": "Responder con evidencia",
+      "textoVoz": "Una buena respuesta vuelve al texto para demostrar lo que dice.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Síntesis y vocabulario clave"
+          "texto": "Answer + evidence"
         },
         {
-          "tipo": "subtitulo_h3",
-          "texto": "Vocabulario esencial de la guía"
+          "tipo": "ejemplo",
+          "kicker": "Caso 7 · Is Clara proud?",
+          "enunciado": "«Clara put the photo of the clean river on her wall. She smiles every time she sees it».",
+          "pasos": [
+            "Respuesta: yes, she is proud.",
+            "Evidencia: puso la foto en su pared y sonríe.",
+            "«Clara is proud **because** she keeps the photo on her wall»."
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Words from context"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Si no conoces una palabra, mira alrededor. «The river was **filthy**: full of bags, oil and dead fish». La explicación indica que estaba muy sucio."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Antes de responder",
+            "pie": "Una respuesta correcta debe pasar las tres preguntas.",
+            "nodos": [
+              {
+                "titulo": "Texto",
+                "detalle": "¿Dónde lo dice?"
+              },
+              {
+                "titulo": "Relación",
+                "detalle": "¿Responde lo que preguntan?"
+              },
+              {
+                "titulo": "Alcance",
+                "detalle": "¿Exagera o agrega algo?"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Qué señal muestra que una alternativa exagera?",
+          "respuesta": "Palabras absolutas como «always», «never» o «everyone», si el texto no las respalda."
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Errores frecuentes y síntesis",
+      "subtituloIndice": "Lo esencial antes de practicar",
+      "textoVoz": "Revisa las confusiones comunes y las ideas que debes dominar.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Confusiones comunes"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Error",
+            "Corrección"
+          ],
+          "filas": [
+            [
+              "Tema e idea principal son iguales",
+              "La idea dice algo sobre el tema"
+            ],
+            [
+              "Un detalle resume el texto",
+              "Solo apoya una parte"
+            ],
+            [
+              "Although… but…",
+              "Usa solo uno"
+            ],
+            [
+              "Used to = todavía ocurre",
+              "Ya no ocurre"
+            ],
+            [
+              "Traducir todo es comprender",
+              "Busca primero el sentido"
+            ]
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Cinco ideas para recordar"
         },
         {
           "tipo": "lista_numerada",
           "items": [
-            "Main idea: mensaje central que sostiene todo un texto.",
-            "Supporting detail: dato, ejemplo o cifra que respalda la idea principal.",
-            "Refurbish: renovar o restaurar un lugar antiguo para darle nuevo uso.",
-            "Peer mentoring: acompañamiento académico entre pares de edad similar.",
-            "Linking word: conector que marca contraste, causa, adición o consecuencia."
-          ]
-        },
-        {
-          "tipo": "recuadro",
-          "titulo": "Clave para el examen",
-          "parrafos": [
-            "Cuando compares dos culturas en un texto en inglés, separa siempre qué tienen en común (shared goal) y qué cambia según el contexto local."
+            "Skim antes de leer.",
+            "La idea principal reúne los detalles.",
+            "Los conectores muestran relaciones.",
+            "Both, but y while ayudan a comparar.",
+            "Responde con evidencia."
           ]
         }
       ]
