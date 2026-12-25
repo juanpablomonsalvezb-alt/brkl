@@ -1,0 +1,1729 @@
+{
+ "curso": "3m",
+ "asignatura": "matematica",
+ "preguntas": [
+  {
+   "id": "3m-mat-oa2-001",
+   "oaId": "mat-3m-oa2",
+   "familia": "desviacion-media",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "basico",
+   "enunciado": "Una ciclista tardó 4, 6, 8, 10 y 12 minutos en cinco tramos. ¿Cuál es la desviación media de sus tiempos?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "0 minutos"
+    },
+    {
+     "id": "B",
+     "texto": "8 minutos"
+    },
+    {
+     "id": "C",
+     "texto": "2,4 minutos"
+    },
+    {
+     "id": "D",
+     "texto": "12 minutos"
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "La media es 40 / 5 = 8. Las distancias a la media son 4, 2, 0, 2 y 4, que suman 12. Entonces DM = 12 / 5 = 2,4 minutos.",
+   "pistas": [
+    "Calcula primero la media de los cinco tiempos.",
+    "Anota la distancia de cada tiempo a la media, sin signo.",
+    "Promedia esas cinco distancias."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Matemática 3.º medio (MINEDUC, Santillana), pág. 10"
+  },
+  {
+   "id": "3m-mat-oa2-002",
+   "oaId": "mat-3m-oa2",
+   "familia": "varianza",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "¿Cuál es la varianza de los datos 3, 5, 7 y 9?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "5"
+    },
+    {
+     "id": "B",
+     "texto": "20"
+    },
+    {
+     "id": "C",
+     "texto": "2"
+    },
+    {
+     "id": "D",
+     "texto": "6"
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "La media es 6. Los cuadrados de las diferencias son 9, 1, 1 y 9; suman 20. La varianza es 20 / 4 = 5.",
+   "pistas": [
+    "La media de estos datos es 6.",
+    "Resta la media a cada dato y eleva al cuadrado.",
+    "Suma los cuadrados y divide por 4."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Matemática 3.º medio (MINEDUC, Santillana), pág. 11"
+  },
+  {
+   "id": "3m-mat-oa2-003",
+   "oaId": "mat-3m-oa2",
+   "familia": "desviacion-estandar",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "Cuatro envases contienen 5, 5, 9 y 9 mL más de lo indicado. ¿Cuál es la desviación estándar de esos excesos?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "4 mL"
+    },
+    {
+     "id": "B",
+     "texto": "7 mL"
+    },
+    {
+     "id": "C",
+     "texto": "16 mL"
+    },
+    {
+     "id": "D",
+     "texto": "2 mL"
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "La media es 7. Cada dato está a 2 de ella, por lo que los cuadrados son 4, 4, 4 y 4. La varianza es 4 y la desviación estándar es √4 = 2 mL.",
+   "pistas": [
+    "Calcula la media de los cuatro valores.",
+    "Obtén la varianza con las diferencias al cuadrado.",
+    "La desviación estándar es la raíz de la varianza."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Matemática 3.º medio (MINEDUC, Santillana), pág. 11"
+  },
+  {
+   "id": "3m-mat-oa2-004",
+   "oaId": "mat-3m-oa2",
+   "familia": "coeficiente-variacion",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "basico",
+   "enunciado": "Un conjunto de datos tiene media 50 y desviación estándar 6. ¿Cuál es su coeficiente de variación?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "8,3 %"
+    },
+    {
+     "id": "B",
+     "texto": "12 %"
+    },
+    {
+     "id": "C",
+     "texto": "44 %"
+    },
+    {
+     "id": "D",
+     "texto": "3 %"
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "CV = 6 / 50 = 0,12, es decir, 12 %.",
+   "pistas": [
+    "El coeficiente compara la desviación con la media.",
+    "Divide la desviación estándar por la media.",
+    "Multiplica por 100 para expresarlo en porcentaje."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Matemática 3.º medio (MINEDUC, Santillana), pág. 12"
+  },
+  {
+   "id": "3m-mat-oa2-005",
+   "oaId": "mat-3m-oa2",
+   "familia": "comparar-variacion",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "El tiempo de una carrera tiene media 40 s y desviación 4 s. El largo de unos saltos tiene media 200 cm y desviación 10 cm. ¿Qué datos son más homogéneos en relación con su media?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Los saltos: su coeficiente de variación es 5 %."
+    },
+    {
+     "id": "B",
+     "texto": "Los tiempos: su desviación estándar es solo 4."
+    },
+    {
+     "id": "C",
+     "texto": "Los tiempos: su coeficiente de variación es 10 %."
+    },
+    {
+     "id": "D",
+     "texto": "No se puede saber, porque miden cosas distintas."
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "Tiempos: 4 / 40 = 10 %. Saltos: 10 / 200 = 5 %. El menor coeficiente corresponde a los datos más homogéneos en relación con su media.",
+   "pistas": [
+    "Las unidades son distintas: no compares las desviaciones directamente.",
+    "Calcula el coeficiente de variación de cada grupo.",
+    "Menor coeficiente significa mayor homogeneidad."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Matemática 3.º medio (MINEDUC, Santillana), págs. 12 y 13"
+  },
+  {
+   "id": "3m-mat-oa2-006",
+   "oaId": "mat-3m-oa2",
+   "familia": "media-agrupados",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "Una tabla agrupa minutos de espera: [0, 10[ con frecuencia 2, [10, 20[ con frecuencia 5 y [20, 30] con frecuencia 3. ¿Cuál es la media estimada?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "15 minutos"
+    },
+    {
+     "id": "B",
+     "texto": "21 minutos"
+    },
+    {
+     "id": "C",
+     "texto": "16 minutos"
+    },
+    {
+     "id": "D",
+     "texto": "11 minutos"
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "Las marcas de clase son 5, 15 y 25. La media es (5 · 2 + 15 · 5 + 25 · 3) / 10 = 160 / 10 = 16 minutos.",
+   "pistas": [
+    "La marca de clase es el punto medio del intervalo.",
+    "Multiplica cada marca por su frecuencia.",
+    "Suma los productos y divide por el total de datos."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Matemática 3.º medio (MINEDUC, Santillana), pág. 15"
+  },
+  {
+   "id": "3m-mat-oa2-007",
+   "oaId": "mat-3m-oa2",
+   "familia": "rango-agrupados",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "basico",
+   "enunciado": "Una tabla agrupa estaturas en los intervalos [140, 150[, [150, 160[, [160, 170[ y [170, 180], en centímetros. ¿Cuál es el rango estimado?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "30 cm"
+    },
+    {
+     "id": "B",
+     "texto": "40 cm"
+    },
+    {
+     "id": "C",
+     "texto": "10 cm"
+    },
+    {
+     "id": "D",
+     "texto": "180 cm"
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "El rango se estima con el extremo superior del último intervalo menos el inferior del primero: 180 - 140 = 40 cm.",
+   "pistas": [
+    "El rango compara el mayor valor posible con el menor.",
+    "Busca los extremos del primer y del último intervalo.",
+    "Resta 140 a 180."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Matemática 3.º medio (MINEDUC, Santillana), pág. 16"
+  },
+  {
+   "id": "3m-mat-oa2-008",
+   "oaId": "mat-3m-oa2",
+   "familia": "condicional-tabla",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "En un colegio, 30 estudiantes van al taller de música: 12 de tercero y 18 de cuarto. Otros 50 van a deporte: 28 de tercero y 22 de cuarto. Si se elige a alguien de cuarto, ¿cuál es la probabilidad de que vaya a música?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "22,5 %"
+    },
+    {
+     "id": "B",
+     "texto": "60 %"
+    },
+    {
+     "id": "C",
+     "texto": "37,5 %"
+    },
+    {
+     "id": "D",
+     "texto": "45 %"
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "En cuarto hay 18 + 22 = 40 estudiantes. De ellos, 18 van a música: 18 / 40 = 0,45 = 45 %.",
+   "pistas": [
+    "La condición es «ser de cuarto».",
+    "Suma cuántos estudiantes de cuarto hay en total.",
+    "Divide los de música de cuarto por ese total."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Matemática 3.º medio (MINEDUC, Santillana), págs. 25 y 26"
+  },
+  {
+   "id": "3m-mat-oa2-009",
+   "oaId": "mat-3m-oa2",
+   "familia": "arbol-total",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "La probabilidad de lluvia es 0,3. Si llueve, un bus se atrasa con probabilidad 0,4; si no llueve, con probabilidad 0,1. ¿Cuál es la probabilidad de que se atrase?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "0,5"
+    },
+    {
+     "id": "B",
+     "texto": "0,19"
+    },
+    {
+     "id": "C",
+     "texto": "0,12"
+    },
+    {
+     "id": "D",
+     "texto": "0,25"
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "Con lluvia: 0,3 · 0,4 = 0,12. Sin lluvia: 0,7 · 0,1 = 0,07. En total: 0,12 + 0,07 = 0,19.",
+   "pistas": [
+    "Dibuja un árbol con dos ramas: llueve y no llueve.",
+    "Multiplica las probabilidades a lo largo de cada camino.",
+    "Suma los dos caminos que terminan en atraso."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Matemática 3.º medio (MINEDUC, Santillana), págs. 21 y 22"
+  },
+  {
+   "id": "3m-mat-oa2-010",
+   "oaId": "mat-3m-oa2",
+   "familia": "condicional-inversa",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "En una ciudad, la probabilidad de que llueva y el bus se atrase es 0,12, y la de que el bus se atrase es 0,19. Si hoy se atrasó, ¿cuál es la probabilidad aproximada de que haya llovido?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "12 %"
+    },
+    {
+     "id": "B",
+     "texto": "2,3 %"
+    },
+    {
+     "id": "C",
+     "texto": "7 %"
+    },
+    {
+     "id": "D",
+     "texto": "63 %"
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "P(lluvia | atraso) = 0,12 / 0,19 ≈ 0,63, es decir, cerca de 63 %.",
+   "pistas": [
+    "El evento que ya se conoce es el atraso.",
+    "Su probabilidad va en el denominador.",
+    "Divide 0,12 por 0,19."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Matemática 3.º medio (MINEDUC, Santillana), pág. 25"
+  },
+  {
+   "id": "3m-mat-oa2-e001",
+   "oaId": "mat-3m-oa2",
+   "familia": "desviacion-estandar",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "¿Cuál es la desviación estándar de los datos 10, 10, 16 y 16?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "9"
+    },
+    {
+     "id": "B",
+     "texto": "6"
+    },
+    {
+     "id": "C",
+     "texto": "3"
+    },
+    {
+     "id": "D",
+     "texto": "13"
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "La media es 13 y cada dato está a 3 de ella. La varianza es 9 y la desviación estándar es √9 = 3.",
+   "fuenteMineduc": "Texto del Estudiante Matemática 3.º medio (MINEDUC, Santillana), pág. 11"
+  },
+  {
+   "id": "3m-mat-oa2-e002",
+   "oaId": "mat-3m-oa2",
+   "familia": "condicional-formula",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "Si P(A y B) = 0,18 y P(B) = 0,6, ¿cuánto vale P(A | B)?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "0,3"
+    },
+    {
+     "id": "B",
+     "texto": "0,108"
+    },
+    {
+     "id": "C",
+     "texto": "0,42"
+    },
+    {
+     "id": "D",
+     "texto": "0,78"
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "P(A | B) = 0,18 / 0,6 = 0,3.",
+   "fuenteMineduc": "Texto del Estudiante Matemática 3.º medio (MINEDUC, Santillana), pág. 25"
+  },
+  {
+   "id": "3m-mat-oa2-e003",
+   "oaId": "mat-3m-oa2",
+   "familia": "independencia",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "Se sabe que P(A) = 0,4 y que P(A | B) = 0,4. ¿Qué se puede concluir?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "A y B no pueden ocurrir al mismo tiempo."
+    },
+    {
+     "id": "B",
+     "texto": "B ocurre con probabilidad 0,4 en todos los casos."
+    },
+    {
+     "id": "C",
+     "texto": "Saber que ocurrió B no cambia la probabilidad de A."
+    },
+    {
+     "id": "D",
+     "texto": "La probabilidad de que ocurran A y B juntos es 0,8."
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "La probabilidad de A es la misma con y sin la condición: los eventos son independientes.",
+   "fuenteMineduc": "Texto del Estudiante Matemática 3.º medio (MINEDUC, Santillana), pág. 25"
+  },
+  {
+   "id": "3m-mat-oa3-001",
+   "oaId": "mat-3m-oa3",
+   "familia": "factor-crecimiento",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "basico",
+   "enunciado": "La cantidad de seguidores de una cuenta aumenta 8 % cada mes. ¿Por qué número se multiplica cada mes?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "1,08"
+    },
+    {
+     "id": "B",
+     "texto": "0,08"
+    },
+    {
+     "id": "C",
+     "texto": "1,8"
+    },
+    {
+     "id": "D",
+     "texto": "0,92"
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "Se conserva el 100 % y se agrega 8 %: 1 + 0,08 = 1,08.",
+   "pistas": [
+    "Escribe 8 % como número decimal.",
+    "Piensa qué parte de lo anterior se conserva.",
+    "Suma 1 y 0,08."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Matemática 3.º medio (MINEDUC, Santillana), págs. 34 a 37"
+  },
+  {
+   "id": "3m-mat-oa3-002",
+   "oaId": "mat-3m-oa3",
+   "familia": "evaluar-modelo",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "basico",
+   "enunciado": "Un cultivo sigue el modelo C(t) = 500 · 1,2ᵗ, con t en horas. ¿Cuántas células habrá a las 2 horas?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "700"
+    },
+    {
+     "id": "B",
+     "texto": "1.200"
+    },
+    {
+     "id": "C",
+     "texto": "864"
+    },
+    {
+     "id": "D",
+     "texto": "720"
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "1,2² = 1,44 y 500 · 1,44 = 720 células.",
+   "pistas": [
+    "Reemplaza t por 2.",
+    "Resuelve la potencia antes de multiplicar.",
+    "Calcula 500 · 1,44."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Matemática 3.º medio (MINEDUC, Santillana), págs. 36 y 38"
+  },
+  {
+   "id": "3m-mat-oa3-003",
+   "oaId": "mat-3m-oa3",
+   "familia": "vida-media",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "Un organismo tiene 160 mg de una sustancia y cada 4 horas queda la mitad. ¿Cuánto queda después de 12 horas?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "40 mg"
+    },
+    {
+     "id": "B",
+     "texto": "20 mg"
+    },
+    {
+     "id": "C",
+     "texto": "0 mg"
+    },
+    {
+     "id": "D",
+     "texto": "53,3 mg"
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "En 12 horas pasan 3 períodos: 160 · 0,5³ = 160 · 0,125 = 20 mg.",
+   "pistas": [
+    "¿Cuántos períodos de 4 horas hay en 12?",
+    "En cada período la cantidad se divide por 2.",
+    "160, 80, 40..."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Matemática 3.º medio (MINEDUC, Santillana), pág. 37"
+  },
+  {
+   "id": "3m-mat-oa3-004",
+   "oaId": "mat-3m-oa3",
+   "familia": "construir-modelo",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "Un terreno tenía 80 hectáreas de humedal. A los 5 años quedaban 40 y a los 10 años, 20. ¿Qué función describe las hectáreas después de t años?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "H(t) = 80 · 0,5^(t/5)"
+    },
+    {
+     "id": "B",
+     "texto": "H(t) = 80 · 0,5^t"
+    },
+    {
+     "id": "C",
+     "texto": "H(t) = 80 · 0,5^(5t)"
+    },
+    {
+     "id": "D",
+     "texto": "H(t) = 80 - 8t"
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "La cantidad se reduce a la mitad cada 5 años. El número de reducciones es t/5, por lo que H(t) = 80 · 0,5^(t/5). Al probar con t = 10: 80 · 0,5² = 20.",
+   "pistas": [
+    "Observa por qué número se multiplica cada 5 años.",
+    "El exponente debe valer 1 cuando t = 5.",
+    "Prueba cada opción con t = 10."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Matemática 3.º medio (MINEDUC, Santillana), pág. 37"
+  },
+  {
+   "id": "3m-mat-oa3-005",
+   "oaId": "mat-3m-oa3",
+   "familia": "crece-o-decrece",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "basico",
+   "enunciado": "¿Cuál de estas funciones es decreciente?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "f(x) = 3ˣ"
+    },
+    {
+     "id": "B",
+     "texto": "f(x) = (4/3)ˣ"
+    },
+    {
+     "id": "C",
+     "texto": "f(x) = (3/4)ˣ"
+    },
+    {
+     "id": "D",
+     "texto": "f(x) = 2 · 1,1ˣ"
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "Una función exponencial decrece cuando su base está entre 0 y 1. Solo 3/4 cumple esa condición.",
+   "pistas": [
+    "Fíjate únicamente en la base.",
+    "Compara cada base con 1.",
+    "Una fracción puede ser mayor o menor que 1."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Matemática 3.º medio (MINEDUC, Santillana), pág. 34"
+  },
+  {
+   "id": "3m-mat-oa3-006",
+   "oaId": "mat-3m-oa3",
+   "familia": "traslacion-vertical",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "¿Cómo es la gráfica de f(x) = 2ˣ + 3 en comparación con la de g(x) = 2ˣ?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Está 3 unidades a la izquierda y su asíntota es y = 0."
+    },
+    {
+     "id": "B",
+     "texto": "Está 3 unidades más arriba y su asíntota es y = 3."
+    },
+    {
+     "id": "C",
+     "texto": "Está 3 unidades más arriba y su asíntota es y = 0."
+    },
+    {
+     "id": "D",
+     "texto": "Crece tres veces más rápido, con la misma asíntota."
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "Sumar 3 al resultado traslada toda la gráfica 3 unidades hacia arriba, junto con su asíntota.",
+   "pistas": [
+    "El 3 está fuera del exponente.",
+    "Compara f(0) con g(0).",
+    "Piensa a qué valor se acerca 2ˣ + 3 cuando x es muy negativo."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Matemática 3.º medio (MINEDUC, Santillana), pág. 41"
+  },
+  {
+   "id": "3m-mat-oa3-007",
+   "oaId": "mat-3m-oa3",
+   "familia": "calcular-logaritmo",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "basico",
+   "enunciado": "¿Cuál es el valor de log₅(125)?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "25"
+    },
+    {
+     "id": "B",
+     "texto": "5"
+    },
+    {
+     "id": "C",
+     "texto": "15"
+    },
+    {
+     "id": "D",
+     "texto": "3"
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "5³ = 125, por lo que log₅(125) = 3.",
+   "pistas": [
+    "Pregúntate: ¿5 elevado a qué número da 125?",
+    "Calcula 5² y 5³.",
+    "El logaritmo es el exponente."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Matemática 3.º medio (MINEDUC, Santillana), págs. 45 y 48"
+  },
+  {
+   "id": "3m-mat-oa3-008",
+   "oaId": "mat-3m-oa3",
+   "familia": "dominio-logaritmo",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "¿Cuál es el dominio de f(x) = log(x - 2)?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Los números reales mayores que 0"
+    },
+    {
+     "id": "B",
+     "texto": "Los números reales mayores que 2"
+    },
+    {
+     "id": "C",
+     "texto": "Los números reales mayores que -2"
+    },
+    {
+     "id": "D",
+     "texto": "Todos los números reales, salvo el 2"
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "El argumento debe ser positivo: x - 2 > 0, entonces x > 2. La recta x = 2 es la asíntota.",
+   "pistas": [
+    "El argumento de un logaritmo debe ser positivo.",
+    "Escribe la condición x - 2 > 0.",
+    "Despeja x."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Matemática 3.º medio (MINEDUC, Santillana), pág. 51"
+  },
+  {
+   "id": "3m-mat-oa3-009",
+   "oaId": "mat-3m-oa3",
+   "familia": "despejar-exponente",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "¿Cuál es la solución de 3 · 2ᵗ = 96?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "t = 32"
+    },
+    {
+     "id": "B",
+     "texto": "t = 16"
+    },
+    {
+     "id": "C",
+     "texto": "t = 6"
+    },
+    {
+     "id": "D",
+     "texto": "t = 5"
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "Al dividir por 3 queda 2ᵗ = 32. Como 2⁵ = 32, t = 5.",
+   "pistas": [
+    "Deja sola la potencia: divide por 3.",
+    "Queda 2ᵗ = 32.",
+    "Busca qué potencia de 2 es 32."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Matemática 3.º medio (MINEDUC, Santillana), pág. 48"
+  },
+  {
+   "id": "3m-mat-oa3-010",
+   "oaId": "mat-3m-oa3",
+   "familia": "ph",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "El pH se calcula como pH = -log C, donde C es la concentración de iones de hidrógeno. Si C = 0,001, ¿cuál es el pH?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "-3"
+    },
+    {
+     "id": "B",
+     "texto": "1.000"
+    },
+    {
+     "id": "C",
+     "texto": "3"
+    },
+    {
+     "id": "D",
+     "texto": "0,3"
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "0,001 = 10⁻³, por lo que log(0,001) = -3 y pH = -(-3) = 3.",
+   "pistas": [
+    "Escribe 0,001 como potencia de 10.",
+    "El logaritmo de una potencia de 10 es su exponente.",
+    "Cambia el signo del resultado."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Matemática 3.º medio (MINEDUC, Santillana), págs. 49 y 50"
+  },
+  {
+   "id": "3m-mat-oa3-e001",
+   "oaId": "mat-3m-oa3",
+   "familia": "despejar-con-logaritmos",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "Una inversión sigue el modelo V(t) = 1.000 · 1,5ᵗ. ¿Qué expresión indica cuándo llega a 3.000?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "t = log(3) / log(1,5)"
+    },
+    {
+     "id": "B",
+     "texto": "t = log(3) - log(1,5)"
+    },
+    {
+     "id": "C",
+     "texto": "t = 3 / 1,5"
+    },
+    {
+     "id": "D",
+     "texto": "t = log(3.000) / log(1.000)"
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "Al dividir por 1.000 queda 1,5ᵗ = 3. Con logaritmos, t · log(1,5) = log(3), y se divide por log(1,5).",
+   "fuenteMineduc": "Texto del Estudiante Matemática 3.º medio (MINEDUC, Santillana), pág. 48"
+  },
+  {
+   "id": "3m-mat-oa3-e002",
+   "oaId": "mat-3m-oa3",
+   "familia": "vida-media",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "Una muestra sigue el modelo M(t) = 240 · 0,5^(t/3), con t en días. ¿Cuánto queda a los 6 días?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "120"
+    },
+    {
+     "id": "B",
+     "texto": "40"
+    },
+    {
+     "id": "C",
+     "texto": "60"
+    },
+    {
+     "id": "D",
+     "texto": "3,75"
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "6 / 3 = 2 períodos: 240 · 0,5² = 240 · 0,25 = 60.",
+   "fuenteMineduc": "Texto del Estudiante Matemática 3.º medio (MINEDUC, Santillana), pág. 37"
+  },
+  {
+   "id": "3m-mat-oa3-e003",
+   "oaId": "mat-3m-oa3",
+   "familia": "funcion-inversa",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "¿Cuál es la función inversa de f(x) = 10ˣ?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "g(x) = log(x)"
+    },
+    {
+     "id": "B",
+     "texto": "g(x) = 10⁻ˣ"
+    },
+    {
+     "id": "C",
+     "texto": "g(x) = x / 10"
+    },
+    {
+     "id": "D",
+     "texto": "g(x) = x¹⁰"
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "El logaritmo en base 10 responde qué exponente produjo un resultado: deshace la exponencial de base 10.",
+   "fuenteMineduc": "Texto del Estudiante Matemática 3.º medio (MINEDUC, Santillana), pág. 48"
+  },
+  {
+   "id": "3m-mat-oa4-001",
+   "oaId": "mat-3m-oa4",
+   "familia": "inscrito-desde-central",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "basico",
+   "enunciado": "Un ángulo del centro mide 84°. ¿Cuánto mide un ángulo inscrito que abarca el mismo arco?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "84°"
+    },
+    {
+     "id": "B",
+     "texto": "168°"
+    },
+    {
+     "id": "C",
+     "texto": "96°"
+    },
+    {
+     "id": "D",
+     "texto": "42°"
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "El ángulo inscrito mide la mitad del ángulo del centro: 84° / 2 = 42°.",
+   "pistas": [
+    "Ubica el vértice de cada ángulo.",
+    "El inscrito es menor que el del centro.",
+    "Divide 84° por 2."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Matemática 3.º medio (MINEDUC, Santillana), pág. 62"
+  },
+  {
+   "id": "3m-mat-oa4-002",
+   "oaId": "mat-3m-oa4",
+   "familia": "arco-desde-inscrito",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "basico",
+   "enunciado": "Un ángulo inscrito mide 35°. ¿Cuánto mide el arco que abarca?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "35°"
+    },
+    {
+     "id": "B",
+     "texto": "70°"
+    },
+    {
+     "id": "C",
+     "texto": "17,5°"
+    },
+    {
+     "id": "D",
+     "texto": "145°"
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "El arco mide el doble del ángulo inscrito: 2 · 35° = 70°.",
+   "pistas": [
+    "El ángulo inscrito es la mitad del arco.",
+    "Entonces el arco es el doble.",
+    "Calcula 2 · 35°."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Matemática 3.º medio (MINEDUC, Santillana), pág. 62"
+  },
+  {
+   "id": "3m-mat-oa4-003",
+   "oaId": "mat-3m-oa4",
+   "familia": "angulo-interior",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "Dos cuerdas se cruzan dentro de una circunferencia. El ángulo que forman y su opuesto por el vértice abarcan arcos de 50° y 90°. ¿Cuánto mide el ángulo?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "70°"
+    },
+    {
+     "id": "B",
+     "texto": "140°"
+    },
+    {
+     "id": "C",
+     "texto": "20°"
+    },
+    {
+     "id": "D",
+     "texto": "45°"
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "El ángulo interior es la semisuma de los arcos: (50° + 90°) / 2 = 70°.",
+   "pistas": [
+    "El vértice está dentro de la circunferencia.",
+    "En ese caso los arcos se suman.",
+    "Divide la suma por 2."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Matemática 3.º medio (MINEDUC, Santillana), pág. 65"
+  },
+  {
+   "id": "3m-mat-oa4-004",
+   "oaId": "mat-3m-oa4",
+   "familia": "angulo-exterior",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "Desde un punto exterior se trazan dos secantes que determinan arcos de 120° y 50°. ¿Cuánto mide el ángulo entre ellas?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "85°"
+    },
+    {
+     "id": "B",
+     "texto": "70°"
+    },
+    {
+     "id": "C",
+     "texto": "35°"
+    },
+    {
+     "id": "D",
+     "texto": "60°"
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "El ángulo exterior es la semidiferencia de los arcos: (120° - 50°) / 2 = 35°.",
+   "pistas": [
+    "El vértice está fuera de la circunferencia.",
+    "En ese caso los arcos se restan.",
+    "Divide la diferencia por 2."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Matemática 3.º medio (MINEDUC, Santillana), pág. 66"
+  },
+  {
+   "id": "3m-mat-oa4-005",
+   "oaId": "mat-3m-oa4",
+   "familia": "semiinscrito",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "Una tangente y una cuerda comparten el punto de tangencia. El arco que queda dentro del ángulo mide 110°. ¿Cuánto mide el ángulo?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "110°"
+    },
+    {
+     "id": "B",
+     "texto": "55°"
+    },
+    {
+     "id": "C",
+     "texto": "90°"
+    },
+    {
+     "id": "D",
+     "texto": "70°"
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "Es un ángulo semiinscrito y mide la mitad de su arco: 110° / 2 = 55°.",
+   "pistas": [
+    "El vértice está sobre la circunferencia.",
+    "Se comporta como un ángulo inscrito.",
+    "Toma la mitad del arco."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Matemática 3.º medio (MINEDUC, Santillana), pág. 67"
+  },
+  {
+   "id": "3m-mat-oa4-006",
+   "oaId": "mat-3m-oa4",
+   "familia": "teorema-cuerdas",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "basico",
+   "enunciado": "Dos cuerdas se cortan en P. Una queda dividida en tramos de 5 cm y 12 cm. En la otra, un tramo mide 6 cm. ¿Cuánto mide el tramo que falta?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "11 cm"
+    },
+    {
+     "id": "B",
+     "texto": "2,5 cm"
+    },
+    {
+     "id": "C",
+     "texto": "14,4 cm"
+    },
+    {
+     "id": "D",
+     "texto": "10 cm"
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "5 · 12 = 6 · x, entonces 60 = 6x y x = 10 cm.",
+   "pistas": [
+    "Multiplica los dos tramos de la primera cuerda.",
+    "Ese producto es igual al de la segunda.",
+    "Divide 60 por 6."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Matemática 3.º medio (MINEDUC, Santillana), pág. 72"
+  },
+  {
+   "id": "3m-mat-oa4-007",
+   "oaId": "mat-3m-oa4",
+   "familia": "teorema-secantes",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "Desde P se trazan dos secantes. La primera mide 15 m en total y su parte exterior, 4 m. La parte exterior de la segunda mide 5 m. ¿Cuánto mide la segunda secante completa?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "7 m"
+    },
+    {
+     "id": "B",
+     "texto": "12 m"
+    },
+    {
+     "id": "C",
+     "texto": "8,8 m"
+    },
+    {
+     "id": "D",
+     "texto": "18,75 m"
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "15 · 4 = 5 · x, entonces 60 = 5x y x = 12 m.",
+   "pistas": [
+    "En cada secante se multiplica el total por su parte exterior.",
+    "La primera da 15 · 4 = 60.",
+    "Divide 60 por 5."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Matemática 3.º medio (MINEDUC, Santillana), pág. 76"
+  },
+  {
+   "id": "3m-mat-oa4-008",
+   "oaId": "mat-3m-oa4",
+   "familia": "tangente-secante",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "Desde P se traza una tangente PT y una secante que corta la circunferencia en A y B. Si PA = 4 cm y la parte interior AB = 12 cm, ¿cuánto mide PT?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "6,9 cm"
+    },
+    {
+     "id": "B",
+     "texto": "64 cm"
+    },
+    {
+     "id": "C",
+     "texto": "10 cm"
+    },
+    {
+     "id": "D",
+     "texto": "8 cm"
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "La secante completa mide 4 + 12 = 16 cm. PT² = 4 · 16 = 64, por lo que PT = 8 cm.",
+   "pistas": [
+    "Calcula primero la secante completa.",
+    "PT² es la parte exterior por el total.",
+    "Saca la raíz de 64."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Matemática 3.º medio (MINEDUC, Santillana), pág. 76"
+  },
+  {
+   "id": "3m-mat-oa4-009",
+   "oaId": "mat-3m-oa4",
+   "familia": "longitud-arco",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "En una circunferencia de radio 6 m, un ángulo del centro mide 60°. ¿Cuál es la longitud aproximada de su arco? Usa π ≈ 3,14.",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "37,68 m"
+    },
+    {
+     "id": "B",
+     "texto": "18,84 m"
+    },
+    {
+     "id": "C",
+     "texto": "6,28 m"
+    },
+    {
+     "id": "D",
+     "texto": "3,14 m"
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "El perímetro es 2 · 3,14 · 6 = 37,68 m. Como 60° es 1/6 de 360°, el arco mide 37,68 / 6 = 6,28 m.",
+   "pistas": [
+    "Calcula el perímetro de la circunferencia.",
+    "¿Qué fracción de 360° son 60°?",
+    "Divide el perímetro por 6."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Matemática 3.º medio (MINEDUC, Santillana), pág. 69"
+  },
+  {
+   "id": "3m-mat-oa4-010",
+   "oaId": "mat-3m-oa4",
+   "familia": "cuerda-punto-medio",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "La cuerda AC corta a la cuerda BD justo en el punto medio de AC. Los tramos de BD miden 4 cm y 9 cm. ¿Cuánto mide AC?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "12 cm"
+    },
+    {
+     "id": "B",
+     "texto": "6 cm"
+    },
+    {
+     "id": "C",
+     "texto": "13 cm"
+    },
+    {
+     "id": "D",
+     "texto": "18 cm"
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "Si cada tramo de AC mide x, entonces x · x = 4 · 9 = 36 y x = 6. La cuerda AC mide 6 + 6 = 12 cm.",
+   "pistas": [
+    "Los dos tramos de AC son iguales: llámalos x.",
+    "Plantea x² = 4 · 9.",
+    "Encuentra x y suma los dos tramos."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Matemática 3.º medio (MINEDUC, Santillana), pág. 72"
+  },
+  {
+   "id": "3m-mat-oa4-e001",
+   "oaId": "mat-3m-oa4",
+   "familia": "inscrito-desde-central",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "Un ángulo del centro mide 150°. ¿Cuánto mide el ángulo inscrito que abarca el mismo arco?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "150°"
+    },
+    {
+     "id": "B",
+     "texto": "30°"
+    },
+    {
+     "id": "C",
+     "texto": "75°"
+    },
+    {
+     "id": "D",
+     "texto": "300°"
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "El inscrito mide la mitad: 150° / 2 = 75°.",
+   "fuenteMineduc": "Texto del Estudiante Matemática 3.º medio (MINEDUC, Santillana), pág. 62"
+  },
+  {
+   "id": "3m-mat-oa4-e002",
+   "oaId": "mat-3m-oa4",
+   "familia": "teorema-cuerdas",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "Dos cuerdas se cortan. Los tramos de una miden 8 cm y 3 cm, y un tramo de la otra mide 4 cm. ¿Cuánto mide el otro tramo?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "6 cm"
+    },
+    {
+     "id": "B",
+     "texto": "7 cm"
+    },
+    {
+     "id": "C",
+     "texto": "1,5 cm"
+    },
+    {
+     "id": "D",
+     "texto": "10,7 cm"
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "8 · 3 = 4 · x, entonces x = 24 / 4 = 6 cm.",
+   "fuenteMineduc": "Texto del Estudiante Matemática 3.º medio (MINEDUC, Santillana), pág. 72"
+  },
+  {
+   "id": "3m-mat-oa4-e003",
+   "oaId": "mat-3m-oa4",
+   "familia": "angulo-exterior",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "Dos secantes trazadas desde un punto exterior determinan arcos de 140° y 60°. ¿Cuánto mide el ángulo que forman?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "100°"
+    },
+    {
+     "id": "B",
+     "texto": "80°"
+    },
+    {
+     "id": "C",
+     "texto": "70°"
+    },
+    {
+     "id": "D",
+     "texto": "40°"
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "(140° - 60°) / 2 = 40°.",
+   "fuenteMineduc": "Texto del Estudiante Matemática 3.º medio (MINEDUC, Santillana), pág. 66"
+  }
+ ],
+ "prerrequisitos": [
+  {
+   "leccion": "mat-3m-oa2",
+   "requiere": [
+    "mat-1m-oa14"
+   ],
+   "motivo": "Usa las reglas aditiva y multiplicativa de la probabilidad."
+  },
+  {
+   "leccion": "mat-3m-oa3",
+   "requiere": [
+    "mat-2m-oa2",
+    "mat-2m-oa5"
+   ],
+   "motivo": "Necesitas potencias, logaritmos y la idea de función inversa."
+  },
+  {
+   "leccion": "mat-3m-oa4",
+   "requiere": [
+    "mat-1m-oa10"
+   ],
+   "motivo": "Los productos de segmentos nacen de triángulos semejantes."
+  }
+ ],
+ "errores": [
+  {
+   "pregunta": "3m-mat-oa2-001",
+   "alternativas": {
+    "A": "Sumaste las diferencias con su signo y se anularon. Primero se toma el valor absoluto.",
+    "B": "Esa es la media. La desviación media mide cuánto se alejan los datos de ella.",
+    "D": "Sumaste las distancias a la media, pero falta dividir por los 5 datos."
+   }
+  },
+  {
+   "pregunta": "3m-mat-oa2-002",
+   "alternativas": {
+    "B": "Es la suma de los cuadrados. Falta dividir por la cantidad de datos.",
+    "C": "Promediaste las distancias sin elevarlas al cuadrado: eso es la desviación media.",
+    "D": "Esa es la media de los datos, no la varianza."
+   }
+  },
+  {
+   "pregunta": "3m-mat-oa2-003",
+   "alternativas": {
+    "A": "Ese número es la varianza. Falta calcular su raíz cuadrada.",
+    "B": "Esa es la media de los excesos.",
+    "C": "Sumaste los cuadrados, pero falta dividir por 4 y sacar la raíz."
+   }
+  },
+  {
+   "pregunta": "3m-mat-oa2-004",
+   "alternativas": {
+    "A": "Dividiste al revés: 50 / 6. La desviación va en el numerador.",
+    "C": "Restaste los valores. El coeficiente es un cociente.",
+    "D": "Multiplicaste 50 por 6 y corriste la coma. Se debe dividir."
+   }
+  },
+  {
+   "pregunta": "3m-mat-oa2-005",
+   "alternativas": {
+    "B": "Comparaste segundos con centímetros. Hay que usar una medida sin unidades.",
+    "C": "El cálculo es correcto, pero un coeficiente mayor indica más dispersión.",
+    "D": "Para eso sirve el coeficiente de variación: no tiene unidades."
+   }
+  },
+  {
+   "pregunta": "3m-mat-oa2-006",
+   "alternativas": {
+    "A": "Promediaste las marcas de clase sin considerar cuántas personas hay en cada intervalo.",
+    "B": "Usaste los extremos superiores en vez de las marcas de clase.",
+    "D": "Usaste los extremos inferiores en vez de las marcas de clase."
+   }
+  },
+  {
+   "pregunta": "3m-mat-oa2-007",
+   "alternativas": {
+    "A": "Restaste las marcas de clase, 175 y 145. Se usan los extremos.",
+    "C": "Esa es la amplitud de un solo intervalo.",
+    "D": "Ese es el extremo superior. Falta restar el inferior."
+   }
+  },
+  {
+   "pregunta": "3m-mat-oa2-008",
+   "alternativas": {
+    "A": "Dividiste por los 80 estudiantes. La condición deja solo a los de cuarto.",
+    "B": "Calculaste la probabilidad de ser de cuarto dado que va a música. Es la condición al revés.",
+    "C": "Es la probabilidad de ir a música sin usar la condición."
+   }
+  },
+  {
+   "pregunta": "3m-mat-oa2-009",
+   "alternativas": {
+    "A": "Sumaste 0,4 y 0,1 sin considerar qué tan probable es cada situación.",
+    "C": "Solo contaste el atraso con lluvia. Falta el camino sin lluvia.",
+    "D": "Promediaste ambas probabilidades, pero que llueva y que no llueva no son igual de probables."
+   }
+  },
+  {
+   "pregunta": "3m-mat-oa2-010",
+   "alternativas": {
+    "A": "Esa es la probabilidad de que ocurran ambas cosas, sin saber que hubo atraso.",
+    "B": "Multiplicaste. Para condicionar hay que dividir por la probabilidad del evento conocido.",
+    "C": "Restaste. Ese valor corresponde a los atrasos sin lluvia."
+   }
+  },
+  {
+   "pregunta": "3m-mat-oa3-001",
+   "alternativas": {
+    "B": "Ese número representa solo el aumento. También se conserva lo que ya había.",
+    "C": "Con 1,8 el aumento sería de 80 %. Revisa la posición de la coma.",
+    "D": "Ese factor corresponde a una baja de 8 %."
+   }
+  },
+  {
+   "pregunta": "3m-mat-oa3-002",
+   "alternativas": {
+    "A": "Sumaste 100 en cada hora. El segundo aumento se calcula sobre 600, no sobre 500.",
+    "B": "Multiplicaste 1,2 por 2. El tiempo es un exponente.",
+    "C": "Calculaste el valor para 3 horas."
+   }
+  },
+  {
+   "pregunta": "3m-mat-oa3-003",
+   "alternativas": {
+    "A": "Dividiste solo dos veces. En 12 horas hay tres períodos de 4 horas.",
+    "C": "Restaste 80 mg cada vez. La mitad se calcula sobre lo que va quedando.",
+    "D": "Dividiste por 3. Cada período divide por 2."
+   }
+  },
+  {
+   "pregunta": "3m-mat-oa3-004",
+   "alternativas": {
+    "B": "Con esta función quedaría la mitad cada año, no cada 5 años.",
+    "C": "El exponente crece demasiado rápido: en un año ya habría cinco reducciones.",
+    "D": "Coincide a los 5 años, pero a los 10 daría 0 y quedaban 20."
+   }
+  },
+  {
+   "pregunta": "3m-mat-oa3-005",
+   "alternativas": {
+    "A": "La base es mayor que 1, así que la función crece.",
+    "B": "4/3 es mayor que 1. La función crece, aunque la base sea una fracción.",
+    "D": "La base 1,1 es mayor que 1. El 2 solo cambia el valor inicial."
+   }
+  },
+  {
+   "pregunta": "3m-mat-oa3-006",
+   "alternativas": {
+    "A": "Eso ocurriría si el 3 estuviera sumado en el exponente.",
+    "C": "Al subir toda la gráfica, la asíntota también sube.",
+    "D": "El 3 se suma, no multiplica. La forma no cambia."
+   }
+  },
+  {
+   "pregunta": "3m-mat-oa3-007",
+   "alternativas": {
+    "A": "Dividiste 125 por 5. El logaritmo busca un exponente.",
+    "B": "Esa es la base del logaritmo.",
+    "C": "Multiplicaste 5 por 3. El 3 por sí solo es la respuesta."
+   }
+  },
+  {
+   "pregunta": "3m-mat-oa3-008",
+   "alternativas": {
+    "A": "Ese es el dominio de log(x). Aquí el argumento es x - 2.",
+    "C": "Revisa el signo: x - 2 > 0 lleva a x > 2.",
+    "D": "Con x = 0 el argumento sería -2, y ese logaritmo no existe en los reales."
+   }
+  },
+  {
+   "pregunta": "3m-mat-oa3-009",
+   "alternativas": {
+    "A": "Ese es el valor de 2ᵗ. Falta encontrar el exponente.",
+    "B": "Dividiste 32 por 2. El 2 es la base de una potencia, no un factor.",
+    "C": "2⁶ = 64, y 3 · 64 = 192, que supera a 96."
+   }
+  },
+  {
+   "pregunta": "3m-mat-oa3-010",
+   "alternativas": {
+    "A": "Ese es el valor de log(0,001). Falta aplicar el signo menos de la fórmula.",
+    "B": "Calculaste 1 dividido por C. Se pide un logaritmo.",
+    "D": "Revisa la potencia: 0,001 es 10⁻³."
+   }
+  },
+  {
+   "pregunta": "3m-mat-oa4-001",
+   "alternativas": {
+    "A": "Los dos abarcan el mismo arco, pero sus vértices están en lugares distintos.",
+    "B": "Multiplicaste por 2. El inscrito es el menor de los dos.",
+    "C": "Restaste de 180°. Aquí no hay ángulos suplementarios."
+   }
+  },
+  {
+   "pregunta": "3m-mat-oa4-002",
+   "alternativas": {
+    "A": "Esa igualdad se cumple con el ángulo del centro, no con el inscrito.",
+    "C": "Dividiste por 2. El arco es mayor que el ángulo inscrito.",
+    "D": "Restaste de 180°. La relación es de doble y mitad."
+   }
+  },
+  {
+   "pregunta": "3m-mat-oa4-003",
+   "alternativas": {
+    "B": "Sumaste los arcos, pero falta dividir por 2.",
+    "C": "Restaste los arcos. Esa regla es para un vértice exterior.",
+    "D": "Usaste solo el arco de 90°. Se consideran los dos."
+   }
+  },
+  {
+   "pregunta": "3m-mat-oa4-004",
+   "alternativas": {
+    "A": "Usaste la semisuma, que corresponde a un vértice interior.",
+    "B": "Restaste los arcos, pero falta dividir por 2.",
+    "D": "Es la mitad del arco mayor. Falta descontar el menor."
+   }
+  },
+  {
+   "pregunta": "3m-mat-oa4-005",
+   "alternativas": {
+    "A": "El vértice está en la circunferencia, no en el centro.",
+    "C": "Ese ángulo se forma entre la tangente y el radio, no con cualquier cuerda.",
+    "D": "Restaste de 180°. Hay que tomar la mitad del arco."
+   }
+  },
+  {
+   "pregunta": "3m-mat-oa4-006",
+   "alternativas": {
+    "A": "Igualaste las sumas. Lo que se conserva es el producto.",
+    "B": "Dividiste 5 · 6 por 12. Los tramos de una misma cuerda se multiplican entre sí.",
+    "C": "Multiplicaste 12 por 6 y dividiste por 5. Revisa qué tramos forman cada cuerda."
+   }
+  },
+  {
+   "pregunta": "3m-mat-oa4-007",
+   "alternativas": {
+    "A": "Esa es solo la parte interior de la segunda secante: 12 - 5.",
+    "C": "Usaste la parte interior de la primera, 11 m, en vez de la secante completa.",
+    "D": "Dividiste por 4 y multiplicaste por 5. La parte exterior multiplica a su propia secante."
+   }
+  },
+  {
+   "pregunta": "3m-mat-oa4-008",
+   "alternativas": {
+    "A": "Multiplicaste 4 por 12. Hay que usar la secante completa, que mide 16 cm.",
+    "B": "Ese es el cuadrado de PT. Falta la raíz.",
+    "C": "Promediaste 4 y 16. La relación usa el producto."
+   }
+  },
+  {
+   "pregunta": "3m-mat-oa4-009",
+   "alternativas": {
+    "A": "Ese es el perímetro completo. 60° es solo una sexta parte.",
+    "B": "Calculaste el área del sector. Se pide una longitud.",
+    "D": "Usaste π · r en lugar de 2 · π · r para el perímetro."
+   }
+  },
+  {
+   "pregunta": "3m-mat-oa4-010",
+   "alternativas": {
+    "B": "Ese es cada tramo de AC. La cuerda completa mide el doble.",
+    "C": "Sumaste los tramos de BD. Las dos cuerdas no tienen que medir lo mismo.",
+    "D": "Dividiste 36 por 2. El producto de dos tramos iguales es un cuadrado."
+   }
+  },
+  {
+   "pregunta": "mat-3m-oa2-p1",
+   "alternativas": {
+    "b": "Dividiste por el curso completo. Ya sabemos que la persona practica deporte: solo cuentan esas 20.",
+    "c": "Esa es la probabilidad de practicar deporte. Falta mirar cuántos de ellos tocan un instrumento."
+   }
+  },
+  {
+   "pregunta": "mat-3m-oa2-p2",
+   "alternativas": {
+    "b": "Ese es el promedio. La desviación mide cuánto se alejan los datos de él.",
+    "c": "Esa es la suma de los datos. Aquí todos son iguales y no hay dispersión."
+   }
+  },
+  {
+   "pregunta": "mat-3m-oa2-c1",
+   "alternativas": {
+    "b": "El mínimo informa un solo dato, no la dispersión del conjunto.",
+    "c": "La suma depende de cuántos datos hay y conserva las unidades."
+   }
+  },
+  {
+   "pregunta": "mat-3m-oa2-c2",
+   "alternativas": {
+    "b": "Ese es el valor de P(A y B). Falta dividirlo por P(B).",
+    "c": "Dividiste al revés o combinaste otros datos. En el denominador va P(B) = 0,4."
+   }
+  },
+  {
+   "pregunta": "mat-3m-oa2-c3",
+   "alternativas": {
+    "b": "Dividiste por 2. La desviación es la raíz cuadrada.",
+    "c": "Elevaste al cuadrado. Hay que hacer la operación contraria."
+   }
+  },
+  {
+   "pregunta": "mat-3m-oa3-p1",
+   "alternativas": {
+    "b": "Falta una duplicación: 2.400 es el valor a las 3 horas.",
+    "c": "Multiplicaste 300 por 4. El 4 es el exponente de 2."
+   }
+  },
+  {
+   "pregunta": "mat-3m-oa3-p2",
+   "alternativas": {
+    "b": "Dividiste 81 por 3. El logaritmo busca un exponente.",
+    "c": "3³ es 27. Falta multiplicar una vez más por 3."
+   }
+  },
+  {
+   "pregunta": "mat-3m-oa3-c1",
+   "alternativas": {
+    "b": "Ninguna potencia de 10 da cero ni un número negativo.",
+    "c": "También existe el logaritmo de números como 0,5 o 2,7."
+   }
+  },
+  {
+   "pregunta": "mat-3m-oa3-c2",
+   "alternativas": {
+    "b": "La pérdida se ve en la base 0,9: es de 10 % en cada período.",
+    "c": "La cantidad disminuye: 1.200 es el valor más alto, no un límite posterior."
+   }
+  },
+  {
+   "pregunta": "mat-3m-oa3-c3",
+   "alternativas": {
+    "b": "El 5 es la base de una potencia. No se despeja dividiendo.",
+    "c": "El logaritmo de una resta no permite bajar el exponente."
+   }
+  },
+  {
+   "pregunta": "mat-3m-oa4-p1",
+   "alternativas": {
+    "b": "Igualaste las sumas: 3 + 8 = 4 + 7. Lo que se conserva es el producto.",
+    "c": "Con 12 el producto sería 48, el doble de 24."
+   }
+  },
+  {
+   "pregunta": "mat-3m-oa4-p2",
+   "alternativas": {
+    "b": "Ese es el tramo interior: 9 - 4. Se pregunta por la secante completa.",
+    "c": "Sumaste 6 y 4. La relación es PT² = PA · PB."
+   }
+  },
+  {
+   "pregunta": "mat-3m-oa4-c1",
+   "alternativas": {
+    "b": "45° sería la mitad de un arco de 90°. El diámetro abarca 180°.",
+    "c": "Ese es el ángulo de un triángulo equilátero, y aquí un lado es diámetro."
+   }
+  },
+  {
+   "pregunta": "mat-3m-oa4-c2",
+   "alternativas": {
+    "b": "El radio llega a la tangente de forma perpendicular, sin inclinación.",
+    "c": "Con 180° el radio y la tangente estarían en la misma recta."
+   }
+  },
+  {
+   "pregunta": "mat-3m-oa4-c3",
+   "alternativas": {
+    "b": "Usaste la semisuma. Con el vértice afuera, los arcos se restan.",
+    "c": "Restaste los arcos, pero falta dividir por 2."
+   }
+  }
+ ],
+ "explicaciones": [
+  {
+   "modulo": 1,
+   "pregunta": "Dos cursos tienen el mismo promedio. Una persona dice que entonces rindieron igual. Explícale con tus palabras por qué puede estar equivocada y qué dato pedirías.",
+   "pauta": [
+    "Explica que el promedio no muestra cuánto varían los datos.",
+    "Usa la desviación estándar o el coeficiente de variación para comparar.",
+    "Da un ejemplo inventado con igual media y distinta dispersión.",
+    "Indica qué decisión cambiaría al conocer la dispersión."
+   ]
+  },
+  {
+   "modulo": 2,
+   "pregunta": "Explica con tus palabras qué diferencia hay entre sumar 10 cada año y aumentar 10 % cada año. ¿Para qué sirve el logaritmo en el segundo caso?",
+   "pauta": [
+    "Reconoce que sumar una cantidad fija produce un crecimiento lineal.",
+    "Explica que un porcentaje fijo multiplica por el mismo factor.",
+    "Muestra la diferencia con un ejemplo de al menos dos períodos.",
+    "Explica que el logaritmo permite encontrar el tiempo, que está en el exponente."
+   ]
+  },
+  {
+   "modulo": 3,
+   "pregunta": "Una amiga confunde cuándo se suman y cuándo se restan los arcos para calcular un ángulo. Explícale con tus palabras cómo decidir según la posición del vértice.",
+   "pauta": [
+    "Distingue vértice en el centro, sobre la circunferencia, dentro y fuera.",
+    "Asocia el vértice interior con la semisuma de los arcos.",
+    "Asocia el vértice exterior con la semidiferencia.",
+    "Incluye un ejemplo con medidas y su cálculo."
+   ]
+  }
+ ]
+}
