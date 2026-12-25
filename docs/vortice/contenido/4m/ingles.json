@@ -1,0 +1,1720 @@
+{
+ "curso": "4m",
+ "asignatura": "ingles",
+ "preguntas": [
+  {
+   "id": "4m-ing-oa1-001",
+   "oaId": "ing-4m-oa1",
+   "familia": "scan-dato",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "basico",
+   "enunciado": "Read: «Summer Coding Camp. Dates: 5 to 16 January. Ages: 15 to 18. Fee: free. Apply by 10 December». ¿Hasta cuándo se puede postular?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "5 January"
+    },
+    {
+     "id": "B",
+     "texto": "16 January"
+    },
+    {
+     "id": "C",
+     "texto": "10 December"
+    },
+    {
+     "id": "D",
+     "texto": "18 December"
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "«Apply by» indica la fecha límite para postular. Las otras fechas corresponden a la duración del campamento.",
+   "pistas": [
+    "Busca la palabra «apply».",
+    "«By» seguido de una fecha marca un límite.",
+    "No confundas edades con fechas."
+   ],
+   "fuenteMineduc": "Student's Book Inglés 3.º y 4.º medio 2026 (MINEDUC), págs. 40 y 41"
+  },
+  {
+   "id": "4m-ing-oa1-002",
+   "oaId": "ing-4m-oa1",
+   "familia": "requisito-must",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "Read: «Applicants must be 16 or older. Previous experience is welcome but not required». Tomás tiene 17 años y nunca ha trabajado. ¿Puede postular?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Sí, porque cumple con la edad y no se exige experiencia."
+    },
+    {
+     "id": "B",
+     "texto": "No, porque se exige experiencia previa a cada postulante."
+    },
+    {
+     "id": "C",
+     "texto": "No, porque hay que tener exactamente 16 años cumplidos."
+    },
+    {
+     "id": "D",
+     "texto": "Sí, porque ninguno de los requisitos es obligatorio."
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "«Must» señala una obligación. «Welcome but not required» describe algo deseable que no impide postular.",
+   "pistas": [
+    "Separa lo obligatorio de lo deseable.",
+    "¿Qué significa «or older»?",
+    "«Not required» = no exigido."
+   ],
+   "fuenteMineduc": "Student's Book Inglés 3.º y 4.º medio 2026 (MINEDUC), págs. 40 y 41"
+  },
+  {
+   "id": "4m-ing-oa1-003",
+   "oaId": "ing-4m-oa1",
+   "familia": "inferencia-negocio",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "Read: «We loved our little café, but every month we paid more than we earned. In June, we closed the doors». What can you infer?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "The owners hated the café."
+    },
+    {
+     "id": "B",
+     "texto": "The café moved to a bigger place."
+    },
+    {
+     "id": "C",
+     "texto": "The café opened in June."
+    },
+    {
+     "id": "D",
+     "texto": "The café was losing money."
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "Si pagaban más de lo que ganaban, perdían dinero. El texto no lo dice con esas palabras: se deduce.",
+   "pistas": [
+    "«Earned» significa «ganamos dinero».",
+    "Compara lo que pagaban con lo que ganaban.",
+    "Descarta lo que contradice el texto."
+   ],
+   "fuenteMineduc": "Student's Book Inglés 3.º y 4.º medio 2026 (MINEDUC), pág. 32"
+  },
+  {
+   "id": "4m-ing-oa1-004",
+   "oaId": "ing-4m-oa1",
+   "familia": "contexto-palabra",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "Read: «The bag is very durable: I have used it every day for ten years». What does «durable» mean?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "It is much too expensive."
+    },
+    {
+     "id": "B",
+     "texto": "It lasts a long time."
+    },
+    {
+     "id": "C",
+     "texto": "It is easy to lose."
+    },
+    {
+     "id": "D",
+     "texto": "It is very heavy."
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "La segunda parte explica la palabra: la usa a diario desde hace diez años y todavía sirve.",
+   "pistas": [
+    "La pista viene después de los dos puntos.",
+    "¿Qué demuestra usarla diez años?",
+    "No necesitas diccionario."
+   ],
+   "fuenteMineduc": "Student's Book Inglés 3.º y 4.º medio 2026 (MINEDUC), pág. 20"
+  },
+  {
+   "id": "4m-ing-oa1-005",
+   "oaId": "ing-4m-oa1",
+   "familia": "idea-principal",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "Read: «Bees carry pollen from flower to flower. Without them, many fruits would disappear. Farmers would lose crops, and food would be more expensive». What is the main idea?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Bees are essential for our food."
+    },
+    {
+     "id": "B",
+     "texto": "Fruits are more expensive than last year."
+    },
+    {
+     "id": "C",
+     "texto": "Farmers do not like flowers."
+    },
+    {
+     "id": "D",
+     "texto": "Bees carry pollen from flowers."
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "Todas las oraciones muestran cómo las abejas permiten que haya alimentos.",
+   "pistas": [
+    "¿Qué une las tres oraciones?",
+    "Un dato puede ser cierto y no ser la idea principal.",
+    "Piensa en la consecuencia que se repite."
+   ],
+   "fuenteMineduc": "Student's Book Inglés 3.º y 4.º medio 2026 (MINEDUC), págs. 45 y 46"
+  },
+  {
+   "id": "4m-ing-oa1-006",
+   "oaId": "ing-4m-oa1",
+   "familia": "skim-scan",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "basico",
+   "enunciado": "Necesitas saber a qué hora abre un museo y tienes un folleto de seis páginas. ¿Qué estrategia conviene?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Skimming: leer rápido para captar la idea general."
+    },
+    {
+     "id": "B",
+     "texto": "Leer todo con detalle, desde la primera página."
+    },
+    {
+     "id": "C",
+     "texto": "Scanning: buscar la palabra «hours» y los números."
+    },
+    {
+     "id": "D",
+     "texto": "Traducir el folleto completo antes de buscar."
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "Scanning es recorrer el texto buscando un dato concreto. Skimming sirve para obtener una idea general.",
+   "pistas": [
+    "Buscas un dato exacto.",
+    "Una estrategia busca datos y la otra, la idea general.",
+    "Las horas suelen tener números."
+   ],
+   "fuenteMineduc": "Student's Book Inglés 3.º y 4.º medio 2026 (MINEDUC), págs. 6 y 37"
+  },
+  {
+   "id": "4m-ing-oa1-007",
+   "oaId": "ing-4m-oa1",
+   "familia": "hecho-inferencia",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "Read: «The library stays open until midnight during exam weeks. All the seats are usually taken by six». ¿Cuál afirmación es una inferencia?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "The library closes at midnight in exam weeks."
+    },
+    {
+     "id": "B",
+     "texto": "Many students study there before exams."
+    },
+    {
+     "id": "C",
+     "texto": "The seats are usually taken by six o'clock."
+    },
+    {
+     "id": "D",
+     "texto": "The library has exactly two hundred seats."
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "El texto no menciona estudiantes. Se deduce porque hay exámenes y los asientos se llenan.",
+   "pistas": [
+    "Una inferencia no aparece escrita.",
+    "Debe apoyarse en pistas.",
+    "Descarta lo explícito y lo inventado."
+   ],
+   "fuenteMineduc": "Student's Book Inglés 3.º y 4.º medio 2026 (MINEDUC), págs. 5 y 32"
+  },
+  {
+   "id": "4m-ing-oa1-008",
+   "oaId": "ing-4m-oa1",
+   "familia": "proposito-texto",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "basico",
+   "enunciado": "Read: «Can't fix your bike? We can! Repairs from $5,000. Call us today». What is the purpose of this text?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "To tell a story"
+    },
+    {
+     "id": "B",
+     "texto": "To explain how to fix a bike"
+    },
+    {
+     "id": "C",
+     "texto": "To complain about a price"
+    },
+    {
+     "id": "D",
+     "texto": "To offer a service"
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "La pregunta llamativa, el precio y «call us» son propios de un aviso que ofrece un servicio.",
+   "pistas": [
+    "¿Quién escribe el texto?",
+    "Fíjate en «call us today».",
+    "Es un aviso."
+   ],
+   "fuenteMineduc": "Student's Book Inglés 3.º y 4.º medio 2026 (MINEDUC), pág. 41"
+  },
+  {
+   "id": "4m-ing-oa1-009",
+   "oaId": "ing-4m-oa1",
+   "familia": "comparar-opciones",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "Job A: «Weekends only. No experience needed». Job B: «Monday to Friday, 9 to 5. Two years of experience». Sofía estudia de lunes a viernes y nunca ha trabajado. ¿Qué conclusión es correcta?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Job B suits her better."
+    },
+    {
+     "id": "B",
+     "texto": "Job A suits her better."
+    },
+    {
+     "id": "C",
+     "texto": "Both jobs suit her equally."
+    },
+    {
+     "id": "D",
+     "texto": "Neither job suits her."
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "Hay que cruzar sus condiciones con cada aviso. Solo el A calza en horario y experiencia.",
+   "pistas": [
+    "Revisa primero el horario.",
+    "Luego revisa la experiencia.",
+    "«Suits her» significa «le conviene»."
+   ],
+   "fuenteMineduc": "Student's Book Inglés 3.º y 4.º medio 2026 (MINEDUC), págs. 40 y 41"
+  },
+  {
+   "id": "4m-ing-oa1-010",
+   "oaId": "ing-4m-oa1",
+   "familia": "conector-contraste",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "Read: «The new law sounds promising. However, it does not say who will pay for the changes». What is the writer's attitude?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Enthusiastic: the law is perfect as it is."
+    },
+    {
+     "id": "B",
+     "texto": "Angry: the law should never have been written."
+    },
+    {
+     "id": "C",
+     "texto": "Indifferent: the writer has no opinion about it."
+    },
+    {
+     "id": "D",
+     "texto": "Cautious: a good idea with a gap."
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "Primero reconoce algo positivo. «However» anuncia el problema: falta definir el financiamiento.",
+   "pistas": [
+    "«However» marca contraste.",
+    "¿Qué hay antes y qué hay después?",
+    "La actitud mezcla aprobación y duda."
+   ],
+   "fuenteMineduc": "Student's Book Inglés 3.º y 4.º medio 2026 (MINEDUC), págs. 37 y 52"
+  },
+  {
+   "id": "4m-ing-oa1-e001",
+   "oaId": "ing-4m-oa1",
+   "familia": "ev-dato",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "Read: «Volunteers meet every Saturday at 9 a.m. in the main square. Bring gloves and water». What should volunteers bring?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Gloves and food"
+    },
+    {
+     "id": "B",
+     "texto": "Water and tools"
+    },
+    {
+     "id": "C",
+     "texto": "Gloves and water"
+    },
+    {
+     "id": "D",
+     "texto": "Money, gloves and food"
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "«Bring» introduce lo que cada voluntario debe llevar: guantes y agua.",
+   "fuenteMineduc": "Student's Book Inglés 3.º y 4.º medio 2026 (MINEDUC), págs. 41 y 50"
+  },
+  {
+   "id": "4m-ing-oa1-e002",
+   "oaId": "ing-4m-oa1",
+   "familia": "ev-inferencia",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "Read: «Ana checked her phone again. Still no answer. She had sent the application three weeks ago». What can you infer?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Ana is waiting for a reply."
+    },
+    {
+     "id": "B",
+     "texto": "Ana lost her phone."
+    },
+    {
+     "id": "C",
+     "texto": "Ana got the job."
+    },
+    {
+     "id": "D",
+     "texto": "Ana forgot to send the form."
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "Revisa el teléfono otra vez y aún no hay respuesta. Se deduce que espera noticias de su postulación.",
+   "fuenteMineduc": "Student's Book Inglés 3.º y 4.º medio 2026 (MINEDUC), págs. 5 y 32"
+  },
+  {
+   "id": "4m-ing-oa1-e003",
+   "oaId": "ing-4m-oa1",
+   "familia": "ev-obligatorio",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "Which sentence expresses a requirement?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "You can bring a friend."
+    },
+    {
+     "id": "B",
+     "texto": "You might need a warm jacket."
+    },
+    {
+     "id": "C",
+     "texto": "You must bring your ID card."
+    },
+    {
+     "id": "D",
+     "texto": "You could arrive early."
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "«Must» expresa obligación. «Can», «might» y «could» expresan permiso o posibilidad.",
+   "fuenteMineduc": "Student's Book Inglés 3.º y 4.º medio 2026 (MINEDUC), págs. 35 y 41"
+  },
+  {
+   "id": "4m-ing-oa3-001",
+   "oaId": "ing-4m-oa3",
+   "familia": "first-forma",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "basico",
+   "enunciado": "Complete: «If it rains tomorrow, we ____ the match».",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "will cancel"
+    },
+    {
+     "id": "B",
+     "texto": "would cancel"
+    },
+    {
+     "id": "C",
+     "texto": "cancelled"
+    },
+    {
+     "id": "D",
+     "texto": "will cancelled"
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "First conditional: if + present simple, will + verbo base. Habla de una consecuencia futura probable.",
+   "pistas": [
+    "Mira el verbo después de «if».",
+    "«Tomorrow» indica futuro.",
+    "Después de «will» va el verbo base."
+   ],
+   "fuenteMineduc": "Get Real! English 3.º y 4.º medio, Student's Book (MINEDUC), pág. 94"
+  },
+  {
+   "id": "4m-ing-oa3-002",
+   "oaId": "ing-4m-oa3",
+   "familia": "second-forma",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "basico",
+   "enunciado": "Complete: «If I ____ more time, I would learn Japanese».",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "have"
+    },
+    {
+     "id": "B",
+     "texto": "will have"
+    },
+    {
+     "id": "C",
+     "texto": "would have"
+    },
+    {
+     "id": "D",
+     "texto": "had"
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "Second conditional: if + past simple, would + verbo base. Es una situación imaginaria: ahora no tengo tiempo.",
+   "pistas": [
+    "¿Qué indica «would learn»?",
+    "Es una situación imaginaria.",
+    "Usa el pasado de «have»."
+   ],
+   "fuenteMineduc": "Get Real! English 3.º y 4.º medio, Student's Book (MINEDUC), pág. 176"
+  },
+  {
+   "id": "4m-ing-oa3-003",
+   "oaId": "ing-4m-oa3",
+   "familia": "elegir-condicional",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "Tu amiga tiene entrada para el concierto del sábado, pero está un poco enferma. ¿Qué oración describe mejor la situación?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "If she felt better, she would go."
+    },
+    {
+     "id": "B",
+     "texto": "If she feels better, she will go."
+    },
+    {
+     "id": "C",
+     "texto": "If she will feel better, she goes."
+    },
+    {
+     "id": "D",
+     "texto": "If she feels better, she would went."
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "Es un plan posible para el futuro, así que corresponde el first conditional.",
+   "pistas": [
+    "¿Es una situación posible o imaginaria?",
+    "Ella ya tiene la entrada.",
+    "If + presente, will + verbo base."
+   ],
+   "fuenteMineduc": "Student's Book Inglés 3.º y 4.º medio 2026 (MINEDUC), págs. 15 y 21"
+  },
+  {
+   "id": "4m-ing-oa3-004",
+   "oaId": "ing-4m-oa3",
+   "familia": "unless",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "Which sentence means the same as «If you don't hurry, you will miss the bus»?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Unless you hurry, you will miss the bus."
+    },
+    {
+     "id": "B",
+     "texto": "Unless you don't hurry, you will miss the bus."
+    },
+    {
+     "id": "C",
+     "texto": "Unless you hurry, you won't miss the bus."
+    },
+    {
+     "id": "D",
+     "texto": "If you hurry, you will miss the bus."
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "«Unless» equivale a «if not». Por eso el verbo que sigue va en afirmativo.",
+   "pistas": [
+    "Unless = if not.",
+    "No uses dos negaciones.",
+    "La consecuencia no cambia."
+   ],
+   "fuenteMineduc": "Get Real! English 3.º y 4.º medio, Student's Book (MINEDUC), pág. 98"
+  },
+  {
+   "id": "4m-ing-oa3-005",
+   "oaId": "ing-4m-oa3",
+   "familia": "zero",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "Which sentence describes something that is always true?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "If you heat the ice, I will be happy."
+    },
+    {
+     "id": "B",
+     "texto": "If I had ice, I would make lemonade."
+    },
+    {
+     "id": "C",
+     "texto": "If you heat ice, it melts."
+    },
+    {
+     "id": "D",
+     "texto": "If it is hot, we will buy some ice."
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "Zero conditional: presente en las dos partes. Se usa para hechos generales y científicos.",
+   "pistas": [
+    "Busca presente en ambas partes.",
+    "Una verdad general no depende de una persona.",
+    "Piensa en un hecho científico."
+   ],
+   "fuenteMineduc": "Get Real! English 3.º y 4.º medio, Student's Book (MINEDUC), pág. 94"
+  },
+  {
+   "id": "4m-ing-oa3-006",
+   "oaId": "ing-4m-oa3",
+   "familia": "consejo",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "basico",
+   "enunciado": "Your friend is nervous about an interview. Which sentence gives advice?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "If I were you, I practised tonight."
+    },
+    {
+     "id": "B",
+     "texto": "If I were you, I would practise tonight."
+    },
+    {
+     "id": "C",
+     "texto": "If I am you, I will practise tonight."
+    },
+    {
+     "id": "D",
+     "texto": "If I would be you, I practise tonight."
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "«If I were you, I would…» es una forma cortés de dar un consejo. Significa «yo que tú…».",
+   "pistas": [
+    "Es una fórmula fija.",
+    "¿Cómo se dice «yo que tú»?",
+    "Lleva «were» y luego «would»."
+   ],
+   "fuenteMineduc": "Student's Book Inglés 3.º y 4.º medio 2026 (MINEDUC), págs. 21 y 48"
+  },
+  {
+   "id": "4m-ing-oa3-007",
+   "oaId": "ing-4m-oa3",
+   "familia": "conector",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "Complete: «Online courses are flexible. ____, they require a lot of discipline».",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Therefore"
+    },
+    {
+     "id": "B",
+     "texto": "Because"
+    },
+    {
+     "id": "C",
+     "texto": "For example"
+    },
+    {
+     "id": "D",
+     "texto": "However"
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "La primera oración da una ventaja y la segunda, una dificultad. «However» une ideas que contrastan.",
+   "pistas": [
+    "¿Las dos ideas van en la misma dirección?",
+    "Una es ventaja y la otra, dificultad.",
+    "Significa «sin embargo»."
+   ],
+   "fuenteMineduc": "Student's Book Inglés 3.º y 4.º medio 2026 (MINEDUC), pág. 37"
+  },
+  {
+   "id": "4m-ing-oa3-008",
+   "oaId": "ing-4m-oa3",
+   "familia": "although",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "Which sentence is correct?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Although it was expensive, but we bought it."
+    },
+    {
+     "id": "B",
+     "texto": "Although it was expensive, we bought it."
+    },
+    {
+     "id": "C",
+     "texto": "Despite it was expensive, we bought it."
+    },
+    {
+     "id": "D",
+     "texto": "However it was expensive, we bought it."
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "«Although» une dos ideas que contrastan y va seguido de sujeto y verbo.",
+   "pistas": [
+    "Un solo conector basta.",
+    "«Although» = «aunque».",
+    "Revisa qué viene después de cada conector."
+   ],
+   "fuenteMineduc": "Student's Book Inglés 3.º y 4.º medio 2026 (MINEDUC), págs. 37 y 39"
+  },
+  {
+   "id": "4m-ing-oa3-009",
+   "oaId": "ing-4m-oa3",
+   "familia": "interpretar-hipotesis",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "Read: «If our town had a train, I would study in the city». What do we know?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "The town will have a train soon."
+    },
+    {
+     "id": "B",
+     "texto": "The speaker studies in the city."
+    },
+    {
+     "id": "C",
+     "texto": "The town had a train in the past."
+    },
+    {
+     "id": "D",
+     "texto": "The town doesn't have a train."
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "El second conditional imagina algo distinto de la realidad. Si lo imagina, es porque hoy no hay tren.",
+   "pistas": [
+    "¿Es una situación real?",
+    "En esta estructura, el pasado no indica tiempo pasado.",
+    "Piensa en lo contrario de lo imaginado."
+   ],
+   "fuenteMineduc": "Student's Book Inglés 3.º y 4.º medio 2026 (MINEDUC), págs. 21 y 176"
+  },
+  {
+   "id": "4m-ing-oa3-010",
+   "oaId": "ing-4m-oa3",
+   "familia": "corregir-error",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "Find the mistake: «If we will save water, the garden will survive the summer».",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "«will survive» should be «survives»"
+    },
+    {
+     "id": "B",
+     "texto": "«If» should be «Unless»"
+    },
+    {
+     "id": "C",
+     "texto": "«will save» should be «save»"
+    },
+    {
+     "id": "D",
+     "texto": "«the summer» should be «summers»"
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "En el first conditional, «will» va solo en la consecuencia. Después de «if» se usa presente simple.",
+   "pistas": [
+    "Revisa la parte que empieza con «if».",
+    "¿Dónde va «will»?",
+    "Compara con «If it rains, we will…»."
+   ],
+   "fuenteMineduc": "Get Real! English 3.º y 4.º medio, Student's Book (MINEDUC), pág. 94"
+  },
+  {
+   "id": "4m-ing-oa3-e001",
+   "oaId": "ing-4m-oa3",
+   "familia": "ev-second",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "Complete: «If I lived near the sea, I ____ every day».",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "would swim"
+    },
+    {
+     "id": "B",
+     "texto": "will swim"
+    },
+    {
+     "id": "C",
+     "texto": "would swam"
+    },
+    {
+     "id": "D",
+     "texto": "swim"
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "«Lived» indica second conditional. La consecuencia lleva «would» y verbo base.",
+   "fuenteMineduc": "Get Real! English 3.º y 4.º medio, Student's Book (MINEDUC), pág. 176"
+  },
+  {
+   "id": "4m-ing-oa3-e002",
+   "oaId": "ing-4m-oa3",
+   "familia": "ev-unless",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "Complete: «You won't pass ____ you study».",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "if"
+    },
+    {
+     "id": "B",
+     "texto": "because"
+    },
+    {
+     "id": "C",
+     "texto": "unless"
+    },
+    {
+     "id": "D",
+     "texto": "although"
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "«Unless you study» equivale a «if you don't study»: no aprobarás a menos que estudies.",
+   "fuenteMineduc": "Get Real! English 3.º y 4.º medio, Student's Book (MINEDUC), pág. 98"
+  },
+  {
+   "id": "4m-ing-oa3-e003",
+   "oaId": "ing-4m-oa3",
+   "familia": "ev-conector",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "Complete: «The plan was cheap. ____, everybody accepted it».",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Therefore"
+    },
+    {
+     "id": "B",
+     "texto": "However"
+    },
+    {
+     "id": "C",
+     "texto": "Although"
+    },
+    {
+     "id": "D",
+     "texto": "Unless"
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "Que todos aceptaran es consecuencia de que era barato. «Therefore» significa «por lo tanto».",
+   "fuenteMineduc": "Student's Book Inglés 3.º y 4.º medio 2026 (MINEDUC), pág. 37"
+  },
+  {
+   "id": "4m-ing-oa4-001",
+   "oaId": "ing-4m-oa4",
+   "familia": "registro-formal",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "basico",
+   "enunciado": "Which sentence is appropriate for a formal email?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "I wanna know more about it, please."
+    },
+    {
+     "id": "B",
+     "texto": "Send me all the info as soon as you can, OK?"
+    },
+    {
+     "id": "C",
+     "texto": "Hey, can u tell me more about this?"
+    },
+    {
+     "id": "D",
+     "texto": "I would like to request more information."
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "«I would like to» es una forma cortés de pedir algo. No tiene abreviaturas ni expresiones coloquiales.",
+   "pistas": [
+    "Descarta abreviaturas.",
+    "Una petición formal no suena a orden.",
+    "«Would like» es más cortés que «want»."
+   ],
+   "fuenteMineduc": "Get Real! English 3.º y 4.º medio, Student's Book (MINEDUC), pág. 95"
+  },
+  {
+   "id": "4m-ing-oa4-002",
+   "oaId": "ing-4m-oa4",
+   "familia": "evidencia-carta",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "In a motivation letter, which sentence is the most convincing?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "I am the best and most responsible person you will meet."
+    },
+    {
+     "id": "B",
+     "texto": "I taught maths to ten younger students last year."
+    },
+    {
+     "id": "C",
+     "texto": "I have many skills that will be very useful."
+    },
+    {
+     "id": "D",
+     "texto": "I like helping and I think I am good at it."
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "Un ejemplo concreto demuestra experiencia y responsabilidad. El lector puede imaginar lo que hiciste.",
+   "pistas": [
+    "¿Cuál se puede comprobar?",
+    "Mostrar convence más que afirmar.",
+    "Busca números o acciones."
+   ],
+   "fuenteMineduc": "Student's Book Inglés 3.º y 4.º medio 2026 (MINEDUC), pág. 33"
+  },
+  {
+   "id": "4m-ing-oa4-003",
+   "oaId": "ing-4m-oa4",
+   "familia": "orden-carta",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "basico",
+   "enunciado": "¿Qué va en el primer párrafo de una carta de motivación?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "A qué postulas y por qué escribes."
+    },
+    {
+     "id": "B",
+     "texto": "Tu agradecimiento, la firma y la despedida."
+    },
+    {
+     "id": "C",
+     "texto": "Todos tus logros desde la básica."
+    },
+    {
+     "id": "D",
+     "texto": "Tus dudas sobre los horarios."
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "Quien lee debe saber de inmediato el motivo. Después vienen la experiencia, la motivación y el cierre.",
+   "pistas": [
+    "¿Qué necesita saber primero el lector?",
+    "Empieza por el propósito.",
+    "La despedida va al final."
+   ],
+   "fuenteMineduc": "Student's Book Inglés 3.º y 4.º medio 2026 (MINEDUC), págs. 33 y 37"
+  },
+  {
+   "id": "4m-ing-oa4-004",
+   "oaId": "ing-4m-oa4",
+   "familia": "contracciones",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "Rewrite formally: «I can't attend because I've got a test».",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "I can't attend 'cause I have a test."
+    },
+    {
+     "id": "B",
+     "texto": "I no can attend because I have test."
+    },
+    {
+     "id": "C",
+     "texto": "I cannot attend because I have a test."
+    },
+    {
+     "id": "D",
+     "texto": "I cannot to attend because I have a test."
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "En un texto formal se evitan las contracciones: «can't» pasa a «cannot» y «I've got» a «I have».",
+   "pistas": [
+    "Desarma las contracciones.",
+    "«Can't» = «cannot».",
+    "Después de «can» no va «to»."
+   ],
+   "fuenteMineduc": "Get Real! English 3.º y 4.º medio, Student's Book (MINEDUC), pág. 95"
+  },
+  {
+   "id": "4m-ing-oa4-005",
+   "oaId": "ing-4m-oa4",
+   "familia": "adecuar-lector",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "Vas a escribir a una fundación que protege bosques. ¿Qué motivación se adapta mejor?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "I want to work anywhere that accepts students."
+    },
+    {
+     "id": "B",
+     "texto": "I want to help your team restore native forests."
+    },
+    {
+     "id": "C",
+     "texto": "I want to improve my English and travel abroad."
+    },
+    {
+     "id": "D",
+     "texto": "I want to join because your website looks really great."
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "Conecta tu interés con el trabajo real de la fundación. Muestra que sabes a quién le escribes.",
+   "pistas": [
+    "¿Cuál menciona lo que hace la fundación?",
+    "Piensa en qué busca quien lee.",
+    "Evita frases que sirvan para todos."
+   ],
+   "fuenteMineduc": "Student's Book Inglés 3.º y 4.º medio 2026 (MINEDUC), pág. 34"
+  },
+  {
+   "id": "4m-ing-oa4-006",
+   "oaId": "ing-4m-oa4",
+   "familia": "look-forward",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "Complete the closing: «I look forward to ____ from you».",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "hear"
+    },
+    {
+     "id": "B",
+     "texto": "heard"
+    },
+    {
+     "id": "C",
+     "texto": "will hear"
+    },
+    {
+     "id": "D",
+     "texto": "hearing"
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "En «look forward to», la palabra «to» es preposición. Por eso el verbo siguiente lleva -ing.",
+   "pistas": [
+    "Es una expresión fija.",
+    "Aquí «to» no forma el infinitivo.",
+    "Usa la forma -ing."
+   ],
+   "fuenteMineduc": "Get Real! English 3.º y 4.º medio, Student's Book (MINEDUC), pág. 95"
+  },
+  {
+   "id": "4m-ing-oa4-007",
+   "oaId": "ing-4m-oa4",
+   "familia": "saludo-despedida",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "basico",
+   "enunciado": "You don't know the name of the person who will read your letter. How do you start?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Hello everybody, how are you?"
+    },
+    {
+     "id": "B",
+     "texto": "Dear Selection Committee,"
+    },
+    {
+     "id": "C",
+     "texto": "My dear friend,"
+    },
+    {
+     "id": "D",
+     "texto": "Best regards,"
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "«Dear» seguido del cargo o equipo es un saludo formal cuando no sabes el nombre.",
+   "pistas": [
+    "Descarta la despedida.",
+    "Puedes nombrar el cargo o el equipo.",
+    "Debe ser respetuoso."
+   ],
+   "fuenteMineduc": "Get Real! English 3.º y 4.º medio, Student's Book (MINEDUC), pág. 95"
+  },
+  {
+   "id": "4m-ing-oa4-008",
+   "oaId": "ing-4m-oa4",
+   "familia": "cohesion",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "Which connector completes the idea? «I have worked with children. ____, I speak basic sign language».",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "However"
+    },
+    {
+     "id": "B",
+     "texto": "Therefore"
+    },
+    {
+     "id": "C",
+     "texto": "Although"
+    },
+    {
+     "id": "D",
+     "texto": "In addition"
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "Las dos oraciones presentan fortalezas. «In addition» agrega una idea a la anterior.",
+   "pistas": [
+    "¿La segunda idea suma, contrasta o concluye?",
+    "Son dos cualidades positivas.",
+    "Significa «además»."
+   ],
+   "fuenteMineduc": "Student's Book Inglés 3.º y 4.º medio 2026 (MINEDUC), págs. 37 y 95"
+  },
+  {
+   "id": "4m-ing-oa4-009",
+   "oaId": "ing-4m-oa4",
+   "familia": "peticion-cortes",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "Which question is the most polite in a formal email?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Can you send me that form right now?"
+    },
+    {
+     "id": "B",
+     "texto": "Why didn't you send me the form yet?"
+    },
+    {
+     "id": "C",
+     "texto": "Could you send me the application form?"
+    },
+    {
+     "id": "D",
+     "texto": "You will send me the form, right?"
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "«Could you…?» suaviza la petición y deja que la otra persona decida.",
+   "pistas": [
+    "Compara cómo se sentiría quien lee.",
+    "«Could» es más cortés que «can».",
+    "Descarta reclamos y apuros."
+   ],
+   "fuenteMineduc": "Get Real! English 3.º y 4.º medio, Student's Book (MINEDUC), pág. 95"
+  },
+  {
+   "id": "4m-ing-oa4-010",
+   "oaId": "ing-4m-oa4",
+   "familia": "mejorar-parrafo",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "Read: «I am responsible. I am creative. I am good at teams». How can this paragraph improve?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Give one example that shows these qualities."
+    },
+    {
+     "id": "B",
+     "texto": "Add more adjectives, such as kind, smart and friendly."
+    },
+    {
+     "id": "C",
+     "texto": "Write the same sentences in capital letters."
+    },
+    {
+     "id": "D",
+     "texto": "Start every sentence with «I think that»."
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "Un ejemplo, como organizar una feria con un equipo, muestra las tres cualidades y evita repetir «I am».",
+   "pistas": [
+    "El problema es que solo afirma.",
+    "¿Cómo podría demostrarlo?",
+    "Una acción concreta vale más que tres adjetivos."
+   ],
+   "fuenteMineduc": "Get Real! English 3.º y 4.º medio, Student's Book (MINEDUC), págs. 95 y 41"
+  },
+  {
+   "id": "4m-ing-oa4-e001",
+   "oaId": "ing-4m-oa4",
+   "familia": "ev-cierre",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "Which is the best closing for a formal letter?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Answer me quickly, please, I can't wait. Bye!"
+    },
+    {
+     "id": "B",
+     "texto": "That's all. See you around,"
+    },
+    {
+     "id": "C",
+     "texto": "I look forward to your reply. Best regards,"
+    },
+    {
+     "id": "D",
+     "texto": "I hope you choose me!!! Kisses,"
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "Expresa una expectativa cordial y usa una despedida formal, sin exclamaciones ni expresiones de confianza.",
+   "fuenteMineduc": "Get Real! English 3.º y 4.º medio, Student's Book (MINEDUC), pág. 95"
+  },
+  {
+   "id": "4m-ing-oa4-e002",
+   "oaId": "ing-4m-oa4",
+   "familia": "ev-formal",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "Choose the most formal option.",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "I am writing to apply for the position."
+    },
+    {
+     "id": "B",
+     "texto": "I'm writing to you 'cause I want the job."
+    },
+    {
+     "id": "C",
+     "texto": "I wanna apply for this cool job."
+    },
+    {
+     "id": "D",
+     "texto": "Here I am, ready for the job!"
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "Indica el propósito, no usa contracciones y emplea «apply for the position», una expresión habitual.",
+   "fuenteMineduc": "Get Real! English 3.º y 4.º medio, Student's Book (MINEDUC), pág. 95"
+  },
+  {
+   "id": "4m-ing-oa4-e003",
+   "oaId": "ing-4m-oa4",
+   "familia": "ev-concreto",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "Which sentence gives concrete evidence?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "I am an excellent, creative and natural leader."
+    },
+    {
+     "id": "B",
+     "texto": "I have always been very organised."
+    },
+    {
+     "id": "C",
+     "texto": "I would love to organise many events."
+    },
+    {
+     "id": "D",
+     "texto": "I organised a book fair for 200 students."
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "Describe una acción y su alcance. Las demás son opiniones sobre uno mismo o deseos.",
+   "fuenteMineduc": "Student's Book Inglés 3.º y 4.º medio 2026 (MINEDUC), pág. 33"
+  }
+ ],
+ "prerrequisitos": [
+  {
+   "leccion": "ing-4m-oa1",
+   "requiere": [
+    "ing-3m-oa1",
+    "ing-2m-oa9"
+   ],
+   "motivo": "Lee con un propósito a partir de estrategias de comprensión ya practicadas."
+  },
+  {
+   "leccion": "ing-4m-oa3",
+   "requiere": [
+    "ing-3m-oa3"
+   ],
+   "motivo": "Usa condicionales y conectores sobre las estructuras de 3.º medio."
+  },
+  {
+   "leccion": "ing-4m-oa4",
+   "requiere": [
+    "ing-3m-oa4",
+    "ing-2m-oa13"
+   ],
+   "motivo": "Escribe textos formales a partir de textos guiados."
+  }
+ ],
+ "errores": [
+  {
+   "pregunta": "4m-ing-oa1-001",
+   "alternativas": {
+    "A": "Es el día en que comienza el campamento, no el plazo.",
+    "B": "Es el día en que termina el campamento.",
+    "D": "El 18 aparece en las edades: 15 a 18 años."
+   }
+  },
+  {
+   "pregunta": "4m-ing-oa1-002",
+   "alternativas": {
+    "B": "«Not required» significa que no se exige.",
+    "C": "«16 or older» incluye a quienes tienen 17.",
+    "D": "La edad sí lo es: lo indica «must»."
+   }
+  },
+  {
+   "pregunta": "4m-ing-oa1-003",
+   "alternativas": {
+    "A": "El texto dice «we loved our little café».",
+    "B": "«Closed the doors» indica cierre. No se menciona un traslado.",
+    "C": "En junio cerró, no abrió."
+   }
+  },
+  {
+   "pregunta": "4m-ing-oa1-004",
+   "alternativas": {
+    "A": "No se menciona el precio.",
+    "C": "La persona la conserva hace diez años.",
+    "D": "No hay ninguna pista sobre el peso."
+   }
+  },
+  {
+   "pregunta": "4m-ing-oa1-005",
+   "alternativas": {
+    "B": "El texto habla de lo que pasaría sin abejas, no de los precios de hoy.",
+    "C": "No se dice nada parecido.",
+    "D": "Es un dato de apoyo. La idea principal explica por qué importa."
+   }
+  },
+  {
+   "pregunta": "4m-ing-oa1-006",
+   "alternativas": {
+    "A": "Sirve para saber de qué trata el folleto, no para hallar un dato exacto.",
+    "B": "Funciona, pero toma mucho más tiempo que el necesario.",
+    "D": "No hace falta traducir todo para encontrar una hora."
+   }
+  },
+  {
+   "pregunta": "4m-ing-oa1-007",
+   "alternativas": {
+    "A": "Está dicho de forma explícita.",
+    "C": "Está dicho casi con las mismas palabras.",
+    "D": "No está dicho ni se puede deducir: no hay cifras."
+   }
+  },
+  {
+   "pregunta": "4m-ing-oa1-008",
+   "alternativas": {
+    "A": "No hay personajes ni hechos en secuencia.",
+    "B": "No da instrucciones: ofrece hacerlo.",
+    "C": "El precio se informa como parte de la oferta."
+   }
+  },
+  {
+   "pregunta": "4m-ing-oa1-009",
+   "alternativas": {
+    "A": "Coincide con su horario de clases y exige dos años de experiencia.",
+    "C": "Job B choca con sus clases y pide experiencia.",
+    "D": "Job A es de fin de semana y no exige experiencia."
+   }
+  },
+  {
+   "pregunta": "4m-ing-oa1-010",
+   "alternativas": {
+    "A": "«However» introduce un reparo.",
+    "B": "Dice que suena prometedora. No la rechaza.",
+    "C": "Expresa una valoración y una duda."
+   }
+  },
+  {
+   "pregunta": "4m-ing-oa3-001",
+   "alternativas": {
+    "B": "«Would» va con pasado simple. Aquí «rains» está en presente.",
+    "C": "Es pasado, y la oración habla de mañana.",
+    "D": "Después de «will» va el verbo base, sin -ed."
+   }
+  },
+  {
+   "pregunta": "4m-ing-oa3-002",
+   "alternativas": {
+    "A": "Con «would» en la otra parte, el verbo va en pasado simple.",
+    "B": "No se usa «will» después de «if» en estas oraciones.",
+    "C": "«Would» va en la consecuencia, no después de «if»."
+   }
+  },
+  {
+   "pregunta": "4m-ing-oa3-003",
+   "alternativas": {
+    "A": "Presenta como poco probable que mejore. Aquí es una posibilidad real.",
+    "C": "«Will» no va después de «if» en este caso.",
+    "D": "Después de «would» va el verbo base: «go»."
+   }
+  },
+  {
+   "pregunta": "4m-ing-oa3-004",
+   "alternativas": {
+    "B": "«Unless» ya es negativo. Con «don't», el sentido se invierte.",
+    "C": "Dice lo contrario: que sin apurarte no lo perderías.",
+    "D": "Afirma que apurarte hará que lo pierdas."
+   }
+  },
+  {
+   "pregunta": "4m-ing-oa3-005",
+   "alternativas": {
+    "A": "Es una consecuencia particular, no una verdad general.",
+    "B": "Es una situación imaginaria.",
+    "D": "Es un plan posible para una ocasión."
+   }
+  },
+  {
+   "pregunta": "4m-ing-oa3-006",
+   "alternativas": {
+    "A": "Falta «would» antes del verbo.",
+    "C": "La fórmula para aconsejar es «If I were you».",
+    "D": "«Would» no va después de «if»."
+   }
+  },
+  {
+   "pregunta": "4m-ing-oa3-007",
+   "alternativas": {
+    "A": "Indica consecuencia. La disciplina no es resultado de la flexibilidad.",
+    "B": "Introduce una causa y no se usa así, entre un punto y una coma.",
+    "C": "Anuncia un ejemplo. Aquí hay un contraste."
+   }
+  },
+  {
+   "pregunta": "4m-ing-oa3-008",
+   "alternativas": {
+    "A": "En inglés no se usan «although» y «but» juntos.",
+    "C": "Después de «despite» va un sustantivo o -ing, no una oración.",
+    "D": "«However» no une así dos partes de una misma oración."
+   }
+  },
+  {
+   "pregunta": "4m-ing-oa3-009",
+   "alternativas": {
+    "A": "No se habla de un plan, sino de una situación imaginaria.",
+    "B": "«Would study» muestra que no lo hace ahora.",
+    "C": "«Had» no habla del pasado: marca que es imaginario."
+   }
+  },
+  {
+   "pregunta": "4m-ing-oa3-010",
+   "alternativas": {
+    "A": "La consecuencia sí lleva «will» en first conditional.",
+    "B": "Cambiaría el sentido: el jardín sobreviviría si no ahorran agua.",
+    "D": "No hay un error en esa expresión."
+   }
+  },
+  {
+   "pregunta": "4m-ing-oa4-001",
+   "alternativas": {
+    "A": "«Wanna» es coloquial, aunque se agregue «please».",
+    "B": "Es una orden y suena brusca.",
+    "C": "«Hey» y «u» son propios de un chat."
+   }
+  },
+  {
+   "pregunta": "4m-ing-oa4-002",
+   "alternativas": {
+    "A": "Exagera y no entrega pruebas.",
+    "C": "Es vaga: no dice cuáles son las habilidades.",
+    "D": "Expresa interés, pero no muestra un hecho."
+   }
+  },
+  {
+   "pregunta": "4m-ing-oa4-003",
+   "alternativas": {
+    "B": "Va al final de la carta.",
+    "C": "La experiencia va en el segundo párrafo y debe ser seleccionada.",
+    "D": "No es el propósito de la carta. Se pueden consultar aparte."
+   }
+  },
+  {
+   "pregunta": "4m-ing-oa4-004",
+   "alternativas": {
+    "A": "Mantiene la contracción y agrega «'cause», que es coloquial.",
+    "B": "El orden es incorrecto y falta el artículo «a».",
+    "D": "Después de «cannot» no se usa «to»."
+   }
+  },
+  {
+   "pregunta": "4m-ing-oa4-005",
+   "alternativas": {
+    "A": "Sirve para cualquier lugar y no muestra interés por la fundación.",
+    "C": "Habla solo de tu beneficio, sin relación con los bosques.",
+    "D": "Es un motivo superficial."
+   }
+  },
+  {
+   "pregunta": "4m-ing-oa4-006",
+   "alternativas": {
+    "A": "Después de «look forward to» va -ing.",
+    "B": "No corresponde un pasado en esta expresión.",
+    "C": "No se usa «will» después de «to»."
+   }
+  },
+  {
+   "pregunta": "4m-ing-oa4-007",
+   "alternativas": {
+    "A": "Es amistoso, pero poco formal para una postulación.",
+    "C": "No conoces a la persona.",
+    "D": "Es una despedida, no un saludo."
+   }
+  },
+  {
+   "pregunta": "4m-ing-oa4-008",
+   "alternativas": {
+    "A": "Marca contraste, y aquí se suma otra fortaleza.",
+    "B": "Hablar lengua de señas no es consecuencia de lo anterior.",
+    "C": "Necesita unir dos partes en una misma oración."
+   }
+  },
+  {
+   "pregunta": "4m-ing-oa4-009",
+   "alternativas": {
+    "A": "«Right now» presiona a quien lee.",
+    "B": "Suena a reclamo, no a una petición.",
+    "D": "Da por hecho que lo harán. No pide: exige."
+   }
+  },
+  {
+   "pregunta": "4m-ing-oa4-010",
+   "alternativas": {
+    "B": "Agrega más afirmaciones sin demostrar ninguna.",
+    "C": "No mejora el contenido y resulta poco cortés.",
+    "D": "Repite la estructura y suena menos seguro."
+   }
+  },
+  {
+   "pregunta": "ing-4m-oa1-p1",
+   "alternativas": {
+    "b": "El aviso no menciona hablantes nativos.",
+    "c": "El impacto práctico exige que el proyecto se pueda realizar."
+   }
+  },
+  {
+   "pregunta": "ing-4m-oa1-p2",
+   "alternativas": {
+    "b": "Las notas al pie rara vez contienen los requisitos principales.",
+    "c": "Los adjetivos no indican plazos ni condiciones."
+   }
+  },
+  {
+   "pregunta": "ing-4m-oa1-c1",
+   "alternativas": {
+    "b": "Una multa sería «fine» o «penalty».",
+    "c": "Un examen sería «test» o «exam»."
+   }
+  },
+  {
+   "pregunta": "ing-4m-oa1-c2",
+   "alternativas": {
+    "b": "Una sugerencia usaría «should» o «could».",
+    "c": "«Must» habla de una obligación actual, no del pasado."
+   }
+  },
+  {
+   "pregunta": "ing-4m-oa1-c3",
+   "alternativas": {
+    "b": "Una inferencia no puede ir contra lo que dice el texto.",
+    "c": "Sin pistas, es una invención."
+   }
+  },
+  {
+   "pregunta": "ing-4m-oa3-p1",
+   "alternativas": {
+    "b": "Mezcla presente con «would» y agrega -ed después de «would».",
+    "c": "«Would» no va después de «if»."
+   }
+  },
+  {
+   "pregunta": "ing-4m-oa3-p2",
+   "alternativas": {
+    "b": "«Unless» ya es negativo: con «do not» cambia el sentido.",
+    "c": "«Although» indica contraste, no condición."
+   }
+  },
+  {
+   "pregunta": "ing-4m-oa3-c1",
+   "alternativas": {
+    "b": "La fórmula lleva «were» y «would», no «will be».",
+    "c": "«Unless» significa «a menos que» y no sirve para aconsejar."
+   }
+  },
+  {
+   "pregunta": "ing-4m-oa3-c2",
+   "alternativas": {
+    "b": "Después de «will» el verbo va sin «to»: «will stay» es correcto.",
+    "c": "«Tomorrow» está bien, porque se habla del futuro."
+   }
+  },
+  {
+   "pregunta": "ing-4m-oa3-c3",
+   "alternativas": {
+    "b": "«Therefore» expresa consecuencia.",
+    "c": "«Because» expresa causa."
+   }
+  },
+  {
+   "pregunta": "ing-4m-oa4-p1",
+   "alternativas": {
+    "b": "El saludo solo abre la carta.",
+    "c": "La firma identifica a quien escribe, no demuestra experiencia."
+   }
+  },
+  {
+   "pregunta": "ing-4m-oa4-p2",
+   "alternativas": {
+    "b": "«Text me back» y «ASAP» son informales y suenan a orden.",
+    "c": "«Whatever» muestra desinterés."
+   }
+  },
+  {
+   "pregunta": "ing-4m-oa4-c1",
+   "alternativas": {
+    "b": "«Cuz» y «wanna» son coloquiales.",
+    "c": "Faltan el sujeto y la estructura de una oración completa."
+   }
+  },
+  {
+   "pregunta": "ing-4m-oa4-c2",
+   "alternativas": {
+    "b": "No se puede comenzar por el cierre.",
+    "c": "La apertura debe ir antes que la experiencia."
+   }
+  },
+  {
+   "pregunta": "ing-4m-oa4-c3",
+   "alternativas": {
+    "b": "Toda oración formal necesita un verbo.",
+    "c": "Los lectores leen textos completos: lo importante es que sean claros."
+   }
+  }
+ ],
+ "explicaciones": [
+  {
+   "modulo": 1,
+   "pregunta": "Explica con tus palabras, en español, la diferencia entre «If I win, I will travel» y «If I won, I would travel». Después inventa un ejemplo en inglés para cada una.",
+   "pauta": [
+    "Dice que la primera presenta algo posible en el futuro.",
+    "Dice que la segunda imagina algo poco probable o irreal.",
+    "Usa presente y «will» en un ejemplo, y pasado y «would» en el otro.",
+    "No escribe «will» ni «would» después de «if»."
+   ]
+  },
+  {
+   "modulo": 2,
+   "pregunta": "Una compañera envió este correo a una fundación: «Hi! I wanna work with you, I'm super good. Bye». Explícale con tus palabras qué cambiarías y por qué. Incluye dos frases corregidas en inglés.",
+   "pauta": [
+    "Señala que el registro es demasiado informal.",
+    "Cambia el saludo y la despedida por fórmulas formales.",
+    "Reemplaza «I'm super good» por un ejemplo concreto.",
+    "Menciona el propósito desde el comienzo."
+   ]
+  }
+ ]
+}
