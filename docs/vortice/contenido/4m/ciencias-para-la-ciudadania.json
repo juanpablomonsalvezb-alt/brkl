@@ -1,0 +1,1156 @@
+{
+ "curso": "4m",
+ "asignatura": "ciencias-para-la-ciudadania",
+ "preguntas": [
+  {
+   "id": "4m-cie-oa2-001",
+   "oaId": "cie-4m-oa2",
+   "familia": "diagnostico",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "basico",
+   "enunciado": "Un curso quiere reducir la basura del colegio. ¿Qué deberían hacer primero?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Comprar basureros de colores para cada sala."
+    },
+    {
+     "id": "B",
+     "texto": "Publicar una campaña en las redes del colegio."
+    },
+    {
+     "id": "C",
+     "texto": "Pesar y clasificar los residuos de una semana."
+    },
+    {
+     "id": "D",
+     "texto": "Premiar al curso que bote menos basura."
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "El diagnóstico muestra cuál es el problema real y entrega un punto de partida para comparar después.",
+   "pistas": [
+    "¿Qué información falta para decidir?",
+    "Piensa en un dato que se pueda comparar más tarde.",
+    "Primero se mide y luego se actúa."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Ciencias para la Ciudadanía 3.º y 4.º medio 2026 (MINEDUC), págs. 24 y 30"
+  },
+  {
+   "id": "4m-cie-oa2-002",
+   "oaId": "cie-4m-oa2",
+   "familia": "porcentaje-residuos",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "En una semana, un liceo generó 80 kg de residuos: 48 kg orgánicos, 20 kg de papel y 12 kg de otros. ¿Qué acción atacaría la mayor parte del problema?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Compostar los orgánicos, que son el 60 %."
+    },
+    {
+     "id": "B",
+     "texto": "Reciclar el papel, que es el 48 %."
+    },
+    {
+     "id": "C",
+     "texto": "Compostar los orgánicos, que son el 48 %."
+    },
+    {
+     "id": "D",
+     "texto": "Reducir los otros, que son el 12 %."
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "48 ÷ 80 = 0,6, o sea 60 %. Como los orgánicos son la mayor parte, el compostaje tiene el mayor potencial.",
+   "pistas": [
+    "Compara cada masa con el total de 80 kg.",
+    "No confundas kilos con porcentaje.",
+    "Divide 48 por 80."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Ciencias para la Ciudadanía 3.º y 4.º medio 2026 (MINEDUC), págs. 30 y 34"
+  },
+  {
+   "id": "4m-cie-oa2-003",
+   "oaId": "cie-4m-oa2",
+   "familia": "residuo-desecho",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "basico",
+   "enunciado": "Según la diferencia entre residuo y desecho, ¿cuál de estos es un residuo?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Una mascarilla usada en un hospital."
+    },
+    {
+     "id": "B",
+     "texto": "Un pañal sucio."
+    },
+    {
+     "id": "C",
+     "texto": "Un plato de loza quebrado en trozos pequeños."
+    },
+    {
+     "id": "D",
+     "texto": "Un frasco de vidrio limpio y entero."
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "Un residuo todavía puede reutilizarse o transformarse. Un desecho ya no tiene un uso posible.",
+   "pistas": [
+    "¿Cuál puede tener otra vida útil?",
+    "Descarta los que implican riesgo sanitario.",
+    "Uno se puede lavar y volver a llenar."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Ciencias para la Ciudadanía 3.º y 4.º medio 2026 (MINEDUC), pág. 25"
+  },
+  {
+   "id": "4m-cie-oa2-004",
+   "oaId": "cie-4m-oa2",
+   "familia": "economia-circular-orden",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "Una cafetería quiere aplicar economía circular. ¿Qué medida evita más residuos desde el origen?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Reciclar los vasos desechables al final del día."
+    },
+    {
+     "id": "B",
+     "texto": "Ofrecer tazas que se lavan y se vuelven a usar."
+    },
+    {
+     "id": "C",
+     "texto": "Usar vasos desechables de color verde."
+    },
+    {
+     "id": "D",
+     "texto": "Enviar los vasos a un relleno sanitario autorizado."
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "Reducir y reutilizar van antes que reciclar, porque evitan fabricar un producto nuevo y tratarlo después.",
+   "pistas": [
+    "Piensa en qué medida impide que aparezca el residuo.",
+    "Reciclar ocurre cuando el residuo ya existe.",
+    "¿Cuál opción se usa muchas veces?"
+   ],
+   "fuenteMineduc": "Texto del Estudiante Ciencias para la Ciudadanía 3.º y 4.º medio 2026 (MINEDUC), pág. 27"
+  },
+  {
+   "id": "4m-cie-oa2-005",
+   "oaId": "cie-4m-oa2",
+   "familia": "servicio-ecosistemico",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "basico",
+   "enunciado": "Un humedal retiene el agua de una lluvia intensa y evita que se inunde un barrio. ¿Cómo se llama ese beneficio?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Servicio ecosistémico"
+    },
+    {
+     "id": "B",
+     "texto": "Economía circular"
+    },
+    {
+     "id": "C",
+     "texto": "Huella de carbono"
+    },
+    {
+     "id": "D",
+     "texto": "Recurso no renovable"
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "Los servicios ecosistémicos son beneficios que las personas reciben de la naturaleza, como regular el agua o dar refugio a la fauna.",
+   "pistas": [
+    "El beneficio viene de un ecosistema.",
+    "El humedal hace un trabajo útil sin que nadie lo construya.",
+    "El nombre une «servicio» y «ecosistema»."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Ciencias para la Ciudadanía 3.º y 4.º medio 2026 (MINEDUC), págs. 20 y 38"
+  },
+  {
+   "id": "4m-cie-oa2-006",
+   "oaId": "cie-4m-oa2",
+   "familia": "uso-sostenible",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "¿Por qué una veda del loco es una medida de uso sostenible?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Porque prohíbe para siempre su extracción."
+    },
+    {
+     "id": "B",
+     "texto": "Porque aumenta el precio de venta del producto."
+    },
+    {
+     "id": "C",
+     "texto": "Porque da tiempo a que la especie se reproduzca."
+    },
+    {
+     "id": "D",
+     "texto": "Porque convierte al loco en un recurso no renovable."
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "Un recurso renovable se agota si se extrae más rápido de lo que se repone. La veda da tiempo para que la población se recupere.",
+   "pistas": [
+    "¿Qué hace la especie mientras no la pescan?",
+    "Compara la velocidad de extracción con la de reposición.",
+    "La medida es temporal."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Ciencias para la Ciudadanía 3.º y 4.º medio 2026 (MINEDUC), pág. 27"
+  },
+  {
+   "id": "4m-cie-oa2-007",
+   "oaId": "cie-4m-oa2",
+   "familia": "indicador-comparable",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "Un liceo gastó 90 m³ de agua en marzo con 600 estudiantes. Tras reparar fugas, gastó 84 m³ en abril con 700. ¿Cuál es la mejor conclusión?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "El ahorro real fue de solo 6 m³, así que casi no funcionó."
+    },
+    {
+     "id": "B",
+     "texto": "El consumo por estudiante bajó de 150 a 120 litros."
+    },
+    {
+     "id": "C",
+     "texto": "El consumo aumentó, porque asistieron más estudiantes."
+    },
+    {
+     "id": "D",
+     "texto": "No se puede comparar, porque cambió la matrícula."
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "90.000 L ÷ 600 = 150 L y 84.000 L ÷ 700 = 120 L. El indicador por persona permite comparar meses con distinta matrícula.",
+   "pistas": [
+    "1 m³ equivale a 1.000 litros.",
+    "Calcula el consumo de cada mes por estudiante.",
+    "Divide 90.000 por 600 y 84.000 por 700."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Ciencias para la Ciudadanía 3.º y 4.º medio 2026 (MINEDUC), págs. 30 y 38"
+  },
+  {
+   "id": "4m-cie-oa2-008",
+   "oaId": "cie-4m-oa2",
+   "familia": "variable-controlada",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "Un grupo prueba si cubrir el suelo con hojas reduce el riego de la huerta. ¿Qué diseño entrega mejor evidencia?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Un cantero cubierto al sol y otro sin cubrir a la sombra."
+    },
+    {
+     "id": "B",
+     "texto": "Un solo cantero cubierto durante un mes."
+    },
+    {
+     "id": "C",
+     "texto": "Dos canteros cubiertos con plantas diferentes."
+    },
+    {
+     "id": "D",
+     "texto": "Dos canteros iguales, uno cubierto y otro sin cubrir."
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "Para atribuir el cambio a la cubierta, todo lo demás debe mantenerse igual: plantas, luz, tamaño y suelo.",
+   "pistas": [
+    "¿Qué es lo único que debe cambiar?",
+    "Se necesita un punto de comparación.",
+    "Revisa cuántas diferencias tiene cada diseño."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Ciencias para la Ciudadanía 3.º y 4.º medio 2026 (MINEDUC), págs. 9 y 30"
+  },
+  {
+   "id": "4m-cie-oa2-009",
+   "oaId": "cie-4m-oa2",
+   "familia": "participacion-local",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "Una fundación instaló filtros de agua en un pueblo sin consultar a sus habitantes. Al año, nadie los usaba. ¿Qué faltó en el proyecto?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Comprar filtros de una marca más conocida."
+    },
+    {
+     "id": "B",
+     "texto": "Diseñarlo y mantenerlo con la comunidad."
+    },
+    {
+     "id": "C",
+     "texto": "Hacer una ceremonia de inauguración más grande."
+    },
+    {
+     "id": "D",
+     "texto": "Instalar el doble de filtros en cada casa."
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "Un proyecto sostenible considera las necesidades y saberes de quienes viven ahí, y define su mantención.",
+   "pistas": [
+    "El equipo funcionaba, pero nadie lo usaba.",
+    "¿A quién no se le preguntó?",
+    "Piensa en qué pasa después de instalar."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Ciencias para la Ciudadanía 3.º y 4.º medio 2026 (MINEDUC), págs. 24, 40 y 41"
+  },
+  {
+   "id": "4m-cie-oa2-010",
+   "oaId": "cie-4m-oa2",
+   "familia": "tres-dimensiones",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "Un proyecto cambia la leña por termos solares en un pueblo: mejora el aire, ahorra dinero y permite producir más queso. ¿Por qué es un buen ejemplo de desarrollo sostenible?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Porque usa una tecnología moderna y costosa."
+    },
+    {
+     "id": "B",
+     "texto": "Porque deja de usar los recursos del entorno."
+    },
+    {
+     "id": "C",
+     "texto": "Porque solo busca proteger el bosque nativo."
+    },
+    {
+     "id": "D",
+     "texto": "Porque mejora ambiente, vida y economía."
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "El desarrollo sostenible reúne tres dimensiones: ambiente, sociedad y economía. Aquí se ven en el aire limpio, el bienestar y el queso.",
+   "pistas": [
+    "Clasifica cada beneficio del enunciado.",
+    "Son tres dimensiones.",
+    "Aire, calidad de vida y producción."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Ciencias para la Ciudadanía 3.º y 4.º medio 2026 (MINEDUC), págs. 26 y 40"
+  },
+  {
+   "id": "4m-cie-oa2-e001",
+   "oaId": "cie-4m-oa2",
+   "familia": "ev-meta",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "¿Cuál es la meta mejor formulada para un proyecto ambiental?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Lograr que todos quieran cuidar mucho más el planeta."
+    },
+    {
+     "id": "B",
+     "texto": "Usar menos agua que antes, en la medida de lo posible."
+    },
+    {
+     "id": "C",
+     "texto": "Bajar un 20 % el consumo de agua en seis meses."
+    },
+    {
+     "id": "D",
+     "texto": "Ser el liceo más ecológico de toda la región."
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "Una buena meta dice qué se medirá, cuánto cambiará y en qué plazo. Las otras no permiten comprobar si se cumplieron.",
+   "fuenteMineduc": "Texto del Estudiante Ciencias para la Ciudadanía 3.º y 4.º medio 2026 (MINEDUC), pág. 30"
+  },
+  {
+   "id": "4m-cie-oa2-e002",
+   "oaId": "cie-4m-oa2",
+   "familia": "ev-calculo-compost",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "Un colegio produce 50 kg de residuos orgánicos por semana y composta 30 kg. ¿Qué porcentaje aprovecha?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "60 %"
+    },
+    {
+     "id": "B",
+     "texto": "30 %"
+    },
+    {
+     "id": "C",
+     "texto": "40 %"
+    },
+    {
+     "id": "D",
+     "texto": "80 %"
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "30 ÷ 50 = 0,6, es decir, 60 %. El 40 % restante todavía se desecha.",
+   "fuenteMineduc": "Texto del Estudiante Ciencias para la Ciudadanía 3.º y 4.º medio 2026 (MINEDUC), págs. 30 y 34"
+  },
+  {
+   "id": "4m-cie-oa2-e003",
+   "oaId": "cie-4m-oa2",
+   "familia": "ev-flora",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "Una plaza en una comuna seca cambia el césped por plantas nativas. ¿Qué dato mostraría mejor si el cambio funcionó?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "La cantidad de fotos publicadas de la plaza nueva."
+    },
+    {
+     "id": "B",
+     "texto": "El precio de cada planta nativa comprada."
+    },
+    {
+     "id": "C",
+     "texto": "Los litros de riego por mes, antes y después."
+    },
+    {
+     "id": "D",
+     "texto": "La opinión del encargado que propuso el cambio."
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "El objetivo es gastar menos agua. El indicador debe medir eso y permitir comparar antes y después.",
+   "fuenteMineduc": "Texto del Estudiante Ciencias para la Ciudadanía 3.º y 4.º medio 2026 (MINEDUC), págs. 30 y 38"
+  },
+  {
+   "id": "4m-cie-oa3-001",
+   "oaId": "cie-4m-oa3",
+   "familia": "efecto-natural",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "basico",
+   "enunciado": "¿Qué hacen los gases de efecto invernadero en la atmósfera?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Absorben parte del calor que emite la Tierra."
+    },
+    {
+     "id": "B",
+     "texto": "Impiden que la luz del Sol llegue a la superficie."
+    },
+    {
+     "id": "C",
+     "texto": "Destruyen la capa de ozono y dejan entrar más calor."
+    },
+    {
+     "id": "D",
+     "texto": "Producen calor propio, como una estufa."
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "La Tierra se calienta con el Sol y emite radiación infrarroja. Estos gases absorben una parte y mantienen templado el planeta.",
+   "pistas": [
+    "Piensa en el recorrido de la energía: entra y sale.",
+    "Actúan sobre la energía que sale.",
+    "No fabrican calor: lo retienen."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Ciencias para la Ciudadanía 3.º y 4.º medio 2026 (MINEDUC), pág. 10"
+  },
+  {
+   "id": "4m-cie-oa3-002",
+   "oaId": "cie-4m-oa3",
+   "familia": "natural-reforzado",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "«El efecto invernadero es malo y habría que eliminarlo». ¿Qué corrección es adecuada?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Es malo, pero no se puede eliminar."
+    },
+    {
+     "id": "B",
+     "texto": "No existe de forma natural: lo creó la industria."
+    },
+    {
+     "id": "C",
+     "texto": "Es bueno, y mientras más intenso, mejor."
+    },
+    {
+     "id": "D",
+     "texto": "Es necesario, pero lo estamos intensificando."
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "El efecto natural mantiene una temperatura apta para la vida. Las emisiones humanas lo refuerzan y calientan el planeta.",
+   "pistas": [
+    "Separa el fenómeno natural del exceso.",
+    "¿Qué pasaría sin ningún efecto invernadero?",
+    "El problema es de cantidad."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Ciencias para la Ciudadanía 3.º y 4.º medio 2026 (MINEDUC), pág. 10"
+  },
+  {
+   "id": "4m-cie-oa3-003",
+   "oaId": "cie-4m-oa3",
+   "familia": "tiempo-clima",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "Tras una semana muy fría en julio, alguien dice: «¿Dónde está el calentamiento global?». ¿Cuál es el error?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Usa datos de un solo mes en vez de un año."
+    },
+    {
+     "id": "B",
+     "texto": "Juzga el clima por el tiempo de unos días."
+    },
+    {
+     "id": "C",
+     "texto": "Olvida que en invierno nunca hace frío."
+    },
+    {
+     "id": "D",
+     "texto": "Confunde la temperatura con la humedad."
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "El tiempo es el estado de la atmósfera en días. El clima es el patrón de décadas. Unos días fríos no contradicen una tendencia larga.",
+   "pistas": [
+    "¿Cuánto dura lo que observó esa persona?",
+    "El clima se estudia en décadas.",
+    "Una semana no muestra una tendencia."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Ciencias para la Ciudadanía 3.º y 4.º medio 2026 (MINEDUC), págs. 4 y 6"
+  },
+  {
+   "id": "4m-cie-oa3-004",
+   "oaId": "cie-4m-oa3",
+   "familia": "albedo-modelo",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "En un modelo se iluminan dos bandejas iguales con la misma lámpara: una blanca y una negra. A los 15 minutos, la negra está más caliente. ¿Qué explica sobre el Ártico?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Sin hielo, se absorbe más energía."
+    },
+    {
+     "id": "B",
+     "texto": "El hielo se derrite porque es de color blanco."
+    },
+    {
+     "id": "C",
+     "texto": "El océano oscuro refleja más luz que el hielo."
+    },
+    {
+     "id": "D",
+     "texto": "La lámpara calienta igual a todas las superficies."
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "El hielo claro refleja gran parte de la luz. Si se derrite, queda océano oscuro, que absorbe más, se calienta y derrite más hielo.",
+   "pistas": [
+    "La bandeja blanca representa el hielo.",
+    "¿Qué representa la bandeja negra?",
+    "¿Cuál absorbe más energía?"
+   ],
+   "fuenteMineduc": "Texto del Estudiante Ciencias para la Ciudadanía 3.º y 4.º medio 2026 (MINEDUC), pág. 6"
+  },
+  {
+   "id": "4m-cie-oa3-005",
+   "oaId": "cie-4m-oa3",
+   "familia": "retroalimentacion",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "¿Cuál secuencia muestra una retroalimentación que amplifica el calentamiento?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Más calor, más paneles solares, menos emisiones, menos calor."
+    },
+    {
+     "id": "B",
+     "texto": "Más lluvia, más pasto, más alimento para el ganado."
+    },
+    {
+     "id": "C",
+     "texto": "Más calor, bosques más secos, menos CO₂ absorbido, más calor."
+    },
+    {
+     "id": "D",
+     "texto": "Más calor en verano y menos calor en invierno."
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "En una retroalimentación positiva, el efecto vuelve a la causa y la aumenta. La sequía reduce la capacidad de los bosques para captar CO₂.",
+   "pistas": [
+    "El final debe reforzar el comienzo.",
+    "Busca una secuencia que empiece y termine igual.",
+    "Piensa en los bosques como sumideros de carbono."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Ciencias para la Ciudadanía 3.º y 4.º medio 2026 (MINEDUC), pág. 14"
+  },
+  {
+   "id": "4m-cie-oa3-006",
+   "oaId": "cie-4m-oa3",
+   "familia": "mitigacion-adaptacion",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "basico",
+   "enunciado": "¿Cuál de estas medidas es de adaptación?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Reemplazar una central a carbón por una solar."
+    },
+    {
+     "id": "B",
+     "texto": "Elegir cultivos que resisten la sequía."
+    },
+    {
+     "id": "C",
+     "texto": "Viajar en bicicleta en vez de auto."
+    },
+    {
+     "id": "D",
+     "texto": "Proteger un bosque que captura CO₂."
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "Mitigar es actuar sobre la causa, reduciendo o capturando gases. Adaptarse es prepararse para los impactos.",
+   "pistas": [
+    "¿Cuál reduce los gases y cuál prepara para un impacto?",
+    "La sequía es un efecto del cambio climático.",
+    "Busca la que no cambia las emisiones."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Ciencias para la Ciudadanía 3.º y 4.º medio 2026 (MINEDUC), págs. 13 y 20"
+  },
+  {
+   "id": "4m-cie-oa3-007",
+   "oaId": "cie-4m-oa3",
+   "familia": "acidificacion",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "¿Por qué el aumento de CO₂ en el aire afecta a los choritos y a los corales?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "El CO₂ calienta el aire, pero no llega al océano."
+    },
+    {
+     "id": "B",
+     "texto": "El CO₂ aumenta la sal del mar y seca las conchas."
+    },
+    {
+     "id": "C",
+     "texto": "El mar absorbe CO₂, sube su pH y disuelve la arena."
+    },
+    {
+     "id": "D",
+     "texto": "El mar se acidifica y cuesta formar conchas."
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "El CO₂ disuelto forma ácido carbónico y baja el pH. Así disminuye el carbonato que estos animales usan para construir sus estructuras.",
+   "pistas": [
+    "Sigue el camino del CO₂: aire, mar, conchas.",
+    "Más ácido significa menor pH.",
+    "Las conchas necesitan carbonato."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Ciencias para la Ciudadanía 3.º y 4.º medio 2026 (MINEDUC), pág. 7"
+  },
+  {
+   "id": "4m-cie-oa3-008",
+   "oaId": "cie-4m-oa3",
+   "familia": "leer-tendencia",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "La temperatura media de una zona fue 14,1 °C en 1980, 14,4 en 1990, 14,3 en 2000, 14,8 en 2010 y 15,1 en 2020. ¿Qué conclusión es correcta?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "No hay tendencia, porque en 2000 bajó."
+    },
+    {
+     "id": "B",
+     "texto": "Hay una tendencia al alza, con variaciones."
+    },
+    {
+     "id": "C",
+     "texto": "Subió exactamente 0,25 °C en cada década."
+    },
+    {
+     "id": "D",
+     "texto": "En 2030 la temperatura será de 15,4 °C con certeza."
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "Entre 1980 y 2020 subió de 14,1 a 15,1 °C. El clima tiene variaciones de corto plazo dentro de una tendencia más larga.",
+   "pistas": [
+    "Compara el primer valor con el último.",
+    "Una excepción no elimina la tendencia.",
+    "Desconfía de «exactamente» y «con certeza»."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Ciencias para la Ciudadanía 3.º y 4.º medio 2026 (MINEDUC), pág. 6"
+  },
+  {
+   "id": "4m-cie-oa3-009",
+   "oaId": "cie-4m-oa3",
+   "familia": "causa-evidencia",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "Se sabe que el Sol no aumentó su actividad de forma sostenida en las últimas décadas, mientras el CO₂ y la temperatura subieron. ¿Qué permite sostener ese conjunto de datos?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Que el Sol no influye en la temperatura terrestre."
+    },
+    {
+     "id": "B",
+     "texto": "Que el CO₂ sube porque hay más energía solar."
+    },
+    {
+     "id": "C",
+     "texto": "Que la temperatura subió por azar en todas partes."
+    },
+    {
+     "id": "D",
+     "texto": "Que el Sol no explica el calentamiento reciente."
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "Si la supuesta causa no cambió, no puede explicar el efecto. El aumento de CO₂ sí coincide y tiene un mecanismo físico comprobado.",
+   "pistas": [
+    "¿Qué cambió y qué no cambió?",
+    "No confundas «no explica este aumento» con «no influye».",
+    "Descarta las causas que no variaron."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Ciencias para la Ciudadanía 3.º y 4.º medio 2026 (MINEDUC), págs. 4 y 10"
+  },
+  {
+   "id": "4m-cie-oa3-010",
+   "oaId": "cie-4m-oa3",
+   "familia": "limites-modelo",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "Un grupo modela el efecto invernadero con un frasco cerrado al sol y un termómetro. ¿Qué limitación tiene el modelo?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "No sirve, porque es más pequeño que la Tierra."
+    },
+    {
+     "id": "B",
+     "texto": "El termómetro no puede medir la temperatura del aire."
+    },
+    {
+     "id": "C",
+     "texto": "Se calienta porque el aire queda encerrado."
+    },
+    {
+     "id": "D",
+     "texto": "El Sol no influye en la temperatura del frasco."
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "El frasco se calienta sobre todo porque el aire no puede escapar. En la atmósfera, los gases absorben y reemiten radiación infrarroja.",
+   "pistas": [
+    "Compara el mecanismo, no el tamaño.",
+    "¿Qué hace la tapa del frasco?",
+    "La atmósfera no tiene tapa."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Ciencias para la Ciudadanía 3.º y 4.º medio 2026 (MINEDUC), pág. 10"
+  },
+  {
+   "id": "4m-cie-oa3-e001",
+   "oaId": "cie-4m-oa3",
+   "familia": "ev-clasificar",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "Una ciudad costera instala alertas de marejadas y además cambia sus buses diésel por eléctricos. ¿Cómo se clasifican las medidas, en ese orden?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Adaptación y mitigación"
+    },
+    {
+     "id": "B",
+     "texto": "Mitigación y adaptación"
+    },
+    {
+     "id": "C",
+     "texto": "Ambas son adaptación"
+    },
+    {
+     "id": "D",
+     "texto": "Ambas son mitigación"
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "Las alertas preparan a la población ante un impacto. Los buses eléctricos reducen emisiones, sobre todo si la electricidad es limpia.",
+   "fuenteMineduc": "Texto del Estudiante Ciencias para la Ciudadanía 3.º y 4.º medio 2026 (MINEDUC), págs. 12, 18 y 20"
+  },
+  {
+   "id": "4m-cie-oa3-e002",
+   "oaId": "cie-4m-oa3",
+   "familia": "ev-hielo",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "¿Qué ocurre con la energía solar cuando el hielo marino es reemplazado por agua oscura?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Se refleja más y se enfría el océano."
+    },
+    {
+     "id": "B",
+     "texto": "Se absorbe menos y se forma hielo nuevo."
+    },
+    {
+     "id": "C",
+     "texto": "Se absorbe más y aumenta el deshielo."
+    },
+    {
+     "id": "D",
+     "texto": "No cambia, porque el Sol es el mismo."
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "El agua oscura tiene menor albedo que el hielo. Absorbe más energía, se calienta y acelera el derretimiento.",
+   "fuenteMineduc": "Texto del Estudiante Ciencias para la Ciudadanía 3.º y 4.º medio 2026 (MINEDUC), pág. 6"
+  },
+  {
+   "id": "4m-cie-oa3-e003",
+   "oaId": "cie-4m-oa3",
+   "familia": "ev-inercia",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "Aunque hoy se detuvieran las emisiones, algunos efectos continuarían por mucho tiempo. ¿Qué conclusión es razonable?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Hay que reducir emisiones y también adaptarse."
+    },
+    {
+     "id": "B",
+     "texto": "Ya no sirve reducir las emisiones de gases."
+    },
+    {
+     "id": "C",
+     "texto": "Basta con adaptarse, sin cambiar las emisiones."
+    },
+    {
+     "id": "D",
+     "texto": "Conviene esperar hasta que la Tierra se equilibre."
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "Reducir emisiones limita el daño futuro. Adaptarse protege frente a los impactos que ya están en marcha. Las dos se necesitan.",
+   "fuenteMineduc": "Texto del Estudiante Ciencias para la Ciudadanía 3.º y 4.º medio 2026 (MINEDUC), pág. 36"
+  }
+ ],
+ "prerrequisitos": [
+  {
+   "leccion": "cie-4m-oa2",
+   "requiere": [
+    "cie-3m-m2-oa1"
+   ],
+   "motivo": "Parte del manejo seguro de residuos para diseñar proyectos que los reduzcan."
+  },
+  {
+   "leccion": "cie-4m-oa3",
+   "requiere": [
+    "cie-3m-m2-oa3"
+   ],
+   "motivo": "Usa amenaza y vulnerabilidad para decidir medidas de adaptación."
+  }
+ ],
+ "errores": [
+  {
+   "pregunta": "4m-cie-oa2-001",
+   "alternativas": {
+    "A": "Aún no saben qué residuos se generan ni dónde. Podrían comprar lo que no necesitan.",
+    "B": "Difundir ayuda después. Sin datos, no saben qué pedir a la comunidad.",
+    "D": "Para premiar hay que poder comparar, y todavía no hay mediciones."
+   }
+  },
+  {
+   "pregunta": "4m-cie-oa2-002",
+   "alternativas": {
+    "B": "El papel es 20 de 80, es decir, 25 %. El 48 corresponde a los kilos de orgánicos.",
+    "C": "La acción es buena, pero 48 son kilos: 48 dividido por 80 es 60 %.",
+    "D": "Son 12 kg, equivalentes al 15 %. Además, es la parte más pequeña."
+   }
+  },
+  {
+   "pregunta": "4m-cie-oa2-003",
+   "alternativas": {
+    "A": "No puede reutilizarse sin riesgo: es un desecho.",
+    "B": "Ya no se puede extender su uso en condiciones normales.",
+    "C": "No suele tener una nueva vida útil en el hogar."
+   }
+  },
+  {
+   "pregunta": "4m-cie-oa2-004",
+   "alternativas": {
+    "A": "Reciclar sirve, pero el vaso ya se fabricó y se debe procesar con energía.",
+    "C": "El color no cambia el material ni la cantidad de residuos.",
+    "D": "Es el final de un modelo lineal: usar y botar."
+   }
+  },
+  {
+   "pregunta": "4m-cie-oa2-005",
+   "alternativas": {
+    "B": "Se refiere a aprovechar materiales y reducir residuos.",
+    "C": "Mide las emisiones de gases de efecto invernadero.",
+    "D": "Describe un recurso que se agota, como el petróleo."
+   }
+  },
+  {
+   "pregunta": "4m-cie-oa2-006",
+   "alternativas": {
+    "A": "La veda es temporal: regula el uso, no lo elimina para siempre.",
+    "B": "El precio puede cambiar, pero ese no es el fin ecológico de la medida.",
+    "D": "Es renovable, y la veda busca que siga siéndolo."
+   }
+  },
+  {
+   "pregunta": "4m-cie-oa2-007",
+   "alternativas": {
+    "A": "No considera que había 100 estudiantes más. Hay que comparar por persona.",
+    "C": "El total bajó de 90 a 84 m³, incluso con más personas.",
+    "D": "Sí se puede: basta dividir el consumo por la cantidad de estudiantes."
+   }
+  },
+  {
+   "pregunta": "4m-cie-oa2-008",
+   "alternativas": {
+    "A": "Cambian dos cosas a la vez: no se sabría si influye la cubierta o la sombra.",
+    "B": "Falta con qué comparar el resultado.",
+    "C": "Ambos tienen cubierta, así que no se prueba su efecto."
+   }
+  },
+  {
+   "pregunta": "4m-cie-oa2-009",
+   "alternativas": {
+    "A": "No hay indicios de que el problema haya sido la marca.",
+    "C": "Un evento de un día no asegura el uso en el tiempo.",
+    "D": "Más equipos sin uso solo aumentan el gasto."
+   }
+  },
+  {
+   "pregunta": "4m-cie-oa2-010",
+   "alternativas": {
+    "A": "Lo sostenible no depende de que sea moderna o cara.",
+    "B": "Usa la energía del sol, que también es un recurso del entorno.",
+    "C": "Lo protege, pero además mejora la vida y los ingresos."
+   }
+  },
+  {
+   "pregunta": "4m-cie-oa3-001",
+   "alternativas": {
+    "B": "La mayor parte de la luz visible los atraviesa. Lo que retienen es el calor que sale.",
+    "C": "Es otro problema ambiental, con causas distintas.",
+    "D": "No generan energía: retienen parte de la que la Tierra emite."
+   }
+  },
+  {
+   "pregunta": "4m-cie-oa3-002",
+   "alternativas": {
+    "A": "Sin él, la Tierra sería demasiado fría para la vida que conocemos.",
+    "B": "Existe desde mucho antes. La industria aumentó los gases.",
+    "C": "Al intensificarse sube la temperatura media y cambia el clima."
+   }
+  },
+  {
+   "pregunta": "4m-cie-oa3-003",
+   "alternativas": {
+    "A": "Un año tampoco basta: el clima se describe con décadas de datos.",
+    "C": "En invierno sí hace frío, también en un planeta que se calienta.",
+    "D": "Solo habla de frío. El error está en la escala de tiempo."
+   }
+  },
+  {
+   "pregunta": "4m-cie-oa3-004",
+   "alternativas": {
+    "B": "El blanco refleja la luz y frena el calentamiento.",
+    "C": "Es al revés: lo oscuro refleja menos y absorbe más.",
+    "D": "El resultado muestra lo contrario: el color cambia cuánto se absorbe."
+   }
+  },
+  {
+   "pregunta": "4m-cie-oa3-005",
+   "alternativas": {
+    "A": "El resultado reduce la causa inicial: frena el cambio, no lo amplifica.",
+    "B": "Es una cadena de efectos, pero no vuelve al punto inicial.",
+    "D": "Describe las estaciones, no un ciclo que se refuerce."
+   }
+  },
+  {
+   "pregunta": "4m-cie-oa3-006",
+   "alternativas": {
+    "A": "Reduce emisiones: es mitigación.",
+    "C": "Evita emisiones: es mitigación.",
+    "D": "Aumenta la captura de carbono, así que es sobre todo mitigación."
+   }
+  },
+  {
+   "pregunta": "4m-cie-oa3-007",
+   "alternativas": {
+    "A": "El océano absorbe una parte importante del CO₂ emitido.",
+    "B": "El CO₂ no agrega sal: forma ácido carbónico.",
+    "C": "El pH baja, no sube. Un pH menor significa más acidez."
+   }
+  },
+  {
+   "pregunta": "4m-cie-oa3-008",
+   "alternativas": {
+    "A": "Una baja puntual no borra el aumento de 1 °C en cuarenta años.",
+    "C": "Ese es el promedio. Los cambios fueron 0,3; −0,1; 0,5 y 0,3.",
+    "D": "La tendencia permite estimar, no asegurar un valor."
+   }
+  },
+  {
+   "pregunta": "4m-cie-oa3-009",
+   "alternativas": {
+    "A": "El Sol es la fuente de energía del clima. No explica este aumento reciente.",
+    "B": "Los datos dicen que la actividad solar no aumentó de forma sostenida.",
+    "C": "Hay una causa física conocida: los gases retienen calor."
+   }
+  },
+  {
+   "pregunta": "4m-cie-oa3-010",
+   "alternativas": {
+    "A": "Todo modelo cambia la escala. Eso no lo vuelve inútil.",
+    "B": "Sí puede medirla dentro del frasco.",
+    "D": "Es la fuente de energía del modelo y también de la Tierra."
+   }
+  },
+  {
+   "pregunta": "cie-4m-oa2-p1",
+   "alternativas": {
+    "b": "Los desechables se usan una vez y se botan: es un modelo lineal.",
+    "c": "Acumular sin reparar ni reciclar desaprovecha los materiales."
+   }
+  },
+  {
+   "pregunta": "cie-4m-oa2-p2",
+   "alternativas": {
+    "b": "Los humedales son hábitat de vegetación nativa.",
+    "c": "El agua y las plantas ayudan a refrescar la ciudad."
+   }
+  },
+  {
+   "pregunta": "cie-4m-oa2-c1",
+   "alternativas": {
+    "b": "Un indicador debe servir para tomar decisiones, no para adornar.",
+    "c": "Compartir los resultados favorece la participación."
+   }
+  },
+  {
+   "pregunta": "cie-4m-oa2-c2",
+   "alternativas": {
+    "b": "El césped exige mucha agua, y al mediodía se evapora una gran parte.",
+    "c": "Sin árboles hay menos sombra y más calor."
+   }
+  },
+  {
+   "pregunta": "cie-4m-oa2-c3",
+   "alternativas": {
+    "b": "Un evento de un día no asegura la continuidad.",
+    "c": "Sin presupuesto ni mantención, el proyecto se abandona."
+   }
+  },
+  {
+   "pregunta": "cie-4m-oa3-p1",
+   "alternativas": {
+    "b": "El hielo es claro y refleja la luz. Al perderlo, no hay enfriamiento.",
+    "c": "El agua absorbe radiación solar, no la detiene."
+   }
+  },
+  {
+   "pregunta": "cie-4m-oa3-p2",
+   "alternativas": {
+    "b": "Disolver CO₂ no aumenta la sal ni congela el mar.",
+    "c": "El agua de mar sigue siendo salada: lo que cambia es su acidez."
+   }
+  },
+  {
+   "pregunta": "cie-4m-oa3-c1",
+   "alternativas": {
+    "b": "Se relacionan, pero describen escalas de tiempo distintas.",
+    "c": "El clima incluye lluvia, viento y temperatura durante décadas."
+   }
+  },
+  {
+   "pregunta": "cie-4m-oa3-c2",
+   "alternativas": {
+    "b": "La luz visible atraviesa en gran parte la atmósfera.",
+    "c": "Los gases de efecto invernadero no eliminan el oxígeno."
+   }
+  },
+  {
+   "pregunta": "cie-4m-oa3-c3",
+   "alternativas": {
+    "b": "Usar más carbón aumenta las emisiones y agrava el problema.",
+    "c": "Talar en pendientes favorece la erosión y libera carbono."
+   }
+  }
+ ],
+ "explicaciones": [
+  {
+   "modulo": 1,
+   "pregunta": "Tu curso tiene tres meses para mejorar un problema ambiental del barrio. Explica con tus palabras qué harías primero, cómo sabrías si resultó y qué haría que el proyecto siga después.",
+   "pauta": [
+    "Elige un problema concreto y propone medirlo antes de actuar.",
+    "Define una meta con cantidad y plazo.",
+    "Nombra un indicador que compare antes y después.",
+    "Incluye a la comunidad y explica quién lo mantendrá."
+   ]
+  },
+  {
+   "modulo": 2,
+   "pregunta": "Un familiar dice: «Siempre ha habido efecto invernadero, así que el cambio climático es normal». Respóndele con tus palabras y propone una medida de mitigación y una de adaptación.",
+   "pauta": [
+    "Reconoce que el efecto invernadero natural es necesario.",
+    "Explica que las emisiones humanas lo intensifican.",
+    "Da una medida que reduzca o capture gases.",
+    "Da una medida que prepare a las personas frente a un impacto."
+   ]
+  }
+ ]
+}

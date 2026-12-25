@@ -4,156 +4,460 @@
   "curso": "4.º Medio",
   "asignatura": "Ciencias para la Ciudadanía",
   "capituloEtiqueta": "OA 3 · Módulo 2 · Cambio Climático Global y Local",
-  "fuenteMineduc": "Referencia curricular: manual escolar oficial del módulo ambiental para media superior (Mineduc) y temario oficial de exámenes libres. Redacción, casos y actividades de elaboración propia.",
+  "fuenteMineduc": "Referencia: Texto del Estudiante de Ciencias para la Ciudadanía 3.º y 4.º medio 2026 (MINEDUC), págs. 2 a 23 y 36, y temario oficial de exámenes libres. Redacción, casos y esquemas propios.",
   "paginas": [
     {
       "numero": 1,
-      "tituloCorto": "Portada de la guía",
-      "subtituloIndice": "Portada",
-      "textoVoz": "Portada de la guía. Explicar el efecto invernadero antropogénico, analizar retroalimentaciones climáticas y distinguir estrategias de mitigación y adaptación..",
+      "tituloCorto": "Un planeta que se calienta",
+      "subtituloIndice": "Causas, modelos y respuestas",
+      "textoVoz": "En esta guía explicarás por qué cambia el clima y qué se puede hacer.",
       "bloques": [
         {
           "tipo": "apertura",
-          "numeroCapitulo": "3",
+          "numeroCapitulo": "1",
           "etiquetaUnidad": "Módulo 2 · Cambio Climático Global y Local · OA 3",
-          "titulo": "Modelar los Efectos del Cambio Climático"
+          "titulo": "Modelar los efectos del cambio climático"
         },
         {
-          "tipo": "parrafo",
-          "texto": "El aumento sostenido de gases de efecto invernadero desde la Revolución Industrial está alterando el balance energético del planeta, provocando retroceso de glaciares andinos, acidificación oceánica, megasequías y olas de calor extremas."
+          "tipo": "bajada",
+          "texto": "El clima no cambia por una sola causa ni con un solo efecto. Para entenderlo hay que seguir la energía y ver cómo una consecuencia puede volver a empujar el cambio."
         },
         {
-          "tipo": "parrafo",
-          "texto": "En esta guía comprenderás la física básica del calentamiento global, interpretarás modelos climáticos y diferenciarás mitigación de adaptación."
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "El riesgo depende de la amenaza y la vulnerabilidad",
+            "Un modelo representa solo una parte de la realidad"
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Distinguir tiempo, clima y calentamiento global",
+            "Explicar el efecto invernadero y su intensificación",
+            "Modelar una retroalimentación",
+            "Separar mitigación de adaptación"
+          ]
         },
         {
           "tipo": "recuadro",
-          "titulo": "Meta de aprendizaje",
+          "titulo": "Pregunta guía",
           "parrafos": [
-            "Explicarás cómo operan los gases de efecto invernadero y evaluarás medidas de mitigación y adaptación para Chile."
+            "Ante cada fenómeno, pregúntate: **¿es una causa, un efecto o una respuesta?**"
           ]
         }
       ]
     },
     {
       "numero": 2,
-      "tituloCorto": "Efecto invernadero natural frente a antropogénico",
-      "subtituloIndice": "Concepto",
-      "textoVoz": "Efecto invernadero natural frente a antropogénico. Módulo 2 · Cambio Climático Global y Local.",
+      "tituloCorto": "Tres conceptos distintos",
+      "subtituloIndice": "Tiempo, clima y cambio climático",
+      "textoVoz": "El tiempo dura días; el clima se describe con décadas de datos.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Efecto invernadero natural frente a antropogénico"
-        },
-        {
-          "tipo": "parrafo",
-          "texto": "El efecto invernadero natural es indispensable para la vida: gases como vapor de agua, CO2 y metano retienen parte de la radiación infrarroja emitida por la superficie terrestre, manteniendo una temperatura media cercana a 15 °C en lugar de -18 °C."
-        },
-        {
-          "tipo": "parrafo",
-          "texto": "El problema actual es el reforzamiento antropogénico: la quema de combustibles fósiles, la deforestación y ciertas prácticas industriales elevan rápidamente la concentración atmosférica de CO2 y metano, atrapando calor adicional."
-        },
-        {
-          "tipo": "subtitulo_h3",
-          "texto": "Impactos observables y respuestas"
+          "texto": "La escala lo cambia todo"
         },
         {
           "tipo": "tabla",
           "columnas": [
-            "Sistema afectado",
-            "Efecto modelado y observado",
-            "Acción de respuesta"
+            "Concepto",
+            "Qué describe",
+            "Ejemplo"
           ],
           "filas": [
             [
-              "Criósfera (glaciares)",
-              "Retroceso acelerado y menor reserva de agua estival",
-              "Protección de glaciares y gestión hídrica eficiente"
+              "Tiempo",
+              "La atmósfera en horas o días",
+              "Mañana lloverá en Concepción"
             ],
             [
-              "Océanos",
-              "Calentamiento, aumento del nivel del mar y acidificación",
-              "Áreas marinas protegidas y recorte de emisiones de CO2"
+              "Clima",
+              "El patrón de unas tres décadas",
+              "Los inviernos de Concepción son lluviosos"
             ],
             [
-              "Ecosistemas terrestres",
-              "Desplazamiento de especies y mayor riesgo de incendios",
-              "Corredores biológicos y restauración de bosque nativo"
+              "Calentamiento global",
+              "El alza de la temperatura media",
+              "El planeta es más cálido que en 1900"
+            ],
+            [
+              "Cambio climático",
+              "El conjunto de cambios",
+              "Sequías, deshielo y olas de calor más frecuentes"
             ]
           ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Una comparación ayuda: el tiempo es tu **ánimo de hoy** y el clima es tu **personalidad**. Un mal día no cambia tu forma de ser. Una semana fría tampoco anula una tendencia de décadas."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Una sola ola de calor prueba el cambio climático?",
+          "respuesta": "No por sí sola. La evidencia está en que se vuelven más frecuentes e intensas al comparar muchos años."
         }
       ]
     },
     {
       "numero": 3,
-      "tituloCorto": "Ejemplo guiado: mitigación frente a adaptación",
-      "subtituloIndice": "Ejemplo",
-      "textoVoz": "Ejemplo guiado: mitigación frente a adaptación. Módulo 2 · Cambio Climático Global y Local.",
+      "tituloCorto": "Energía que entra y sale",
+      "subtituloIndice": "El efecto invernadero natural",
+      "textoVoz": "Los gases de efecto invernadero retienen parte del calor que emite la Tierra.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Ejemplo guiado: mitigación frente a adaptación"
+          "texto": "Seguir la energía"
         },
         {
-          "tipo": "ejemplo",
-          "kicker": "Clasificar acciones climáticas en Chile",
-          "enunciado": "Evalúa dos medidas públicas: (A) Reemplazar centrales termoeléctricas a carbón por energía solar y eólica; (B) Construir infraestructura costera resistente a marejadas extremas.",
-          "pasos": [
-            "Paso 1: Analiza (A): reduce directamente las emisiones de CO2 que causan el calentamiento -> es una medida de MITIGACIÓN.",
-            "Paso 2: Analiza (B): prepara a la comunidad frente a un impacto climático que ya está ocurriendo -> es una medida de ADAPTACIÓN.",
-            "Paso 3: Concluye: ambas son complementarias e indispensables para enfrentar la crisis climática.",
-            "Conclusión: Mitigar ataca la causa (emisiones); adaptarse reduce la vulnerabilidad frente a los efectos."
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "El recorrido de la energía",
+            "pie": "El vapor de agua, el CO₂ y el metano actúan en el tercer paso.",
+            "pasos": [
+              {
+                "etiqueta": "1. Entra",
+                "expresion": "luz solar",
+                "detalle": "La atmósfera deja pasar gran parte"
+              },
+              {
+                "etiqueta": "2. Calienta",
+                "expresion": "la superficie",
+                "detalle": "Suelo y mar absorben energía"
+              },
+              {
+                "etiqueta": "3. Sale",
+                "expresion": "radiación infrarroja",
+                "detalle": "Los gases retienen una parte"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Este fenómeno es **natural y necesario**. Con él, la temperatura media es de unos 15 °C. Sin él sería cercana a −18 °C y casi toda el agua estaría congelada."
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Error frecuente",
+          "parrafos": [
+            "Creer que los gases atrapan la luz que llega del Sol. Lo que absorben sobre todo es la **radiación infrarroja que emite la Tierra**."
           ]
         }
       ]
     },
     {
       "numero": 4,
-      "tituloCorto": "Práctica de modelamiento climático",
-      "subtituloIndice": "Practica",
-      "textoVoz": "Práctica de modelamiento climático. Módulo 2 · Cambio Climático Global y Local.",
+      "tituloCorto": "Lo que cambió",
+      "subtituloIndice": "Emisiones humanas",
+      "textoVoz": "Quemar combustibles fósiles intensifica un efecto que ya existía.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Práctica de modelamiento climático"
+          "texto": "Un efecto reforzado"
         },
         {
-          "tipo": "subtitulo_h3",
-          "texto": "Analiza procesos climáticos"
+          "tipo": "parrafo",
+          "texto": "Desde la Revolución Industrial, quemar carbón, petróleo y gas agrega CO₂ a la atmósfera. También emiten la ganadería, algunos cultivos y la basura. Con más gases se retiene más calor."
         },
         {
-          "tipo": "pausa_reflexiva",
-          "pregunta": "Desafío 1: Explica cómo funciona la retroalimentación positiva del albedo cuando se derrite hielo polar o glaciar.",
-          "respuesta": "Orientación: El hielo blanco refleja mucha radiación solar; el suelo o mar oscuro absorbe más calor."
+          "tipo": "tabla",
+          "columnas": [
+            "Gas",
+            "Principal origen humano"
+          ],
+          "filas": [
+            [
+              "Dióxido de carbono (CO₂)",
+              "Combustibles fósiles y deforestación"
+            ],
+            [
+              "Metano (CH₄)",
+              "Ganado, arrozales y vertederos"
+            ],
+            [
+              "Óxido nitroso (N₂O)",
+              "Fertilizantes agrícolas"
+            ]
+          ]
         },
         {
-          "tipo": "pausa_reflexiva",
-          "pregunta": "Desafío 2: Menciona por qué el exceso de CO2 disuelto en el océano amenaza a corales y moluscos con concha calcárea.",
-          "respuesta": "Orientación: Relaciona CO2 en agua con formación de ácido carbónico y baja del pH."
+          "tipo": "ejemplo",
+          "kicker": "Caso 1 · ¿Y si fuera el Sol?",
+          "enunciado": "Alguien propone que el planeta se calienta porque el Sol brilla más. Ponlo a prueba.",
+          "pasos": [
+            "Predicción: si fuera el Sol, su actividad debería haber aumentado.",
+            "Dato: en las últimas décadas no muestra un alza sostenida.",
+            "Comparación: el CO₂ sí aumentó y retiene calor.",
+            "Conclusión: el Sol influye en el clima, pero no explica el calentamiento reciente."
+          ]
         }
       ]
     },
     {
       "numero": 5,
-      "tituloCorto": "Cierre y vocabulario clave",
-      "subtituloIndice": "Cierre",
-      "textoVoz": "Cierre y vocabulario clave. Módulo 2 · Cambio Climático Global y Local.",
+      "tituloCorto": "Señales medibles",
+      "subtituloIndice": "Evidencias en el mundo y en Chile",
+      "textoVoz": "Muchos registros independientes muestran el mismo cambio.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Cierre y vocabulario clave"
+          "texto": "Pistas que coinciden"
         },
         {
-          "tipo": "subtitulo_h3",
-          "texto": "Conceptos clave"
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Cuatro tipos de evidencia",
+            "pie": "Se miden con métodos distintos y apuntan en la misma dirección.",
+            "nodos": [
+              {
+                "titulo": "Temperatura",
+                "detalle": "Cerca de 1 °C más que a fines del siglo XIX"
+              },
+              {
+                "titulo": "Hielo",
+                "detalle": "Glaciares y casquetes pierden masa"
+              },
+              {
+                "titulo": "Océano",
+                "detalle": "Más cálido y más ácido"
+              },
+              {
+                "titulo": "Extremos",
+                "detalle": "Más sequías, incendios y olas de calor"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Chile es un país muy vulnerable: tiene costas bajas, zonas áridas, bosques expuestos y montañas con glaciares. En la zona central se observan menos lluvias y menos nieve, justo la reserva de agua para el verano."
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Océanos más ácidos"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El mar absorbe parte del CO₂ y forma **ácido carbónico**. Así baja el pH y disminuye el carbonato que usan moluscos y corales para construir conchas y esqueletos. Ojo: el mar sigue siendo levemente básico, pero se vuelve **menos básico**."
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Efectos que se refuerzan",
+      "subtituloIndice": "Retroalimentación",
+      "textoVoz": "En una retroalimentación positiva, el efecto aumenta su propia causa.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "El caso del hielo"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El **albedo** es la fracción de luz que refleja una superficie. El hielo refleja mucho; el océano oscuro, poco."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Ciclo del hielo y el albedo",
+            "pie": "El último paso vuelve a empujar el primero.",
+            "pasos": [
+              {
+                "etiqueta": "1. Más calor",
+                "expresion": "se derrite hielo",
+                "detalle": "Queda agua oscura"
+              },
+              {
+                "etiqueta": "2. Menos albedo",
+                "expresion": "se refleja menos luz",
+                "detalle": "El mar absorbe más"
+              },
+              {
+                "etiqueta": "3. Más calor",
+                "expresion": "se derrite más hielo",
+                "detalle": "El ciclo se repite"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Caso 2 · Un modelo sobre la mesa",
+          "enunciado": "Se ponen dos hielos iguales: uno sobre una bandeja blanca y otro sobre una negra, bajo la misma lámpara.",
+          "pasos": [
+            "Variable que cambia: el color de la bandeja.",
+            "Lo que se mantiene: tamaño del hielo, lámpara y distancia.",
+            "Resultado esperado: se derrite antes el de la bandeja negra.",
+            "Límite: el modelo no incluye corrientes, viento ni nubes."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿«Positiva» quiere decir que es buena?",
+          "respuesta": "No. Significa que amplifica el cambio inicial. Aquí el resultado es perjudicial."
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Bosques, agua y sequía",
+      "subtituloIndice": "Otro ciclo que preocupa",
+      "textoVoz": "La sequía debilita a los bosques que ayudan a capturar carbono.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Sumideros de carbono"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un **sumidero** absorbe más carbono del que libera. Los bosques lo guardan en la madera y el suelo. Con sequía crecen menos. Si se incendian, devuelven a la atmósfera lo que habían guardado."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Cambio",
+            "Consecuencia",
+            "¿Refuerza el calentamiento?"
+          ],
+          "filas": [
+            [
+              "Sequía larga",
+              "Árboles absorben menos CO₂",
+              "Sí"
+            ],
+            [
+              "Incendio",
+              "Se libera carbono almacenado",
+              "Sí"
+            ],
+            [
+              "Bosque recuperado",
+              "Captura carbono por décadas",
+              "No, lo frena"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El calor también evapora más agua. En algunas zonas eso seca el suelo; en otras, la humedad extra alimenta lluvias muy intensas. Por eso el mismo proceso puede traer **sequías e inundaciones**."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Basta con plantar árboles para resolver el problema?",
+          "respuesta": "No. Ayuda, pero tardan años en crecer y pueden quemarse. Además hay que reducir las emisiones."
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Dos respuestas",
+      "subtituloIndice": "Mitigación y adaptación",
+      "textoVoz": "Mitigar actúa sobre la causa; adaptarse prepara para los efectos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Se necesitan las dos"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Medida",
+            "Tipo",
+            "Por qué"
+          ],
+          "filas": [
+            [
+              "Energía solar en vez de carbón",
+              "Mitigación",
+              "Reduce emisiones"
+            ],
+            [
+              "Proteger turberas y bosques",
+              "Mitigación",
+              "Conserva carbono"
+            ],
+            [
+              "Riego por goteo en zonas secas",
+              "Adaptación",
+              "Permite cultivar con menos agua"
+            ],
+            [
+              "Alertas de olas de calor",
+              "Adaptación",
+              "Protege la salud"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La Ley Marco de Cambio Climático fija que Chile sea **carbono neutral** a más tardar en 2050: que sus emisiones se equilibren con lo que se captura. Las cumbres llamadas **COP** buscan acuerdos entre países, apoyados en los informes del **IPCC**."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Caso 3 · Un plan para una caleta",
+          "enunciado": "Las marejadas dañan los botes y la comuna usa generadores diésel.",
+          "pasos": [
+            "Efecto que enfrentar: marejadas más dañinas.",
+            "Adaptación: sistema de alerta y un lugar más alto para los botes.",
+            "Causa que reducir: las emisiones del diésel.",
+            "Mitigación: paneles solares para la caleta."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Errores frecuentes y síntesis",
+      "subtituloIndice": "Lo esencial antes de practicar",
+      "textoVoz": "Revisa las confusiones comunes y las ideas que debes dominar.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Confusiones comunes"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Error",
+            "Corrección"
+          ],
+          "filas": [
+            [
+              "Un día frío niega el calentamiento",
+              "Es tiempo, no clima"
+            ],
+            [
+              "El efecto invernadero es malo",
+              "Es necesario; el problema es su intensificación"
+            ],
+            [
+              "La capa de ozono causa el calentamiento",
+              "Es otro problema, con causas distintas"
+            ],
+            [
+              "Retroalimentación positiva es algo bueno",
+              "Es la que amplifica un cambio"
+            ],
+            [
+              "Adaptarse reduce las emisiones",
+              "Eso es mitigar"
+            ]
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Cinco ideas para recordar"
         },
         {
           "tipo": "lista_numerada",
           "items": [
-            "Mitigación climática: reducción de emisiones de gases de efecto invernadero o captura de carbono.",
-            "Adaptación climática: ajuste de sistemas humanos y ecológicos para enfrentar impactos del cambio climático.",
-            "Acidificación oceánica: disminución del pH del agua de mar por absorción excesiva de CO2 atmosférico.",
-            "Efecto albedo: fracción de radiación solar reflejada por una superficie (alta en nieve/hielo, baja en océano oscuro)."
+            "El clima se estudia con décadas de datos.",
+            "Los gases retienen parte del calor que emite la Tierra.",
+            "Las emisiones humanas intensifican ese efecto.",
+            "Perder hielo o bosque puede reforzar el calentamiento.",
+            "Mitigación y adaptación se necesitan al mismo tiempo."
           ]
         }
       ]
