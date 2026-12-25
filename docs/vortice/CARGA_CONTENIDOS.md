@@ -68,3 +68,16 @@ archivo acepta `palabras`, con o sin preguntas:
 
 `explicaciones`: `{ "modulo": 1, "pregunta": "...", "pauta": ["...", "..."] }`. `modulo` es su posición en el índice del Aula,
 la misma de «Prueba final Módulo N». El estudiante ve la pauta, y el tutor la recibe junto al texto en su bandeja. No bloquea la prueba.
+
+## Archivos por asignatura
+
+Los paquetes listos viven en `docs/vortice/contenido/<curso>/<asignatura>.json`, en el mismo formato.
+
+- Pauta por lección: 10 preguntas de práctica con pistas y nota en cada alternativa incorrecta, y 3 de `banco: "evaluacion"`
+  reservadas para la prueba final (aún no se usan). Por asignatura: bases y una explicación por módulo.
+- `npx tsx script/paquetes-contenido.check.ts` publica cada paquete en una base temporal y revisa la pauta.
+- `npx tsx script/cargar-contenido.ts <archivo>` revisa contra la base de `TURSO_DATABASE_URL`; con `--aplicar` publica. Respaldo antes.
+
+| Curso | Asignatura | Preguntas | Guías |
+|---|---|---|---|
+| 4.º medio | Matemática | 30 de práctica y 9 de prueba | 3, de 9 páginas |

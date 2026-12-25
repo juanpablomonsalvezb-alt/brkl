@@ -4,146 +4,527 @@
   "curso": "4.º Medio",
   "asignatura": "Matemática",
   "capituloEtiqueta": "OA 3 · Módulo 2 · Modelamiento con Funciones",
-  "fuenteMineduc": "Referencia curricular: manual escolar oficial de matemática para media superior (Mineduc / Santillana) y temario oficial de exámenes libres. Redacción, ejemplos resueltos y esquemas de elaboración propia.",
+  "fuenteMineduc": "Referencia: Matemática 4.º medio, Texto del Estudiante (MINEDUC, Santillana, edición especial), Unidad 2, lecciones 3 y 4, págs. 26 a 51, y temario oficial de exámenes libres. Redacción, ejemplos resueltos y diagramas propios.",
   "paginas": [
     {
       "numero": 1,
-      "tituloCorto": "Portada de la guía",
-      "subtituloIndice": "Portada",
-      "textoVoz": "Portada de la guía. Seleccionar el tipo de función adecuado según patrón de cambio, interpretar amplitud y período en modelos periódicos y validar proyecciones..",
+      "tituloCorto": "Funciones que explican cambios",
+      "subtituloIndice": "Crecer rápido, bajar o repetirse",
+      "textoVoz": "En esta guía elegirás funciones potencia, exponenciales, seno y coseno para describir cambios reales.",
       "bloques": [
         {
           "tipo": "apertura",
           "numeroCapitulo": "3",
           "etiquetaUnidad": "Módulo 2 · Modelamiento con Funciones · OA 3",
-          "titulo": "Modelos de Crecimiento, Decrecimiento y Periodicidad"
+          "titulo": "Modelos de crecimiento, decrecimiento y periodicidad"
         },
         {
-          "tipo": "parrafo",
-          "texto": "Las mareas del océano, la variación de horas de luz a lo largo del año y el movimiento de una rueda de la fortuna se repiten en ciclos regulares: son fenómenos periódicos que se modelan con funciones trigonométricas como seno y coseno."
+          "tipo": "bajada",
+          "texto": "Una mancha que se extiende, un remedio que se elimina del cuerpo y una marea que sube y baja cambian de maneras muy diferentes. Cada una pide su propia función."
         },
         {
-          "tipo": "parrafo",
-          "texto": "En esta guía compararás modelos de potencia, exponenciales y periódicos para elegir la función más fiel a cada fenómeno."
-        },
-        {
-          "tipo": "recuadro",
-          "titulo": "Propósito",
-          "parrafos": [
-            "Reconocerás amplitud, período y desplazamiento vertical en funciones sinusoidales y compararás distintos modelos de cambio."
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Graficar funciones cuadráticas",
+            "Usar seno y coseno en un triángulo rectángulo"
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Reconocer la forma de una función potencia según su exponente",
+            "Trasladar y estirar gráficas cambiando sus números",
+            "Leer amplitud, valor central y período",
+            "Elegir y criticar un modelo"
           ]
-        }
-      ]
-    },
-    {
-      "numero": 2,
-      "tituloCorto": "Familias de modelos funcionales",
-      "subtituloIndice": "Concepto",
-      "textoVoz": "Familias de modelos funcionales. Módulo 2 · Modelamiento con Funciones.",
-      "bloques": [
-        {
-          "tipo": "subtitulo",
-          "texto": "Familias de modelos funcionales"
-        },
-        {
-          "tipo": "subtitulo_h3",
-          "texto": "Cómo elegir el modelo adecuado"
         },
         {
           "tipo": "tabla",
           "columnas": [
-            "Familia",
-            "Forma general",
-            "Fenómeno característico"
+            "Si el fenómeno...",
+            "Prueba con"
           ],
           "filas": [
             [
-              "Función potencia",
-              "f(x) = a · x^n",
-              "Relaciones geométricas de área (n=2) o volumen (n=3)"
+              "depende de un área o un volumen",
+              "Función potencia: a · xⁿ"
             ],
             [
-              "Exponencial",
-              "f(x) = a · b^x",
-              "Crecimiento porcentual o decaimiento radiactivo"
+              "cambia por el mismo factor en tiempos iguales",
+              "Función exponencial: c · bˣ"
             ],
             [
-              "Sinusoidal (periódica)",
-              "f(t) = A · sen(B · t) + D",
-              "Mareas, temperatura estacional, ondas sonoras"
+              "se repite en ciclos",
+              "Función seno o coseno"
             ]
           ]
         }
       ]
     },
     {
-      "numero": 3,
-      "tituloCorto": "Parámetros de una función periódica",
-      "subtituloIndice": "Concepto",
-      "textoVoz": "Parámetros de una función periódica. Módulo 2 · Modelamiento con Funciones.",
+      "numero": 2,
+      "tituloCorto": "La función potencia",
+      "subtituloIndice": "La variable está en la base",
+      "textoVoz": "En una función potencia, la variable es la base y el exponente es un número natural fijo.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Parámetros de una función periódica"
+          "texto": "Forma f(x) = a · xⁿ"
         },
         {
           "tipo": "parrafo",
-          "texto": "En f(t) = A · sen(B · t) + D (con A > 0 y B > 0), D es el valor medio u línea de equilibrio, A es la amplitud (mitad de la distancia entre el máximo y el mínimo) y el período T = 2·pi / B indica cuánto tarda en completarse un ciclo entero."
+          "texto": "El coeficiente a puede ser cualquier número real, salvo cero, y n es un natural mayor o igual que 2. El área de un cuadrado, x², y el volumen de un cubo, x³, son los casos más conocidos."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Duplicar una medida",
+          "enunciado": "Una caja cúbica tiene arista x. ¿Qué pasa con su volumen si la arista se duplica?",
+          "pasos": [
+            "Volumen original: V = x³.",
+            "Volumen nuevo: (2x)³ = 2³ · x³ = 8x³.",
+            "El volumen se multiplica por **8**, no por 2."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Encontrar la variable",
+          "enunciado": "La superficie de una mancha, en m², es S(t) = 20t³, con t en horas. ¿Cuándo llega a 540 m²?",
+          "pasos": [
+            "540 = 20t³.",
+            "t³ = 540 / 20 = 27.",
+            "t = ∛27 = **3 horas**."
+          ]
         },
         {
           "tipo": "alerta",
-          "titulo": "Máximo y mínimo inmediatos",
+          "titulo": "Base y exponente no se intercambian",
           "parrafos": [
-            "Como sen(u) oscila siempre entre -1 y 1, el valor máximo del modelo es D + A y el valor mínimo es D - A."
+            "x³ y 3ˣ son funciones distintas. Con x = 5, la primera vale 125 y la segunda, 243."
           ]
         }
       ]
     },
     {
-      "numero": 4,
-      "tituloCorto": "Ejemplo resuelto: modelar la altura de una marea",
-      "subtituloIndice": "Ejemplo",
-      "textoVoz": "Ejemplo resuelto: modelar la altura de una marea. Módulo 2 · Modelamiento con Funciones.",
+      "numero": 3,
+      "tituloCorto": "Exponente par o impar",
+      "subtituloIndice": "Dos familias de gráficas",
+      "textoVoz": "La paridad del exponente determina la simetría y la forma general de la gráfica.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Ejemplo resuelto: modelar la altura de una marea"
+          "texto": "Mirar el exponente y el signo"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Con a > 0",
+            "n par",
+            "n impar"
+          ],
+          "filas": [
+            [
+              "Simetría",
+              "Respecto del eje Y",
+              "Respecto del origen"
+            ],
+            [
+              "Recorrido",
+              "Reales mayores o iguales que 0",
+              "Todos los reales"
+            ],
+            [
+              "Comportamiento",
+              "Baja hasta 0 y luego sube",
+              "Crece siempre"
+            ]
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "plano_cartesiano",
+            "rotulo": "Puntos de f(x) = x² y g(x) = x³",
+            "pie": "En x = 1 ambas valen 1. Con x negativo se separan: x² es positiva y x³, negativa.",
+            "rango": 9,
+            "puntos": [
+              {
+                "x": -2,
+                "y": 4,
+                "etiqueta": "x²"
+              },
+              {
+                "x": -1,
+                "y": 1,
+                "etiqueta": "x²"
+              },
+              {
+                "x": 0,
+                "y": 0,
+                "etiqueta": "O"
+              },
+              {
+                "x": 2,
+                "y": 4,
+                "etiqueta": "x²"
+              },
+              {
+                "x": -2,
+                "y": -8,
+                "etiqueta": "x³"
+              },
+              {
+                "x": -1,
+                "y": -1,
+                "etiqueta": "x³"
+              },
+              {
+                "x": 1,
+                "y": 1,
+                "etiqueta": "ambas"
+              },
+              {
+                "x": 2,
+                "y": 8,
+                "etiqueta": "x³"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Si a es negativo, la gráfica se refleja respecto del eje X: las ramas de una potencia par quedan hacia abajo y una potencia impar pasa a ser decreciente."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Entre 0 y 1, ¿qué es mayor: x² o x⁸?",
+          "respuesta": "x². Por ejemplo, 0,5² = 0,25 y 0,5⁸ ≈ 0,004. Para x mayor que 1 ocurre lo contrario."
+        }
+      ]
+    },
+    {
+      "numero": 4,
+      "tituloCorto": "Mover y estirar gráficas",
+      "subtituloIndice": "Qué hace cada número",
+      "textoVoz": "Cada número de la fórmula produce un cambio concreto en la gráfica.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Tres cambios básicos"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Cambio",
+            "Efecto en la gráfica"
+          ],
+          "filas": [
+            [
+              "a · xⁿ, con a mayor",
+              "Las ramas se acercan al eje Y"
+            ],
+            [
+              "xⁿ + k",
+              "Se mueve k unidades en vertical"
+            ],
+            [
+              "(x + h)ⁿ",
+              "Se mueve h unidades hacia la izquierda si h > 0"
+            ]
+          ]
         },
         {
           "tipo": "ejemplo",
-          "kicker": "Determinar amplitud, línea media y período",
-          "enunciado": "En un puerto la altura del mar oscila entre 1 m (marea baja) y 5 m (marea alta), completando un ciclo cada 12 horas.",
+          "kicker": "Ejemplo 3 · Leer una traslación",
+          "enunciado": "Describe g(x) = (x + 1)² - 4 a partir de f(x) = x².",
           "pasos": [
-            "Paso 1: Calcula el valor medio D = (5 + 1) / 2 = 3 metros.",
-            "Paso 2: Calcula la amplitud A = (5 - 1) / 2 = 2 metros.",
-            "Paso 3: Calcula B a partir del período T = 12 h: B = 2·pi / 12 = pi / 6.",
-            "Paso 4: Escribe el modelo: h(t) = 2 · sen((pi / 6) · t) + 3.",
-            "Conclusión: El modelo h(t) oscila exactamente entre 1 m y 5 m y repite su ciclo cada 12 horas."
+            "Dentro del paréntesis hay + 1: la gráfica se mueve 1 unidad a la izquierda.",
+            "Fuera hay - 4: baja 4 unidades.",
+            "El vértice pasa de (0, 0) a **(-1, -4)**.",
+            "Control: g(-1) = 0² - 4 = -4."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Por qué dentro va al revés",
+          "parrafos": [
+            "El vértice está donde el paréntesis vale cero. En (x + 1)² eso ocurre con x = -1, es decir, a la izquierda."
           ]
         }
       ]
     },
     {
       "numero": 5,
-      "tituloCorto": "Cierre y síntesis",
-      "subtituloIndice": "Cierre",
-      "textoVoz": "Cierre y síntesis. Módulo 2 · Modelamiento con Funciones.",
+      "tituloCorto": "Crecimiento y decrecimiento exponencial",
+      "subtituloIndice": "Multiplicar siempre por lo mismo",
+      "textoVoz": "En un modelo exponencial, la cantidad se multiplica por el mismo factor en cada período.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Cierre y síntesis"
+          "texto": "El factor cuenta la historia"
         },
         {
-          "tipo": "subtitulo_h3",
-          "texto": "Claves para modelar"
+          "tipo": "parrafo",
+          "texto": "En f(t) = c · bᵗ, c es el valor inicial y b, el factor de cada período. Si b es mayor que 1 hay **crecimiento**; si está entre 0 y 1 hay **decrecimiento**. Aumentar 8 % da b = 1,08; disminuir 8 % da b = 0,92."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Un remedio que se elimina",
+          "enunciado": "Quedan 200 mg de un medicamento en el cuerpo y cada hora se elimina el 20 %. ¿Cuánto queda a las 3 horas?",
+          "pasos": [
+            "Si se va el 20 %, permanece el 80 %: b = 0,8.",
+            "Modelo: f(t) = 200 · 0,8ᵗ.",
+            "f(3) = 200 · 0,512 = **102,4 mg**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Disminuir 20 % no es restar siempre lo mismo",
+          "parrafos": [
+            "En la primera hora se eliminan 40 mg, pero en la segunda solo 32 mg, porque el 20 % se calcula sobre lo que queda."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Radianes, seno y coseno",
+      "subtituloIndice": "Medir giros para describir ciclos",
+      "textoVoz": "Los radianes permiten usar el seno y el coseno como funciones de cualquier número real.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "De grados a radianes"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un radián es el ángulo cuyo arco mide lo mismo que el radio. Una vuelta completa son 2π radianes, así que 180° equivalen a π. Para convertir grados, multiplica por π y divide por 180."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Grados",
+            "Radianes",
+            "sen",
+            "cos"
+          ],
+          "filas": [
+            [
+              "0°",
+              "0",
+              "0",
+              "1"
+            ],
+            [
+              "90°",
+              "π/2",
+              "1",
+              "0"
+            ],
+            [
+              "180°",
+              "π",
+              "0",
+              "-1"
+            ],
+            [
+              "270°",
+              "3π/2",
+              "-1",
+              "0"
+            ],
+            [
+              "360°",
+              "2π",
+              "0",
+              "1"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Las funciones seno y coseno toman valores entre -1 y 1, y repiten su ciclo cada 2π. El seno parte en 0 y el coseno parte en su máximo: tienen la misma forma, desplazada."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Convertir un ángulo",
+          "enunciado": "Expresa 135° en radianes.",
+          "pasos": [
+            "135 · π / 180.",
+            "Simplifica 135/180 dividiendo por 45: 3/4.",
+            "135° = **3π/4** radianes."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Amplitud, valor central y período",
+      "subtituloIndice": "Leer un modelo periódico",
+      "textoVoz": "Con tres datos se puede describir completamente cómo oscila un fenómeno periódico.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Forma f(t) = D + A · sen(Kt)"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Elemento",
+            "Cómo se obtiene",
+            "Qué indica"
+          ],
+          "filas": [
+            [
+              "Valor central D",
+              "(máx + mín) / 2",
+              "Altura en torno a la que oscila"
+            ],
+            [
+              "Amplitud |A|",
+              "(máx - mín) / 2",
+              "Cuánto se aleja del centro"
+            ],
+            [
+              "Período",
+              "2π / |K|",
+              "Cuánto dura un ciclo"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El período **disminuye** cuando K aumenta: si K se duplica, cada ciclo dura la mitad."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6 · Del fenómeno a la fórmula",
+          "enunciado": "La luz solar de una ciudad varía entre 9 y 15 horas a lo largo de 12 meses. Construye un modelo que parta en el valor central.",
+          "pasos": [
+            "Valor central: (15 + 9) / 2 = 12 horas.",
+            "Amplitud: (15 - 9) / 2 = 3 horas.",
+            "De 2π / K = 12 se obtiene K = π/6.",
+            "Modelo: L(t) = 12 + 3 · sen((π/6)t), con t en meses.",
+            "Control: el máximo, 15, ocurre en t = 3."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Cuál es el período de cos(3x)?",
+          "respuesta": "2π/3. En el espacio de un ciclo de cos x caben tres ciclos de cos(3x)."
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Resolver con un modelo periódico",
+      "subtituloIndice": "Cuándo ocurre el máximo y el mínimo",
+      "textoVoz": "Para encontrar máximos y mínimos basta con saber cuándo el coseno vale uno o menos uno.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Buscar el momento exacto"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 7 · Una marea",
+          "enunciado": "La profundidad de un muelle, en metros, es h(t) = 5 + 2 · cos((π/6)(t - 4)), con t en horas desde la medianoche. ¿Cuándo es máxima y cuándo mínima?",
+          "pasos": [
+            "Máximo: el coseno vale 1 cuando t - 4 = 0. Ocurre a las 4:00, con 5 + 2 = 7 m.",
+            "Mínimo: el coseno vale -1 cuando (π/6)(t - 4) = π, es decir, t = 10. A las 10:00 hay 5 - 2 = 3 m.",
+            "Período: 2π / (π/6) = 12 horas.",
+            "Se repite: máximo a las 16:00 y mínimo a las 22:00."
+          ]
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "recta_numerica",
+            "rotulo": "Un día de mareas",
+            "pie": "Entre un máximo y el mínimo siguiente pasa medio período.",
+            "min": 0,
+            "max": 24,
+            "paso": 2,
+            "puntos": [
+              {
+                "valor": 4,
+                "etiqueta": "máx",
+                "color": "naranja"
+              },
+              {
+                "valor": 10,
+                "etiqueta": "mín"
+              },
+              {
+                "valor": 16,
+                "etiqueta": "máx",
+                "color": "naranja"
+              },
+              {
+                "valor": 22,
+                "etiqueta": "mín"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Un modelo es una simplificación",
+          "parrafos": [
+            "Una marea real también depende del viento y de la fase lunar. El modelo sirve si sus errores son pequeños para la decisión que debes tomar y si respeta su dominio: no tiene sentido usar tiempos negativos o valores imposibles."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Errores frecuentes y síntesis",
+      "subtituloIndice": "Lo esencial antes de practicar",
+      "textoVoz": "Revisa los errores más comunes y las ideas que debes dominar antes de practicar.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Errores que debes detectar"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Error",
+            "Corrección"
+          ],
+          "filas": [
+            [
+              "Duplicar x duplica xⁿ",
+              "Se multiplica por 2ⁿ"
+            ],
+            [
+              "(x - 2)³ se mueve a la izquierda",
+              "Se mueve 2 unidades a la derecha"
+            ],
+            [
+              "La amplitud es máximo menos mínimo",
+              "Es la mitad de esa diferencia"
+            ],
+            [
+              "Un K mayor alarga el ciclo",
+              "Lo acorta: el período es 2π / K"
+            ],
+            [
+              "Bajar 20 % es multiplicar por 0,2",
+              "Es multiplicar por 0,8"
+            ]
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Cinco ideas para recordar"
         },
         {
           "tipo": "lista_numerada",
           "items": [
-            "Amplitud A = (máximo - mínimo) / 2; línea media D = (máximo + mínimo) / 2.",
-            "El período T mide la duración de una oscilación completa.",
-            "En curvas potenciales del tipo f(x) = a · x^n con exponente par, el gráfico es simétrico respecto al eje Y.",
-            "Validar un modelo implica contrastar sus predicciones con datos reales observados."
+            "Exponente par: simetría respecto del eje Y. Exponente impar: respecto del origen.",
+            "Sumar fuera mueve en vertical; sumar dentro mueve en horizontal y en sentido contrario.",
+            "En una exponencial, el factor b indica si crece (b > 1) o decrece (0 < b < 1).",
+            "Máximo = D + |A| y mínimo = D - |A|.",
+            "Todo modelo tiene un dominio en el que es razonable usarlo."
           ]
         }
       ]

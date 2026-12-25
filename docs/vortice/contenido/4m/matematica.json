@@ -1,0 +1,1720 @@
+{
+ "curso": "4m",
+ "asignatura": "matematica",
+ "preguntas": [
+  {
+   "id": "4m-mat-oa1-001",
+   "oaId": "mat-4m-oa1",
+   "familia": "sueldo-liquido",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "Valentina tiene un sueldo base de $480.000 y una gratificación legal de $120.000. Le descuentan 11,44 % para pensiones, 0,6 % de seguro de cesantía y 7 % para salud, todo sobre el sueldo imponible. ¿Cuál es su sueldo líquido?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "$114.240"
+    },
+    {
+     "id": "B",
+     "texto": "$485.760"
+    },
+    {
+     "id": "C",
+     "texto": "$388.608"
+    },
+    {
+     "id": "D",
+     "texto": "$531.360"
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "Imponible: 480.000 + 120.000 = $600.000. Descuentos: 68.640 + 3.600 + 42.000 = $114.240. Líquido: 600.000 - 114.240 = $485.760.",
+   "pistas": [
+    "Suma primero el sueldo base y la gratificación.",
+    "Calcula cada descuento sobre ese total imponible.",
+    "Resta al imponible la suma de los tres descuentos."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Matemática 4.º medio (MINEDUC, Santillana), págs. 2 a 4"
+  },
+  {
+   "id": "4m-mat-oa1-002",
+   "oaId": "mat-4m-oa1",
+   "familia": "sueldo-imponible",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "basico",
+   "enunciado": "Una liquidación muestra: sueldo base $520.000, gratificación legal $130.000, colación $40.000 y locomoción $35.000. ¿Sobre qué monto se calculan los descuentos legales?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "$725.000"
+    },
+    {
+     "id": "B",
+     "texto": "$520.000"
+    },
+    {
+     "id": "C",
+     "texto": "$75.000"
+    },
+    {
+     "id": "D",
+     "texto": "$650.000"
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "El sueldo imponible reúne sueldo base y gratificación: 520.000 + 130.000 = $650.000. Colación y locomoción se suman a los haberes sin descuento.",
+   "pistas": [
+    "Separa los haberes imponibles de las asignaciones.",
+    "Colación y locomoción compensan gastos: no llevan cotizaciones.",
+    "Suma solo sueldo base y gratificación."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Matemática 4.º medio (MINEDUC, Santillana), pág. 2"
+  },
+  {
+   "id": "4m-mat-oa1-003",
+   "oaId": "mat-4m-oa1",
+   "familia": "presupuesto-50-30-20",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "basico",
+   "enunciado": "Diego recibe un sueldo líquido de $640.000 y aplica la regla 50/30/20: gastos básicos, actividades personales y ahorro. ¿Cuánto destina al ahorro cada mes?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "$192.000"
+    },
+    {
+     "id": "B",
+     "texto": "$128.000"
+    },
+    {
+     "id": "C",
+     "texto": "$320.000"
+    },
+    {
+     "id": "D",
+     "texto": "$12.800"
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "El ahorro es el 20 % del sueldo líquido: 640.000 · 0,2 = $128.000.",
+   "pistas": [
+    "Los tres porcentajes siguen el orden del enunciado.",
+    "Al ahorro le toca el último: 20 %.",
+    "Multiplica 640.000 por 0,2."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Matemática 4.º medio (MINEDUC, Santillana), pág. 5"
+  },
+  {
+   "id": "4m-mat-oa1-004",
+   "oaId": "mat-4m-oa1",
+   "familia": "comparar-creditos",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "Para un mismo préstamo de $1.500.000 en 24 meses, el banco A cobra cuotas de $78.900 más $90.000 de gastos que se pagan aparte. El banco B cobra cuotas de $81.200, sin otros gastos. ¿Cuál conviene más según el costo total?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "El banco A, porque su cuota mensual es más baja."
+    },
+    {
+     "id": "B",
+     "texto": "El banco A, porque cuesta $55.200 menos en total."
+    },
+    {
+     "id": "C",
+     "texto": "Da lo mismo, porque el monto y el plazo son iguales."
+    },
+    {
+     "id": "D",
+     "texto": "El banco B, porque cuesta $34.800 menos en total."
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "Banco A: 24 · 78.900 + 90.000 = $1.983.600. Banco B: 24 · 81.200 = $1.948.800. La diferencia es de $34.800 a favor de B.",
+   "pistas": [
+    "Calcula cuánto suman las 24 cuotas en cada banco.",
+    "Agrega los gastos a la oferta que los cobra.",
+    "Compara los dos totales, no las cuotas."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Matemática 4.º medio (MINEDUC, Santillana), págs. 6 y 7"
+  },
+  {
+   "id": "4m-mat-oa1-005",
+   "oaId": "mat-4m-oa1",
+   "familia": "tabla-amortizacion",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "Una persona debe $400.000 de un crédito con interés de 2 % mensual y paga una cuota fija de $50.000. ¿Cuánto debe justo después de pagar esa cuota?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "$350.000"
+    },
+    {
+     "id": "B",
+     "texto": "$392.000"
+    },
+    {
+     "id": "C",
+     "texto": "$342.000"
+    },
+    {
+     "id": "D",
+     "texto": "$358.000"
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "Interés del mes: 400.000 · 0,02 = $8.000. Amortización: 50.000 - 8.000 = $42.000. Nuevo saldo: 400.000 - 42.000 = $358.000.",
+   "pistas": [
+    "El interés se calcula sobre la deuda que queda.",
+    "La cuota se reparte entre interés y amortización.",
+    "Solo la amortización se resta del saldo."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Matemática 4.º medio (MINEDUC, Santillana), págs. 8 y 9"
+  },
+  {
+   "id": "4m-mat-oa1-006",
+   "oaId": "mat-4m-oa1",
+   "familia": "cuota-fija",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "La cuota fija de un crédito es R = A · i / (1 - (1 + i)⁻ⁿ). Para A = $1.000.000, i = 2 % mensual y n = 12 meses se sabe que 1,02⁻¹² ≈ 0,788. ¿Cuál es el valor aproximado de la cuota?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "$20.000"
+    },
+    {
+     "id": "B",
+     "texto": "$94.340"
+    },
+    {
+     "id": "C",
+     "texto": "$25.381"
+    },
+    {
+     "id": "D",
+     "texto": "$83.333"
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "R = 1.000.000 · 0,02 / (1 - 0,788) = 20.000 / 0,212 ≈ $94.340.",
+   "pistas": [
+    "Escribe la tasa como decimal: 0,02.",
+    "El numerador es 1.000.000 · 0,02.",
+    "Calcula 1 - 0,788 antes de dividir."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Matemática 4.º medio (MINEDUC, Santillana), pág. 8"
+  },
+  {
+   "id": "4m-mat-oa1-007",
+   "oaId": "mat-4m-oa1",
+   "familia": "plazo-fijo",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "Se depositan $800.000 a plazo fijo con un interés compuesto de 0,5 % mensual. ¿Qué monto se retira a los 3 meses, redondeado al peso?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "$812.000"
+    },
+    {
+     "id": "B",
+     "texto": "$804.000"
+    },
+    {
+     "id": "C",
+     "texto": "$2.700.000"
+    },
+    {
+     "id": "D",
+     "texto": "$812.060"
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "Q = 800.000 · (1 + 0,005)³ = 800.000 · 1,015075125 ≈ $812.060.",
+   "pistas": [
+    "Convierte 0,5 % en decimal: 0,005.",
+    "Cada mes el monto se multiplica por 1,005.",
+    "Eleva 1,005 al cubo y multiplica por 800.000."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Matemática 4.º medio (MINEDUC, Santillana), pág. 9"
+  },
+  {
+   "id": "4m-mat-oa1-008",
+   "oaId": "mat-4m-oa1",
+   "familia": "variacion-ipc",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "basico",
+   "enunciado": "El IPC de un país pasó de 120 puntos a 126 puntos en un año. ¿Cuál fue su tasa de variación?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "6 %"
+    },
+    {
+     "id": "B",
+     "texto": "5 %"
+    },
+    {
+     "id": "C",
+     "texto": "4,8 %"
+    },
+    {
+     "id": "D",
+     "texto": "105 %"
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "(126 - 120) / 120 · 100 = 6 / 120 · 100 = 5 %.",
+   "pistas": [
+    "Calcula primero la diferencia entre ambos valores.",
+    "Divide esa diferencia por el valor inicial.",
+    "Multiplica por 100 para expresarla como porcentaje."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Matemática 4.º medio (MINEDUC, Santillana), pág. 13"
+  },
+  {
+   "id": "4m-mat-oa1-009",
+   "oaId": "mat-4m-oa1",
+   "familia": "poder-adquisitivo",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "Carla ganaba $750.000. En un año la inflación fue de 4 % y su sueldo subió a $770.000. ¿Qué pasó con su poder adquisitivo?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Aumentó, porque ahora gana $20.000 más."
+    },
+    {
+     "id": "B",
+     "texto": "Se mantuvo, porque recibió un reajuste."
+    },
+    {
+     "id": "C",
+     "texto": "Disminuyó, porque necesitaba $780.000 para mantenerlo."
+    },
+    {
+     "id": "D",
+     "texto": "Disminuyó, porque necesitaba $1.050.000 para mantenerlo."
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "Para comprar lo mismo necesitaba 750.000 · 1,04 = $780.000. Recibe $770.000, así que puede comprar menos que antes.",
+   "pistas": [
+    "Calcula el sueldo que compensa la inflación.",
+    "Aumentar 4 % equivale a multiplicar por 1,04.",
+    "Compara ese resultado con $770.000."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Matemática 4.º medio (MINEDUC, Santillana), págs. 14 a 16"
+  },
+  {
+   "id": "4m-mat-oa1-010",
+   "oaId": "mat-4m-oa1",
+   "familia": "compra-en-dolares",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "Un artículo cuesta US$60. Se le aplica 6 % de arancel y luego 19 % de IVA sobre el valor con arancel. Si el dólar está a $900, ¿cuánto se paga en pesos?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "$67.500"
+    },
+    {
+     "id": "B",
+     "texto": "$54.000"
+    },
+    {
+     "id": "C",
+     "texto": "$64.260"
+    },
+    {
+     "id": "D",
+     "texto": "$68.116"
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "60 · 1,06 · 1,19 = US$75,684. En pesos: 75,684 · 900 = $68.115,6, es decir, unos $68.116.",
+   "pistas": [
+    "Aplica primero el arancel: multiplica por 1,06.",
+    "Al resultado aplícale el IVA: multiplica por 1,19.",
+    "Convierte a pesos al final."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Matemática 4.º medio (MINEDUC, Santillana), págs. 19 y 20"
+  },
+  {
+   "id": "4m-mat-oa1-e001",
+   "oaId": "mat-4m-oa1",
+   "familia": "ev-variacion-dolar",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "El dólar bajó de $950 a $912 en una semana. ¿Cuál fue su variación porcentual?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "-4 %"
+    },
+    {
+     "id": "B",
+     "texto": "4 %"
+    },
+    {
+     "id": "C",
+     "texto": "-38 %"
+    },
+    {
+     "id": "D",
+     "texto": "-4,2 %"
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "(912 - 950) / 950 · 100 = -38 / 950 · 100 = -4 %. El signo negativo indica una baja.",
+   "fuenteMineduc": "Texto del Estudiante Matemática 4.º medio (MINEDUC, Santillana), pág. 20"
+  },
+  {
+   "id": "4m-mat-oa1-e002",
+   "oaId": "mat-4m-oa1",
+   "familia": "ev-comision-afp",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "Un trabajador con sueldo imponible de $800.000 se cambia desde una AFP que cobra 1,44 % de comisión a otra que cobra 0,58 %. ¿Qué ocurre con su sueldo líquido mensual?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Aumenta en $6.880."
+    },
+    {
+     "id": "B",
+     "texto": "Disminuye en $6.880."
+    },
+    {
+     "id": "C",
+     "texto": "Aumenta en $11.520."
+    },
+    {
+     "id": "D",
+     "texto": "Aumenta en $4.640."
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "La comisión baja 1,44 % - 0,58 % = 0,86 %. Sobre $800.000 son $6.880 menos de descuento, que quedan en el sueldo líquido.",
+   "fuenteMineduc": "Texto del Estudiante Matemática 4.º medio (MINEDUC, Santillana), págs. 3 y 4"
+  },
+  {
+   "id": "4m-mat-oa1-e003",
+   "oaId": "mat-4m-oa1",
+   "familia": "ev-primera-amortizacion",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "Un crédito de $900.000 tiene interés de 1,5 % mensual y cuota fija de $82.512. ¿Qué parte de la primera cuota se destina a amortizar la deuda?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "$82.512"
+    },
+    {
+     "id": "B",
+     "texto": "$13.500"
+    },
+    {
+     "id": "C",
+     "texto": "$69.012"
+    },
+    {
+     "id": "D",
+     "texto": "$96.012"
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "Interés del primer mes: 900.000 · 0,015 = $13.500. Amortización: 82.512 - 13.500 = $69.012.",
+   "fuenteMineduc": "Texto del Estudiante Matemática 4.º medio (MINEDUC, Santillana), págs. 8 y 9"
+  },
+  {
+   "id": "4m-mat-oa2-001",
+   "oaId": "mat-4m-oa2",
+   "familia": "bernoulli",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "basico",
+   "enunciado": "En una encuesta, 156 de 240 personas respondieron «Sí». Se elige una al azar y el éxito es que haya respondido «Sí». ¿Cuál es la probabilidad de fracaso?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "0,35"
+    },
+    {
+     "id": "B",
+     "texto": "0,65"
+    },
+    {
+     "id": "C",
+     "texto": "0,54"
+    },
+    {
+     "id": "D",
+     "texto": "0,84"
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "Éxito: p = 156 / 240 = 0,65. Fracaso: 1 - p = 1 - 0,65 = 0,35.",
+   "pistas": [
+    "Calcula primero la probabilidad de éxito.",
+    "Divide los casos «Sí» por el total de encuestados.",
+    "El fracaso es lo que falta para llegar a 1."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Matemática 4.º medio (MINEDUC, Santillana), pág. 55"
+  },
+  {
+   "id": "4m-mat-oa2-002",
+   "oaId": "mat-4m-oa2",
+   "familia": "condiciones-binomial",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "¿Cuál de estas situaciones NO se puede modelar con una distribución binomial?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Contar los seis que salen al lanzar 8 veces un dado equilibrado."
+    },
+    {
+     "id": "B",
+     "texto": "Contar los aciertos al responder al azar 10 preguntas de verdadero o falso."
+    },
+    {
+     "id": "C",
+     "texto": "Contar los envíos atrasados entre 20 envíos independientes, cada uno con 5 % de riesgo."
+    },
+    {
+     "id": "D",
+     "texto": "Contar los ases al sacar 4 cartas de un mazo, una tras otra y sin devolverlas."
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "Al no devolver las cartas, la probabilidad de sacar un as cambia en cada extracción. La binomial exige ensayos independientes con probabilidad constante.",
+   "pistas": [
+    "Recuerda las condiciones: ensayos independientes y p constante.",
+    "Pregúntate si un resultado cambia la probabilidad del siguiente.",
+    "Fíjate en qué caso el total de objetos disponibles va disminuyendo."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Matemática 4.º medio (MINEDUC, Santillana), pág. 59"
+  },
+  {
+   "id": "4m-mat-oa2-003",
+   "oaId": "mat-4m-oa2",
+   "familia": "binomial-exacta-moneda",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "Se lanza 4 veces una moneda equilibrada. ¿Cuál es la probabilidad de obtener exactamente 2 caras?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "0,0625"
+    },
+    {
+     "id": "B",
+     "texto": "0,25"
+    },
+    {
+     "id": "C",
+     "texto": "0,375"
+    },
+    {
+     "id": "D",
+     "texto": "0,5"
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "Hay 4! / (2! · 2!) = 6 formas de ubicar las 2 caras. P(X = 2) = 6 · 0,5² · 0,5² = 6 · 0,0625 = 0,375.",
+   "pistas": [
+    "Cuenta de cuántas formas pueden ubicarse 2 caras en 4 lanzamientos.",
+    "Cada orden tiene probabilidad 0,5⁴.",
+    "Multiplica la cantidad de órdenes por esa probabilidad."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Matemática 4.º medio (MINEDUC, Santillana), pág. 59"
+  },
+  {
+   "id": "4m-mat-oa2-004",
+   "oaId": "mat-4m-oa2",
+   "familia": "binomial-exacta-penales",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "Una jugadora convierte cada penal con probabilidad 0,8, de forma independiente. Si lanza 3, ¿cuál es la probabilidad de que convierta exactamente 2?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "0,384"
+    },
+    {
+     "id": "B",
+     "texto": "0,128"
+    },
+    {
+     "id": "C",
+     "texto": "0,64"
+    },
+    {
+     "id": "D",
+     "texto": "0,512"
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "P(X = 2) = 3 · 0,8² · 0,2 = 3 · 0,64 · 0,2 = 0,384.",
+   "pistas": [
+    "Un resultado posible es: convierte, convierte, falla.",
+    "Ese orden tiene probabilidad 0,8 · 0,8 · 0,2.",
+    "Multiplica por los 3 lugares que puede ocupar el fallo."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Matemática 4.º medio (MINEDUC, Santillana), pág. 59"
+  },
+  {
+   "id": "4m-mat-oa2-005",
+   "oaId": "mat-4m-oa2",
+   "familia": "al-menos-uno",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "Cada ampolleta de un lote sale defectuosa con probabilidad 0,1, de forma independiente. Si se revisan 3, ¿cuál es la probabilidad de encontrar al menos una defectuosa?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "0,729"
+    },
+    {
+     "id": "B",
+     "texto": "0,3"
+    },
+    {
+     "id": "C",
+     "texto": "0,271"
+    },
+    {
+     "id": "D",
+     "texto": "0,243"
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "P(ninguna) = 0,9³ = 0,729. Entonces P(al menos una) = 1 - 0,729 = 0,271.",
+   "pistas": [
+    "«Al menos una» es lo contrario de «ninguna».",
+    "Calcula la probabilidad de que las 3 estén buenas.",
+    "Resta ese valor de 1."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Matemática 4.º medio (MINEDUC, Santillana), pág. 60"
+  },
+  {
+   "id": "4m-mat-oa2-006",
+   "oaId": "mat-4m-oa2",
+   "familia": "esperanza-desviacion",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "Una variable X tiene distribución binomial con n = 100 y p = 0,2. ¿Cuáles son su esperanza μ y su desviación estándar σ?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "μ = 20 y σ = 16"
+    },
+    {
+     "id": "B",
+     "texto": "μ = 80 y σ = 4"
+    },
+    {
+     "id": "C",
+     "texto": "μ = 20 y σ = 4"
+    },
+    {
+     "id": "D",
+     "texto": "μ = 20 y σ ≈ 4,47"
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "μ = n · p = 100 · 0,2 = 20. σ = √(100 · 0,2 · 0,8) = √16 = 4.",
+   "pistas": [
+    "La esperanza es n · p.",
+    "La varianza es n · p · (1 - p).",
+    "La desviación estándar es la raíz cuadrada de la varianza."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Matemática 4.º medio (MINEDUC, Santillana), pág. 62"
+  },
+  {
+   "id": "4m-mat-oa2-007",
+   "oaId": "mat-4m-oa2",
+   "familia": "normal-medio-intervalo",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "El peso de un grupo de personas tiene distribución normal con media 70 kg y desviación estándar 5 kg. ¿Qué porcentaje aproximado pesa entre 70 kg y 80 kg?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "95,45 %"
+    },
+    {
+     "id": "B",
+     "texto": "34,1 %"
+    },
+    {
+     "id": "C",
+     "texto": "68,27 %"
+    },
+    {
+     "id": "D",
+     "texto": "47,7 %"
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "80 está a 2 desviaciones estándar de la media. Entre μ - 2σ y μ + 2σ hay 95,45 %; por simetría, la mitad superior reúne cerca de 47,7 %.",
+   "pistas": [
+    "Averigua a cuántas desviaciones estándar está 80 de 70.",
+    "Recuerda el porcentaje que hay entre μ - 2σ y μ + 2σ.",
+    "La curva es simétrica: usa la mitad."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Matemática 4.º medio (MINEDUC, Santillana), pág. 66"
+  },
+  {
+   "id": "4m-mat-oa2-008",
+   "oaId": "mat-4m-oa2",
+   "familia": "normal-cola",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "El tiempo de viaje de un bus tiene distribución normal con media 40 minutos y desviación estándar 6 minutos. ¿Cuál es la probabilidad aproximada de que un viaje tarde más de 52 minutos?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "0,046"
+    },
+    {
+     "id": "B",
+     "texto": "0,023"
+    },
+    {
+     "id": "C",
+     "texto": "0,954"
+    },
+    {
+     "id": "D",
+     "texto": "0,159"
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "52 = 40 + 2 · 6, es decir, μ + 2σ. Fuera de μ ± 2σ queda 1 - 0,9545 = 0,0455; la cola superior es la mitad, cerca de 0,023.",
+   "pistas": [
+    "Expresa 52 como la media más cierta cantidad de desviaciones.",
+    "Calcula lo que queda fuera del intervalo μ ± 2σ.",
+    "Reparte ese valor en dos colas iguales."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Matemática 4.º medio (MINEDUC, Santillana), pág. 67"
+  },
+  {
+   "id": "4m-mat-oa2-009",
+   "oaId": "mat-4m-oa2",
+   "familia": "comparar-z",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "Ana obtuvo un 6,2 en un curso con media 5,4 y desviación estándar 0,4. Bruno obtuvo un 6,5 en otro curso con media 5,8 y desviación estándar 0,5. ¿Quién tuvo mejor resultado en relación con su curso?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Bruno, porque su nota es más alta."
+    },
+    {
+     "id": "B",
+     "texto": "Bruno, porque la media de su curso es mayor."
+    },
+    {
+     "id": "C",
+     "texto": "Ana, porque su puntaje estandarizado es 2 y el de Bruno es 1,4."
+    },
+    {
+     "id": "D",
+     "texto": "Ambos por igual, porque los dos superaron la media."
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "Ana: z = (6,2 - 5,4) / 0,4 = 2. Bruno: z = (6,5 - 5,8) / 0,5 = 1,4. Ana está más desviaciones estándar por sobre su media.",
+   "pistas": [
+    "Resta a cada nota la media de su curso.",
+    "Divide cada diferencia por la desviación estándar respectiva.",
+    "El mayor puntaje z indica el mejor resultado relativo."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Matemática 4.º medio (MINEDUC, Santillana), págs. 68 y 69"
+  },
+  {
+   "id": "4m-mat-oa2-010",
+   "oaId": "mat-4m-oa2",
+   "familia": "tabla-normal-negativa",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "El contenido de unas botellas tiene distribución normal con media 500 ml y desviación estándar 4 ml. Si P(Z ≤ 0,5) ≈ 0,6915, ¿cuál es la probabilidad de que una botella tenga 498 ml o menos?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "0,3085"
+    },
+    {
+     "id": "B",
+     "texto": "0,6915"
+    },
+    {
+     "id": "C",
+     "texto": "0,5"
+    },
+    {
+     "id": "D",
+     "texto": "0,1915"
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "z = (498 - 500) / 4 = -0,5. Por simetría, P(Z ≤ -0,5) = 1 - P(Z ≤ 0,5) ≈ 1 - 0,6915 = 0,3085.",
+   "pistas": [
+    "Estandariza 498: resta la media y divide por 4.",
+    "El valor z resulta negativo.",
+    "Usa la simetría: P(Z ≤ -a) = 1 - P(Z ≤ a)."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Matemática 4.º medio (MINEDUC, Santillana), págs. 70 a 72"
+  },
+  {
+   "id": "4m-mat-oa2-e001",
+   "oaId": "mat-4m-oa2",
+   "familia": "ev-decidir-esperanza",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "Un vivero ofrece por el mismo precio total dos bandejas. La A trae 20 plantas y cada una sobrevive con probabilidad 0,8. La B trae 18 plantas y cada una sobrevive con probabilidad 0,9. ¿Cuál conviene según la cantidad esperada de plantas vivas?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "La A, porque trae más plantas."
+    },
+    {
+     "id": "B",
+     "texto": "La B, porque se esperan 16,2 plantas vivas."
+    },
+    {
+     "id": "C",
+     "texto": "La A, porque se esperan 20 plantas vivas."
+    },
+    {
+     "id": "D",
+     "texto": "Ninguna, porque el precio es el mismo."
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "Bandeja A: 20 · 0,8 = 16. Bandeja B: 18 · 0,9 = 16,2. La esperanza de B es mayor.",
+   "fuenteMineduc": "Texto del Estudiante Matemática 4.º medio (MINEDUC, Santillana), págs. 62 y 63"
+  },
+  {
+   "id": "4m-mat-oa2-e002",
+   "oaId": "mat-4m-oa2",
+   "familia": "ev-a-lo-mas-uno",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "En una variable binomial con n = 3 y p = 0,2, ¿cuánto vale P(X ≤ 1)?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "0,896"
+    },
+    {
+     "id": "B",
+     "texto": "0,384"
+    },
+    {
+     "id": "C",
+     "texto": "0,512"
+    },
+    {
+     "id": "D",
+     "texto": "0,488"
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "P(X = 0) = 0,8³ = 0,512. P(X = 1) = 3 · 0,2 · 0,8² = 0,384. La suma es 0,896.",
+   "fuenteMineduc": "Texto del Estudiante Matemática 4.º medio (MINEDUC, Santillana), pág. 60"
+  },
+  {
+   "id": "4m-mat-oa2-e003",
+   "oaId": "mat-4m-oa2",
+   "familia": "ev-intervalo-normal",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "Los puntajes de una prueba tienen distribución normal con media 72 y desviación estándar 3. ¿Qué intervalo, centrado en la media, reúne cerca del 95 % de los puntajes?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Entre 69 y 75"
+    },
+    {
+     "id": "B",
+     "texto": "Entre 63 y 81"
+    },
+    {
+     "id": "C",
+     "texto": "Entre 66 y 78"
+    },
+    {
+     "id": "D",
+     "texto": "Entre 72 y 78"
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "Cerca del 95 % está entre μ - 2σ y μ + 2σ: 72 - 6 = 66 y 72 + 6 = 78.",
+   "fuenteMineduc": "Texto del Estudiante Matemática 4.º medio (MINEDUC, Santillana), pág. 66"
+  },
+  {
+   "id": "4m-mat-oa3-001",
+   "oaId": "mat-4m-oa3",
+   "familia": "escala-potencia",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "El área de la superficie de un cubo de arista x es f(x) = 6x². Si la arista se triplica, ¿qué ocurre con el área?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Se multiplica por 3."
+    },
+    {
+     "id": "B",
+     "texto": "Se multiplica por 6."
+    },
+    {
+     "id": "C",
+     "texto": "Se multiplica por 27."
+    },
+    {
+     "id": "D",
+     "texto": "Se multiplica por 9."
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "f(3x) = 6 · (3x)² = 6 · 9x² = 9 · f(x). El factor 3 queda elevado al cuadrado.",
+   "pistas": [
+    "Reemplaza x por 3x en la función.",
+    "Eleva al cuadrado todo el término 3x.",
+    "Compara el resultado con 6x²."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Matemática 4.º medio (MINEDUC, Santillana), pág. 27"
+  },
+  {
+   "id": "4m-mat-oa3-002",
+   "oaId": "mat-4m-oa3",
+   "familia": "ecuacion-potencia",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "El área de una mancha, en metros cuadrados, se modela con A(x) = 50x³, donde x son las horas transcurridas. ¿Después de cuántas horas el área es de 3.200 m²?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "8 horas"
+    },
+    {
+     "id": "B",
+     "texto": "21,3 horas"
+    },
+    {
+     "id": "C",
+     "texto": "4 horas"
+    },
+    {
+     "id": "D",
+     "texto": "64 horas"
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "3.200 = 50x³, entonces x³ = 64 y x = ∛64 = 4 horas.",
+   "pistas": [
+    "Iguala la función a 3.200.",
+    "Divide ambos lados por 50.",
+    "Busca el número que elevado a 3 da ese resultado."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Matemática 4.º medio (MINEDUC, Santillana), pág. 29"
+  },
+  {
+   "id": "4m-mat-oa3-003",
+   "oaId": "mat-4m-oa3",
+   "familia": "grafica-par",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "basico",
+   "enunciado": "¿Cómo es la gráfica de f(x) = -2x⁴?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Tiene las ramas hacia arriba y es simétrica respecto del eje Y."
+    },
+    {
+     "id": "B",
+     "texto": "Es creciente en todos los reales."
+    },
+    {
+     "id": "C",
+     "texto": "Es simétrica respecto del origen."
+    },
+    {
+     "id": "D",
+     "texto": "Tiene las ramas hacia abajo y es simétrica respecto del eje Y."
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "El exponente par da simetría respecto del eje Y, y el coeficiente negativo orienta las ramas hacia abajo.",
+   "pistas": [
+    "Mira si el exponente es par o impar.",
+    "Mira el signo del coeficiente.",
+    "Prueba con x = 1 y x = -1."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Matemática 4.º medio (MINEDUC, Santillana), págs. 30 y 35"
+  },
+  {
+   "id": "4m-mat-oa3-004",
+   "oaId": "mat-4m-oa3",
+   "familia": "grafica-impar",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "basico",
+   "enunciado": "¿Cuál afirmación describe la función f(x) = x⁵?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Es creciente en todos los reales y simétrica respecto del eje Y."
+    },
+    {
+     "id": "B",
+     "texto": "Decrece para x negativo y crece para x positivo."
+    },
+    {
+     "id": "C",
+     "texto": "Es creciente en todos los reales y simétrica respecto del origen."
+    },
+    {
+     "id": "D",
+     "texto": "Su recorrido son solo los reales positivos y el cero."
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "Con exponente impar y coeficiente positivo la función siempre crece, y f(-x) = -f(x), que es la simetría respecto del origen.",
+   "pistas": [
+    "Calcula f(-2), f(-1), f(1) y f(2).",
+    "Observa si los valores van siempre en aumento.",
+    "Compara f(-x) con f(x)."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Matemática 4.º medio (MINEDUC, Santillana), pág. 31"
+  },
+  {
+   "id": "4m-mat-oa3-005",
+   "oaId": "mat-4m-oa3",
+   "familia": "traslacion",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "¿Cómo se obtiene la gráfica de g(x) = (x - 2)³ + 1 a partir de la gráfica de f(x) = x³?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Se traslada 2 unidades a la izquierda y 1 hacia arriba."
+    },
+    {
+     "id": "B",
+     "texto": "Se traslada 2 unidades a la derecha y 1 hacia arriba."
+    },
+    {
+     "id": "C",
+     "texto": "Se traslada 1 unidad a la derecha y 2 hacia arriba."
+    },
+    {
+     "id": "D",
+     "texto": "Se traslada 2 unidades a la derecha y 1 hacia abajo."
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "El punto (0, 0) de f pasa a (2, 1), porque g(2) = 0³ + 1 = 1: 2 unidades a la derecha y 1 hacia arriba.",
+   "pistas": [
+    "Busca el valor de x que hace cero el paréntesis.",
+    "Evalúa g en ese valor.",
+    "Compara ese punto con el origen."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Matemática 4.º medio (MINEDUC, Santillana), pág. 37"
+  },
+  {
+   "id": "4m-mat-oa3-006",
+   "oaId": "mat-4m-oa3",
+   "familia": "comparar-exponentes",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "Para x = 0,5, ¿cuál de las funciones f(x) = x² y g(x) = x⁶ tiene mayor valor?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "g, porque su exponente es mayor."
+    },
+    {
+     "id": "B",
+     "texto": "Tienen el mismo valor, porque la base es la misma."
+    },
+    {
+     "id": "C",
+     "texto": "f, porque 0,25 es mayor que 0,015625."
+    },
+    {
+     "id": "D",
+     "texto": "g, porque 0,5 · 6 es mayor que 0,5 · 2."
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "f(0,5) = 0,25 y g(0,5) = 0,015625. Al multiplicar varias veces por un número entre 0 y 1, el resultado se achica.",
+   "pistas": [
+    "Calcula 0,5².",
+    "Calcula 0,5⁶ multiplicando 0,5 por sí mismo 6 veces.",
+    "Compara los dos decimales."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Matemática 4.º medio (MINEDUC, Santillana), págs. 36 y 37"
+  },
+  {
+   "id": "4m-mat-oa3-007",
+   "oaId": "mat-4m-oa3",
+   "familia": "radianes",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "basico",
+   "enunciado": "¿Cuántos radianes mide un ángulo de 150°?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "5π/12"
+    },
+    {
+     "id": "B",
+     "texto": "5π/6"
+    },
+    {
+     "id": "C",
+     "texto": "6π/5"
+    },
+    {
+     "id": "D",
+     "texto": "2π/3"
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "180° equivalen a π radianes. Entonces 150 · π / 180 = 5π/6.",
+   "pistas": [
+    "Recuerda que 180° equivalen a π radianes.",
+    "Multiplica 150 por π y divide por 180.",
+    "Simplifica la fracción 150/180."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Matemática 4.º medio (MINEDUC, Santillana), pág. 39"
+  },
+  {
+   "id": "4m-mat-oa3-008",
+   "oaId": "mat-4m-oa3",
+   "familia": "altura-seno",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "Una torre eólica mide 90 m y su pala, 40 m. La altura del extremo de la pala es H = 90 + 40 · sen ε, donde ε es el ángulo con la horizontal. ¿Cuál es la altura si ε = 60°? Usa sen 60° ≈ 0,866.",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "110 m"
+    },
+    {
+     "id": "B",
+     "texto": "130 m"
+    },
+    {
+     "id": "C",
+     "texto": "34,6 m"
+    },
+    {
+     "id": "D",
+     "texto": "124,6 m"
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "H = 90 + 40 · 0,866 = 90 + 34,64 = 124,64, cerca de 124,6 m.",
+   "pistas": [
+    "Reemplaza sen ε por 0,866.",
+    "Resuelve primero la multiplicación.",
+    "Suma la altura de la torre."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Matemática 4.º medio (MINEDUC, Santillana), pág. 40"
+  },
+  {
+   "id": "4m-mat-oa3-009",
+   "oaId": "mat-4m-oa3",
+   "familia": "marea-coseno",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "La profundidad del mar, en metros, se modela con h(t) = 4 + 1,5 · cos((π/6)(t - 3)), donde t son las horas desde la medianoche. ¿A qué horas del día la profundidad es máxima?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "A las 3:00 y a las 15:00"
+    },
+    {
+     "id": "B",
+     "texto": "A las 9:00 y a las 21:00"
+    },
+    {
+     "id": "C",
+     "texto": "A las 0:00 y a las 12:00"
+    },
+    {
+     "id": "D",
+     "texto": "A las 3:00 y a las 9:00"
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "El máximo ocurre cuando el coseno vale 1: t - 3 = 0, es decir, t = 3. El período es 2π / (π/6) = 12 horas, por lo que se repite en t = 15.",
+   "pistas": [
+    "El coseno alcanza su mayor valor cuando su ángulo es 0.",
+    "Encuentra el t que hace cero a t - 3.",
+    "Suma el período para hallar el siguiente máximo."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Matemática 4.º medio (MINEDUC, Santillana), pág. 43"
+  },
+  {
+   "id": "4m-mat-oa3-010",
+   "oaId": "mat-4m-oa3",
+   "familia": "amplitud-periodo",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "¿Cuáles son la amplitud y el período de f(x) = 2cos(4x)?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Amplitud 2 y período 8π"
+    },
+    {
+     "id": "B",
+     "texto": "Amplitud 2 y período π/2"
+    },
+    {
+     "id": "C",
+     "texto": "Amplitud 4 y período π"
+    },
+    {
+     "id": "D",
+     "texto": "Amplitud 2 y período 4"
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "La amplitud es |2| = 2 y el período es 2π / 4 = π/2.",
+   "pistas": [
+    "La amplitud es el factor que está fuera del coseno.",
+    "El período de cos(Kx) es 2π dividido por K.",
+    "Aquí K = 4."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Matemática 4.º medio (MINEDUC, Santillana), págs. 47 a 49"
+  },
+  {
+   "id": "4m-mat-oa3-e001",
+   "oaId": "mat-4m-oa3",
+   "familia": "ev-rango-temperatura",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "La temperatura de un invernadero, en °C, se modela con T(t) = 4 · sen((π/12)t) + 19. ¿Entre qué valores varía?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Entre 4 °C y 19 °C"
+    },
+    {
+     "id": "B",
+     "texto": "Entre 19 °C y 23 °C"
+    },
+    {
+     "id": "C",
+     "texto": "Entre 15 °C y 23 °C"
+    },
+    {
+     "id": "D",
+     "texto": "Entre 11 °C y 27 °C"
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "El seno varía entre -1 y 1. Mínimo: 19 - 4 = 15 °C. Máximo: 19 + 4 = 23 °C.",
+   "fuenteMineduc": "Texto del Estudiante Matemática 4.º medio (MINEDUC, Santillana), pág. 45"
+  },
+  {
+   "id": "4m-mat-oa3-e002",
+   "oaId": "mat-4m-oa3",
+   "familia": "ev-radio-estanque",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "El volumen de un estanque de altura fija, en metros cúbicos, se modela con V(r) = 12r², donde r es el radio en metros. ¿Qué radio necesita para contener 108 m³?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "9 m"
+    },
+    {
+     "id": "B",
+     "texto": "4,5 m"
+    },
+    {
+     "id": "C",
+     "texto": "1,5 m"
+    },
+    {
+     "id": "D",
+     "texto": "3 m"
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "108 = 12r², entonces r² = 9. Como el radio es positivo, r = 3 m.",
+   "fuenteMineduc": "Texto del Estudiante Matemática 4.º medio (MINEDUC, Santillana), pág. 33"
+  },
+  {
+   "id": "4m-mat-oa3-e003",
+   "oaId": "mat-4m-oa3",
+   "familia": "ev-comparar-parametros",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "¿En qué se diferencian las gráficas de f(x) = 3sen x y g(x) = sen(3x)?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "f tiene amplitud 3 y período 2π; g tiene amplitud 1 y período 2π/3."
+    },
+    {
+     "id": "B",
+     "texto": "f tiene amplitud 1 y período 2π/3; g tiene amplitud 3 y período 2π."
+    },
+    {
+     "id": "C",
+     "texto": "f tiene amplitud 3 y período 2π; g tiene amplitud 1 y período 6π."
+    },
+    {
+     "id": "D",
+     "texto": "No se diferencian: el 3 cumple la misma función en ambas."
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "El 3 fuera del seno cambia la amplitud. El 3 que multiplica a x cambia el período: 2π / 3.",
+   "fuenteMineduc": "Texto del Estudiante Matemática 4.º medio (MINEDUC, Santillana), págs. 47 a 49"
+  }
+ ],
+ "prerrequisitos": [
+  {
+   "leccion": "mat-4m-oa1",
+   "requiere": [
+    "mat-3m-oa3"
+   ],
+   "motivo": "El interés compuesto es un crecimiento exponencial."
+  },
+  {
+   "leccion": "mat-4m-oa2",
+   "requiere": [
+    "mat-3m-oa2",
+    "mat-2m-oa11"
+   ],
+   "motivo": "Usa desviación estándar, probabilidad y conteo de combinaciones."
+  },
+  {
+   "leccion": "mat-4m-oa3",
+   "requiere": [
+    "mat-2m-oa3",
+    "mat-2m-oa8"
+   ],
+   "motivo": "Parte de la función cuadrática y de las razones seno y coseno."
+  }
+ ],
+ "errores": [
+  {
+   "pregunta": "4m-mat-oa1-001",
+   "alternativas": {
+    "A": "Ese es el total de descuentos. El sueldo líquido es lo que queda después de restarlo.",
+    "C": "Calculaste sobre el sueldo base. La gratificación también es imponible y hay que sumarla antes.",
+    "D": "Solo restaste la cotización para pensiones. Faltan el seguro de cesantía y la salud."
+   }
+  },
+  {
+   "pregunta": "4m-mat-oa1-002",
+   "alternativas": {
+    "A": "Incluiste colación y locomoción. Esas asignaciones se pagan, pero no son parte del sueldo imponible.",
+    "B": "Dejaste fuera la gratificación legal, que también es imponible.",
+    "C": "Sumaste justamente las asignaciones que no son imponibles."
+   }
+  },
+  {
+   "pregunta": "4m-mat-oa1-003",
+   "alternativas": {
+    "A": "Ese es el 30 %, que corresponde a actividades personales.",
+    "C": "Ese es el 50 %, reservado para gastos básicos.",
+    "D": "Ubicaste mal la coma: el 20 % se calcula multiplicando por 0,2 y no por 0,02."
+   }
+  },
+  {
+   "pregunta": "4m-mat-oa1-004",
+   "alternativas": {
+    "A": "Una cuota menor no asegura un menor costo: también se pagan los gastos.",
+    "B": "Comparaste solo la suma de las cuotas. Faltó agregar los $90.000 de gastos del banco A.",
+    "C": "Igual monto y plazo permiten comparar, pero cada banco cobra un costo total distinto."
+   }
+  },
+  {
+   "pregunta": "4m-mat-oa1-005",
+   "alternativas": {
+    "A": "Restaste la cuota completa. Una parte de ella paga intereses y no baja la deuda.",
+    "B": "Restaste el interés. Lo que baja la deuda es la amortización, es decir, cuota menos interés.",
+    "C": "Restaste la cuota y además el interés, pero el interés ya está dentro de la cuota."
+   }
+  },
+  {
+   "pregunta": "4m-mat-oa1-006",
+   "alternativas": {
+    "A": "Calculaste solo el numerador A · i, que es el interés del primer mes.",
+    "C": "Dividiste por 0,788. El denominador es 1 - 0,788.",
+    "D": "Repartiste el préstamo en 12 partes sin considerar intereses."
+   }
+  },
+  {
+   "pregunta": "4m-mat-oa1-007",
+   "alternativas": {
+    "A": "Usaste interés simple: sumaste tres veces $4.000 sin capitalizar los intereses.",
+    "B": "Aplicaste el interés de un solo mes. El plazo es de 3 meses.",
+    "C": "Usaste 0,5 como tasa. El 0,5 % se escribe 0,005."
+   }
+  },
+  {
+   "pregunta": "4m-mat-oa1-008",
+   "alternativas": {
+    "A": "Esa es la diferencia en puntos. Falta compararla con el valor inicial.",
+    "C": "Dividiste por el valor final, 126. La variación se mide respecto del valor inicial.",
+    "D": "Calculaste qué porcentaje es 126 de 120. El aumento es lo que supera al 100 %."
+   }
+  },
+  {
+   "pregunta": "4m-mat-oa1-009",
+   "alternativas": {
+    "A": "Miraste solo la cantidad de dinero. Los precios subieron más que el sueldo.",
+    "B": "Un reajuste lo mantiene solo si iguala a la inflación, y este fue menor.",
+    "D": "Aplicaste un 40 %. Un 4 % equivale a multiplicar por 1,04."
+   }
+  },
+  {
+   "pregunta": "4m-mat-oa1-010",
+   "alternativas": {
+    "A": "Sumaste 6 % y 19 %. El IVA se cobra sobre un valor que ya incluye el arancel.",
+    "B": "Convertiste el precio a pesos, pero faltaron el arancel y el IVA.",
+    "C": "Aplicaste el IVA, pero olvidaste el arancel."
+   }
+  },
+  {
+   "pregunta": "4m-mat-oa2-001",
+   "alternativas": {
+    "B": "Esa es la probabilidad de éxito: 156 / 240.",
+    "C": "Comparaste los «No» con los «Sí». La probabilidad se calcula sobre el total de 240.",
+    "D": "Hay 84 respuestas «No», pero falta dividirlas por el total de personas."
+   }
+  },
+  {
+   "pregunta": "4m-mat-oa2-002",
+   "alternativas": {
+    "A": "Sí es binomial: hay 8 lanzamientos independientes, con probabilidad 1/6 en cada uno.",
+    "B": "Sí es binomial: hay 10 respuestas independientes, con probabilidad 0,5 en cada una.",
+    "C": "Sí es binomial: hay 20 ensayos independientes con la misma probabilidad."
+   }
+  },
+  {
+   "pregunta": "4m-mat-oa2-003",
+   "alternativas": {
+    "A": "Calculaste 0,5⁴, la probabilidad de un solo orden. Hay 6 órdenes posibles con 2 caras.",
+    "B": "Usaste solo 0,5². Falta incluir los dos sellos y las formas de ordenarlos.",
+    "D": "Que 2 sea la mitad de 4 no significa que ocurra la mitad de las veces."
+   }
+  },
+  {
+   "pregunta": "4m-mat-oa2-004",
+   "alternativas": {
+    "B": "Calculaste un solo orden. El penal fallado puede ser el primero, el segundo o el tercero.",
+    "C": "Consideraste solo los 2 convertidos. Falta que el tercero sea fallado.",
+    "D": "Esa es la probabilidad de convertir los 3 penales."
+   }
+  },
+  {
+   "pregunta": "4m-mat-oa2-005",
+   "alternativas": {
+    "A": "Esa es la probabilidad de que ninguna sea defectuosa. Falta restarla de 1.",
+    "B": "Sumaste 0,1 tres veces. Así cuentas más de una vez los casos con varias defectuosas.",
+    "D": "Esa es la probabilidad de encontrar exactamente una. «Al menos una» incluye también dos y tres."
+   }
+  },
+  {
+   "pregunta": "4m-mat-oa2-006",
+   "alternativas": {
+    "A": "16 es la varianza. La desviación estándar es su raíz cuadrada.",
+    "B": "Multiplicaste por la probabilidad de fracaso. La esperanza usa la de éxito.",
+    "D": "Calculaste la raíz de n · p. Falta multiplicar también por 1 - p."
+   }
+  },
+  {
+   "pregunta": "4m-mat-oa2-007",
+   "alternativas": {
+    "A": "Ese porcentaje va de 60 kg a 80 kg. Aquí se pide solo la mitad que está sobre la media.",
+    "B": "Esa parte llega hasta una desviación estándar, 75 kg. El valor 80 kg está a dos.",
+    "C": "Ese porcentaje corresponde al intervalo entre 65 kg y 75 kg."
+   }
+  },
+  {
+   "pregunta": "4m-mat-oa2-008",
+   "alternativas": {
+    "A": "Ese valor reúne las dos colas: menos de 28 y más de 52 minutos. Se pide solo una.",
+    "C": "Esa es la probabilidad de tardar entre 28 y 52 minutos.",
+    "D": "Esa es la probabilidad de superar 46 minutos, a una desviación estándar de la media."
+   }
+  },
+  {
+   "pregunta": "4m-mat-oa2-009",
+   "alternativas": {
+    "A": "Son cursos distintos: hay que comparar cada nota con la media y la dispersión de su curso.",
+    "B": "La media del curso no mide por sí sola cuánto se destacó Bruno.",
+    "D": "Los dos la superaron, pero a distinta cantidad de desviaciones estándar."
+   }
+  },
+  {
+   "pregunta": "4m-mat-oa2-010",
+   "alternativas": {
+    "B": "Usaste z = 0,5. Como 498 está bajo la media, corresponde z = -0,5.",
+    "C": "Esa es la probabilidad de estar bajo la media, 500 ml. Aquí el límite es 498 ml.",
+    "D": "Ese es el tramo entre 498 ml y 500 ml. Se pide todo lo que está desde 498 ml hacia abajo."
+   }
+  },
+  {
+   "pregunta": "4m-mat-oa3-001",
+   "alternativas": {
+    "A": "Eso ocurriría en una función lineal. Aquí la arista está elevada al cuadrado.",
+    "B": "El 6 es el coeficiente, la cantidad de caras. No indica cuánto crece el área.",
+    "C": "Ese es el aumento del volumen, que depende de x³."
+   }
+  },
+  {
+   "pregunta": "4m-mat-oa3-002",
+   "alternativas": {
+    "A": "Calculaste la raíz cuadrada de 64. El exponente es 3, así que corresponde la raíz cúbica.",
+    "B": "Dividiste 64 por 3. Un exponente 3 no se deshace dividiendo.",
+    "D": "Ese es el valor de x³. Falta calcular x."
+   }
+  },
+  {
+   "pregunta": "4m-mat-oa3-003",
+   "alternativas": {
+    "A": "La simetría es correcta, pero el coeficiente -2 orienta las ramas hacia abajo.",
+    "B": "Eso ocurre con exponente impar y coeficiente positivo, como en x³.",
+    "C": "Esa simetría es de los exponentes impares. Aquí el exponente es 4."
+   }
+  },
+  {
+   "pregunta": "4m-mat-oa3-004",
+   "alternativas": {
+    "A": "La simetría respecto del eje Y es de los exponentes pares. Aquí f(-1) = -1 y f(1) = 1.",
+    "B": "Así se comporta una potencia de exponente par, como x².",
+    "D": "Con exponente impar también hay valores negativos: f(-2) = -32."
+   }
+  },
+  {
+   "pregunta": "4m-mat-oa3-005",
+   "alternativas": {
+    "A": "Dentro del paréntesis el movimiento es contrario al signo: x - 2 lleva la gráfica a la derecha.",
+    "C": "Intercambiaste los números: el que está junto a x mueve en horizontal.",
+    "D": "El + 1 que está fuera del paréntesis sube la gráfica."
+   }
+  },
+  {
+   "pregunta": "4m-mat-oa3-006",
+   "alternativas": {
+    "A": "Eso ocurre para x mayor que 1. Entre 0 y 1 sucede lo contrario.",
+    "B": "Igual base con distinto exponente solo coincide en casos como x = 0 y x = 1.",
+    "D": "Una potencia no se calcula multiplicando la base por el exponente."
+   }
+  },
+  {
+   "pregunta": "4m-mat-oa3-007",
+   "alternativas": {
+    "A": "Dividiste por 360 usando π. Con 360° corresponde 2π.",
+    "C": "Invertiste la fracción: es 150/180 y no 180/150.",
+    "D": "Ese ángulo mide 120°."
+   }
+  },
+  {
+   "pregunta": "4m-mat-oa3-008",
+   "alternativas": {
+    "A": "Usaste cos 60° = 0,5. La altura depende del seno.",
+    "B": "Sumaste la pala completa. Eso solo ocurre cuando está vertical, con ε = 90°.",
+    "C": "Esa es la altura sobre el centro de giro. Falta sumar los 90 m de la torre."
+   }
+  },
+  {
+   "pregunta": "4m-mat-oa3-009",
+   "alternativas": {
+    "B": "En esas horas el coseno vale -1 y la profundidad es mínima.",
+    "C": "No consideraste el desplazamiento t - 3, que atrasa el máximo 3 horas.",
+    "D": "Entre dos máximos pasa un período completo, 12 horas. A las 9:00 hay un mínimo."
+   }
+  },
+  {
+   "pregunta": "4m-mat-oa3-010",
+   "alternativas": {
+    "A": "Multiplicaste 2π por 4. El período se obtiene dividiendo: un coeficiente mayor acorta el ciclo.",
+    "C": "Intercambiaste los parámetros: la amplitud es el número que multiplica al coseno.",
+    "D": "El 4 acompaña a x, pero no es el período. Hay que calcular 2π / 4."
+   }
+  },
+  {
+   "pregunta": "mat-4m-oa1-p1",
+   "alternativas": {
+    "b": "Calculaste interés simple: $10.000 por cada año. En el compuesto, el segundo año también gana interés lo del primero.",
+    "c": "Contaste un solo año de interés. El depósito dura 2 años."
+   }
+  },
+  {
+   "pregunta": "mat-4m-oa1-p2",
+   "alternativas": {
+    "b": "Más cuotas significan más meses pagando intereses, no menos costo.",
+    "c": "Al alargar el plazo cambian las dos cosas: la cuota baja y el total sube."
+   }
+  },
+  {
+   "pregunta": "mat-4m-oa1-c1",
+   "alternativas": {
+    "b": "La diferencia no está en los impuestos, sino en sobre qué monto se calcula el interés.",
+    "c": "El tiempo sí influye: es el exponente de la fórmula."
+   }
+  },
+  {
+   "pregunta": "mat-4m-oa1-c2",
+   "alternativas": {
+    "b": "Ese es el interés de un solo año. Son 4 años.",
+    "c": "Revisa la tasa: 5 % es 0,05. El resultado corresponde a una tasa de 10 %."
+   }
+  },
+  {
+   "pregunta": "mat-4m-oa1-c3",
+   "alternativas": {
+    "b": "El sueldo mínimo no informa cuánto cuesta un crédito.",
+    "c": "Un índice de precios mide cómo cambian los precios, no el costo de un préstamo."
+   }
+  },
+  {
+   "pregunta": "mat-4m-oa2-p1",
+   "alternativas": {
+    "b": "Calculaste la mitad del premio. La probabilidad es 0,25, es decir, un cuarto.",
+    "c": "Revisa la multiplicación: un cuarto de 2.000 es más que 250."
+   }
+  },
+  {
+   "pregunta": "mat-4m-oa2-p2",
+   "alternativas": {
+    "b": "La estatura es una variable continua: se mide, no se cuentan éxitos.",
+    "c": "La temperatura cambia de forma continua y no tiene solo dos resultados."
+   }
+  },
+  {
+   "pregunta": "mat-4m-oa2-c1",
+   "alternativas": {
+    "b": "Esa es la diferencia con la media. Falta dividirla por la desviación estándar.",
+    "c": "El dato está sobre la media, así que el puntaje es positivo."
+   }
+  },
+  {
+   "pregunta": "mat-4m-oa2-c2",
+   "alternativas": {
+    "b": "Ese porcentaje es el que está a menos de una desviación estándar de la media.",
+    "c": "Ese porcentaje es el que está a menos de dos desviaciones estándar de la media."
+   }
+  },
+  {
+   "pregunta": "mat-4m-oa2-c3",
+   "alternativas": {
+    "b": "Dividir da un número mayor que n. No pueden esperarse más éxitos que ensayos.",
+    "c": "Sumar no tiene sentido aquí: la media es una parte de los n ensayos."
+   }
+  },
+  {
+   "pregunta": "mat-4m-oa3-p1",
+   "alternativas": {
+    "b": "Esa es la distancia completa entre el máximo y el mínimo. La amplitud es la mitad.",
+    "c": "Intercambiaste los valores: 12 m es la altura central y 10 m, cuánto sube o baja desde ella."
+   }
+  },
+  {
+   "pregunta": "mat-4m-oa3-p2",
+   "alternativas": {
+    "b": "Tomaste el 6 de la fracción. El período se calcula como 2π dividido por π/6.",
+    "c": "El 4 es la amplitud, no el período."
+   }
+  },
+  {
+   "pregunta": "mat-4m-oa3-c1",
+   "alternativas": {
+    "b": "Ese precio crece siempre al mismo ritmo: es una función lineal.",
+    "c": "El área del cuadrado crece sin repetirse: es una función potencia."
+   }
+  },
+  {
+   "pregunta": "mat-4m-oa3-c2",
+   "alternativas": {
+    "b": "Ese es el valor central. El mínimo está 3 unidades más abajo.",
+    "c": "Ese es el máximo: sumaste la amplitud en vez de restarla."
+   }
+  },
+  {
+   "pregunta": "mat-4m-oa3-c3",
+   "alternativas": {
+    "b": "El 2 también queda elevado al cuadrado.",
+    "c": "Si cambia x, cambia el valor de la función. Prueba con x = 1 y x = 2."
+   }
+  }
+ ],
+ "explicaciones": [
+  {
+   "modulo": 1,
+   "pregunta": "Una persona cercana quiere pedir un crédito y te pregunta: «¿Elijo el que tiene la cuota más baja?». Explícale con tus palabras cómo decidir y qué papel tiene el azar cuando una decisión no es segura.",
+   "pauta": [
+    "Compara el costo total o la CAE a igual monto y plazo, no solo la cuota.",
+    "Explica que más plazo significa más intereses.",
+    "Distingue lo que se puede calcular con certeza de lo que solo se puede estimar.",
+    "Usa la esperanza o la probabilidad para comparar opciones inciertas."
+   ]
+  },
+  {
+   "modulo": 2,
+   "pregunta": "Elige un fenómeno que crece y otro que se repite. Explica con tus palabras qué función usarías para cada uno y qué significan sus números.",
+   "pauta": [
+    "Asocia el crecimiento a una función potencia o exponencial y dice por qué.",
+    "Asocia la repetición a una función seno o coseno.",
+    "Explica qué indican la amplitud, el valor central y el período en el ejemplo.",
+    "Reconoce que un modelo simplifica la realidad."
+   ]
+  }
+ ]
+}

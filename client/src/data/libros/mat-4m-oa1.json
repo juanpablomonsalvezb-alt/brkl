@@ -4,162 +4,446 @@
   "curso": "4.º Medio",
   "asignatura": "Matemática",
   "capituloEtiqueta": "OA 1 · Módulo 1 · Matemática Financiera y Probabilidad",
-  "fuenteMineduc": "Referencia curricular: manual escolar oficial de matemática para media superior (Mineduc / Santillana) y temario oficial de exámenes libres. Redacción, ejemplos resueltos y esquemas de elaboración propia.",
+  "fuenteMineduc": "Referencia: Matemática 4.º medio, Texto del Estudiante (MINEDUC, Santillana, edición especial), Unidad 1, lecciones 1 y 2, págs. 2 a 23, y temario oficial de exámenes libres. Redacción, ejemplos resueltos y diagramas propios.",
   "paginas": [
     {
       "numero": 1,
-      "tituloCorto": "Portada de la guía",
-      "subtituloIndice": "Portada",
-      "textoVoz": "Portada de la guía. Comparar ofertas de ahorro, inversión y créditos evaluando tasas de interés, capitalización, CAE y costo total..",
+      "tituloCorto": "Decidir con números",
+      "subtituloIndice": "Sueldo, crédito, ahorro y precios",
+      "textoVoz": "En esta guía aprenderás a leer un sueldo, comparar créditos, proyectar ahorros y medir cómo cambian los precios.",
       "bloques": [
         {
           "tipo": "apertura",
           "numeroCapitulo": "1",
           "etiquetaUnidad": "Módulo 1 · Matemática Financiera y Probabilidad · OA 1",
-          "titulo": "Decisiones Financieras e Interés Compuesto"
+          "titulo": "Decisiones financieras e interés compuesto"
         },
         {
-          "tipo": "parrafo",
-          "texto": "Elegir una cuenta de ahorro, comparar dos créditos o interpretar la Carga Anual Equivalente (CAE) son decisiones cotidianas que impactan directamente tu presupuesto futuro."
+          "tipo": "bajada",
+          "texto": "Firmar un contrato, elegir un crédito o guardar dinero son decisiones distintas, pero todas se aclaran con las mismas herramientas: porcentajes y potencias."
         },
         {
-          "tipo": "parrafo",
-          "texto": "En esta guía dominarás el cálculo de interés simple y compuesto, la comparación de alternativas de financiamiento y los criterios cuantitativos para decidir con responsabilidad."
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Calcular el porcentaje de una cantidad",
+            "Escribir un aumento como un factor: subir 5 % es multiplicar por 1,05"
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Obtener un sueldo líquido a partir del imponible",
+            "Comparar créditos por su costo total y leer una tabla de amortización",
+            "Proyectar un ahorro con interés compuesto",
+            "Interpretar IPC, inflación, poder adquisitivo y tipo de cambio"
+          ]
         },
         {
           "tipo": "recuadro",
-          "titulo": "Propósito",
+          "titulo": "Regla de oro de la guía",
           "parrafos": [
-            "Calcularás montos finales bajo interés simple y compuesto y evaluarás el costo total real de créditos y cuotas."
+            "Antes de calcular, pregúntate **sobre qué monto** se aplica el porcentaje. Casi todos los errores de este capítulo nacen ahí."
           ]
         }
       ]
     },
     {
       "numero": 2,
-      "tituloCorto": "Interés simple frente a interés compuesto",
-      "subtituloIndice": "Concepto",
-      "textoVoz": "Interés simple frente a interés compuesto. Módulo 1 · Matemática Financiera y Probabilidad.",
+      "tituloCorto": "Del sueldo base al sueldo líquido",
+      "subtituloIndice": "Qué se suma y qué se descuenta",
+      "textoVoz": "El sueldo líquido es lo que efectivamente llega a tus manos después de los descuentos legales.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Interés simple frente a interés compuesto"
-        },
-        {
-          "tipo": "subtitulo_h3",
-          "texto": "Comparación de modelos de capitalización"
+          "texto": "Tres montos que no son lo mismo"
         },
         {
           "tipo": "tabla",
           "columnas": [
-            "Modelo",
-            "Fórmula",
-            "Comportamiento del capital"
+            "Monto",
+            "Qué incluye"
           ],
           "filas": [
             [
-              "Interés simple",
-              "M = C · (1 + r · n)",
-              "Los intereses se calculan siempre sobre el capital inicial C"
+              "Sueldo base",
+              "Pago fijo acordado en el contrato"
             ],
             [
-              "Interés compuesto",
-              "M = C · (1 + r)^n",
-              "Los intereses se suman al capital y generan nuevos intereses"
+              "Sueldo imponible",
+              "Base más gratificación y bonos afectos a cotización"
             ],
             [
-              "CAE (Carga Anual Equivalente)",
-              "Porcentaje anual estandarizado",
-              "Integra tasa, seguros y comisiones para comparar créditos"
+              "Sueldo líquido",
+              "Lo que se recibe una vez restados los descuentos"
             ]
           ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Los descuentos legales se calculan sobre el **imponible**: 10 % para la pensión más la comisión de la AFP, 7 % para salud y 0,6 % para el seguro de cesantía. Colación y locomoción se pagan aparte y no llevan cotizaciones."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Calcular un sueldo líquido",
+          "enunciado": "Tomás tiene sueldo base de $560.000 y gratificación de $140.000. Su AFP cobra 1 % de comisión. ¿Cuánto recibe?",
+          "pasos": [
+            "Imponible: 560.000 + 140.000 = $700.000.",
+            "Pensión (10 % + 1 % = 11 %): 700.000 · 0,11 = $77.000.",
+            "Salud: 700.000 · 0,07 = $49.000. Cesantía: 700.000 · 0,006 = $4.200.",
+            "Total de descuentos: 77.000 + 49.000 + 4.200 = $130.200.",
+            "Líquido: 700.000 - 130.200 = **$569.800**."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Si a Tomás le pagan además $30.000 de locomoción, ¿cambian sus descuentos?",
+          "respuesta": "No. La locomoción no es imponible: se suma completa y recibiría $599.800."
         }
       ]
     },
     {
       "numero": 3,
-      "tituloCorto": "Ejemplo resuelto: comparar ahorro simple y compuesto",
-      "subtituloIndice": "Ejemplo",
-      "textoVoz": "Ejemplo resuelto: comparar ahorro simple y compuesto. Módulo 1 · Matemática Financiera y Probabilidad.",
+      "tituloCorto": "Ordenar el presupuesto",
+      "subtituloIndice": "Una regla simple para repartir el sueldo",
+      "textoVoz": "La regla cincuenta, treinta, veinte propone un punto de partida para organizar gastos y ahorro.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Ejemplo resuelto: comparar ahorro simple y compuesto"
+          "texto": "La regla 50/30/20"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Es una guía para repartir el sueldo líquido: la mitad a gastos básicos, un 30 % a gustos y actividades personales, y un 20 % a ahorro. No es una ley: si el arriendo se lleva más de la mitad, los otros porcentajes deben ajustarse."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "barras_comparacion",
+            "rotulo": "Reparto de un sueldo líquido en 10 partes",
+            "pie": "Cada parte representa un 10 % del sueldo líquido.",
+            "totalPartes": 10,
+            "barras": [
+              {
+                "etiqueta": "Gastos básicos",
+                "pintadas": 5,
+                "color": "primario"
+              },
+              {
+                "etiqueta": "Gustos",
+                "pintadas": 3,
+                "color": "naranja"
+              },
+              {
+                "etiqueta": "Ahorro",
+                "pintadas": 2,
+                "color": "primario"
+              }
+            ]
+          }
         },
         {
           "tipo": "ejemplo",
-          "kicker": "Depósito a 3 años al 10% anual",
-          "enunciado": "Una persona deposita $200.000 durante 3 años a una tasa del 10% anual (r = 0,10). Compara el monto final con interés simple frente a interés compuesto.",
+          "kicker": "Ejemplo 2 · Aplicar la regla",
+          "enunciado": "Un sueldo líquido de $570.000 se reparte con la regla 50/30/20.",
           "pasos": [
-            "Paso 1 (Interés simple): M_simple = 200.000 · (1 + 0,10 · 3) = 200.000 · 1,30 = $260.000.",
-            "Paso 2 (Interés compuesto): M_compuesto = 200.000 · (1,10)^3 = 200.000 · 1,331 = $266.200.",
-            "Paso 3: Compara ambos resultados: la capitalización compuesta genera $6.200 adicionales en solo 3 años, y la brecha crece aceleradamente en plazos largos.",
-            "Conclusión: El interés compuesto favorece al ahorrante en plazos largos, pero encarece rápidamente las deudas morosas."
+            "Gastos básicos: 570.000 · 0,5 = $285.000.",
+            "Actividades personales: 570.000 · 0,3 = $171.000.",
+            "Ahorro: 570.000 · 0,2 = $114.000.",
+            "Control: 285.000 + 171.000 + 114.000 = $570.000."
           ]
         }
       ]
     },
     {
       "numero": 4,
-      "tituloCorto": "Evaluar créditos: plazo, cuota y costo total",
-      "subtituloIndice": "Concepto",
-      "textoVoz": "Evaluar créditos: plazo, cuota y costo total. Módulo 1 · Matemática Financiera y Probabilidad.",
+      "tituloCorto": "Comparar créditos",
+      "subtituloIndice": "La cuota baja puede salir cara",
+      "textoVoz": "Para comparar créditos se mira el costo total, no solamente la cuota mensual.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Evaluar créditos: plazo, cuota y costo total"
+          "texto": "Las palabras de una cotización"
         },
         {
-          "tipo": "figura",
-          "figura": {
-            "tipo": "barras_comparacion",
-            "rotulo": "Composición del costo total de un crédito de consumo a largo plazo (escala 12)",
-            "pie": "Representación proporcional en escala de 12 unidades.",
-            "totalPartes": 12,
-            "barras": [
-              {
-                "etiqueta": "Capital solicitado",
-                "pintadas": 8,
-                "color": "primario"
-              },
-              {
-                "etiqueta": "Intereses y seguros",
-                "pintadas": 4,
-                "color": "naranja"
-              }
+          "tipo": "tabla",
+          "columnas": [
+            "Concepto",
+            "Qué te dice"
+          ],
+          "filas": [
+            [
+              "Tasa de interés",
+              "Porcentaje que se cobra por el dinero prestado"
+            ],
+            [
+              "Gastos y seguros",
+              "Cobros que se agregan al interés"
+            ],
+            [
+              "Costo total",
+              "Todo lo que habrás pagado al terminar"
+            ],
+            [
+              "CAE",
+              "Porcentaje anual que resume interés, gastos y seguros"
             ]
-          }
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Dos plazos para el mismo monto",
+          "enunciado": "Por $1.000.000 te ofrecen 12 cuotas de $95.000 o 24 cuotas de $53.000. ¿Qué cambia?",
+          "pasos": [
+            "12 cuotas: 12 · 95.000 = $1.140.000.",
+            "24 cuotas: 24 · 53.000 = $1.272.000.",
+            "La cuota baja $42.000, pero el costo total sube $132.000.",
+            "Conclusión: el plazo largo alivia el mes y encarece el crédito."
+          ]
         },
         {
           "tipo": "alerta",
-          "titulo": "Criterio clave al cotizar créditos",
+          "titulo": "Compara en igualdad de condiciones",
           "parrafos": [
-            "A igual monto y plazo, siempre conviene el crédito con menor CAE y menor Costo Total del Crédito (CTC), no necesariamente el que anuncia una cuota pequeña a muchos años."
+            "La CAE sirve para ordenar ofertas del **mismo monto y el mismo plazo**. Si el plazo cambia, revisa también el costo total."
           ]
         }
       ]
     },
     {
       "numero": 5,
-      "tituloCorto": "Cierre y síntesis",
-      "subtituloIndice": "Cierre",
-      "textoVoz": "Cierre y síntesis. Módulo 1 · Matemática Financiera y Probabilidad.",
+      "tituloCorto": "Cuota fija y amortización",
+      "subtituloIndice": "Cada cuota paga dos cosas distintas",
+      "textoVoz": "Una cuota fija se divide entre el interés del mes y la parte que realmente disminuye la deuda.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Cierre y síntesis"
+          "texto": "Qué hay dentro de una cuota"
         },
         {
-          "tipo": "subtitulo_h3",
-          "texto": "Ideas clave"
+          "tipo": "parrafo",
+          "texto": "Para un préstamo A, con tasa mensual i y n cuotas iguales, la cuota es R = A · i / (1 - (1 + i)⁻ⁿ). Cada cuota paga primero el **interés** del saldo; lo que sobra es la **amortización**, la parte que baja la deuda."
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Cómo avanza la deuda en un mes",
+            "pie": "El ciclo se repite con el nuevo saldo hasta llegar a cero.",
+            "pasos": [
+              {
+                "etiqueta": "1. Interés",
+                "expresion": "saldo · i",
+                "detalle": "Se calcula sobre lo que aún se debe"
+              },
+              {
+                "etiqueta": "2. Amortización",
+                "expresion": "cuota - interés",
+                "detalle": "Parte que reduce la deuda"
+              },
+              {
+                "etiqueta": "3. Nuevo saldo",
+                "expresion": "saldo - amortización",
+                "detalle": "Punto de partida del mes siguiente"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Dos cuotas seguidas",
+          "enunciado": "Un crédito de $300.000 al 2 % mensual se paga en 3 cuotas de $104.026. Analiza las dos primeras.",
+          "pasos": [
+            "Mes 1: interés 300.000 · 0,02 = $6.000; amortización 104.026 - 6.000 = $98.026.",
+            "Saldo: 300.000 - 98.026 = $201.974.",
+            "Mes 2: interés 201.974 · 0,02 ≈ $4.039; amortización 104.026 - 4.039 = $99.987.",
+            "Saldo: 201.974 - 99.987 = $101.987."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "La cuota es siempre igual. ¿Por qué cada mes se amortiza más?",
+          "respuesta": "Porque el saldo disminuye y genera menos interés. Al bajar esa parte, queda más dinero de la cuota para reducir la deuda."
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Interés simple y compuesto",
+      "subtituloIndice": "Sumar siempre lo mismo o crecer sobre lo ganado",
+      "textoVoz": "En el interés compuesto, los intereses ganados también comienzan a producir intereses.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Dos maneras de crecer"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Tipo",
+            "Fórmula",
+            "Cómo crece"
+          ],
+          "filas": [
+            [
+              "Simple",
+              "M = C · (1 + i · n)",
+              "Suma la misma cantidad en cada período"
+            ],
+            [
+              "Compuesto",
+              "M = C · (1 + i)ⁿ",
+              "Multiplica por el mismo factor en cada período"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Un depósito a plazo fijo que se renueva junto con sus ganancias sigue el modelo compuesto. Es una función exponencial: la variable, el tiempo, está en el exponente."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Ahorro con capitalización mensual",
+          "enunciado": "Se depositan $500.000 al 1 % mensual durante 4 meses. Compara ambos modelos.",
+          "pasos": [
+            "Simple: 500.000 · (1 + 0,01 · 4) = $520.000.",
+            "Compuesto: 500.000 · 1,01⁴ = 500.000 · 1,04060401 ≈ $520.302.",
+            "La diferencia es de $302. Con más tiempo o mayor tasa se agranda cada vez más rápido."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Tiempo y tasa en la misma unidad",
+          "parrafos": [
+            "Si la tasa es mensual, n se cuenta en meses. Con tasa mensual, 2 años son n = 24, no n = 2."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "IPC, inflación y poder adquisitivo",
+      "subtituloIndice": "Cuánto cambian los precios y qué alcanza a comprar tu dinero",
+      "textoVoz": "El índice de precios permite estimar la inflación y saber si un reajuste de sueldo alcanza.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Medir el cambio de los precios"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El **IPC** resume en un número los precios de una canasta de productos y servicios. Su variación se calcula comparando con el valor inicial: (IPC final - IPC inicial) / IPC inicial · 100. Entre el mismo mes de dos años seguidos, esa variación estima la **inflación** anual."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6 · De la inflación al sueldo",
+          "enunciado": "El IPC sube de 110 a 115,5. ¿Cuánto debería ganar hoy quien ganaba $600.000 para comprar lo mismo?",
+          "pasos": [
+            "Diferencia: 115,5 - 110 = 5,5 puntos.",
+            "Inflación: 5,5 / 110 · 100 = 5 %.",
+            "Sueldo equivalente: 600.000 · 1,05 = $630.000.",
+            "Con un sueldo menor que $630.000, su poder adquisitivo bajó aunque gane más pesos."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "Si la inflación baja de 12 % a 4 %, ¿bajaron los precios?",
+          "respuesta": "No. Siguen subiendo, pero más lento. Los precios bajan en promedio solo si la variación es negativa."
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Tipo de cambio",
+      "subtituloIndice": "Comprar en otra moneda sin sorpresas",
+      "textoVoz": "El tipo de cambio indica cuántos pesos vale una moneda de otro país, como el dólar.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "De dólares a pesos"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Si el dólar vale $920, cada dólar equivale a 920 pesos. Para pasar de dólares a pesos se multiplica; para pasar de pesos a dólares se divide. Como el valor cambia a diario, importa la fecha de la compra."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 7 · Compra con impuestos encadenados",
+          "enunciado": "Unos audífonos cuestan US$50. Se cobra 6 % de arancel y después 19 % de IVA. El dólar está a $920.",
+          "pasos": [
+            "Con arancel: 50 · 1,06 = US$53.",
+            "Con IVA: 53 · 1,19 = US$63,07.",
+            "En pesos: 63,07 · 920 = $58.024,4, cerca de **$58.024**."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 8 · Variación del dólar",
+          "enunciado": "El dólar pasa de $920 a $897. ¿Cuánto varió?",
+          "pasos": [
+            "Diferencia: 897 - 920 = -23.",
+            "Variación: -23 / 920 · 100 = -2,5 %.",
+            "El signo negativo indica que el dólar bajó: la misma compra cuesta menos pesos."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Porcentajes encadenados",
+          "parrafos": [
+            "Un 6 % seguido de un 19 % no es un 25 %: 1,06 · 1,19 = 1,2614, es decir, un aumento de 26,14 %."
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Errores frecuentes y síntesis",
+      "subtituloIndice": "Lo esencial antes de practicar",
+      "textoVoz": "Revisa los errores más comunes y las ideas que debes dominar antes de practicar.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Errores que cuestan dinero"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Error",
+            "Corrección"
+          ],
+          "filas": [
+            [
+              "Descontar sobre el sueldo base",
+              "Los descuentos van sobre el imponible"
+            ],
+            [
+              "Elegir la cuota más baja",
+              "Comparar CAE y costo total"
+            ],
+            [
+              "Restar la cuota completa a la deuda",
+              "Solo la amortización baja el saldo"
+            ],
+            [
+              "Dividir la variación por el valor final",
+              "Se divide por el valor inicial"
+            ],
+            [
+              "Usar 0,5 en vez de 0,005 para 0,5 %",
+              "Dividir el porcentaje por 100"
+            ]
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Cinco ideas para recordar"
         },
         {
           "tipo": "lista_numerada",
           "items": [
-            "Interés simple crece linealmente; interés compuesto crece exponencialmente.",
-            "La tasa r y el número de períodos n deben estar expresados en la misma unidad de tiempo (meses o años).",
-            "La CAE permite comparar objetivamente créditos de distintas instituciones en igualdad de plazo y monto.",
-            "Alargar innecesariamente las cuotas reduce el pago mensual pero incrementa el costo total pagado."
+            "Líquido = haberes menos descuentos legales, calculados sobre el imponible.",
+            "A igual monto, un plazo más largo baja la cuota y sube el costo total.",
+            "Cuota fija = interés del saldo + amortización.",
+            "El interés compuesto multiplica por (1 + i) en cada período.",
+            "Un sueldo conserva su poder adquisitivo si sube al menos lo mismo que la inflación."
           ]
         }
       ]
