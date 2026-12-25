@@ -45,6 +45,8 @@ import { VorticeNavegacionMovil } from "@/components/vortice/VorticeShell";
 import GuiaEstudioModulo from "@/components/vortice/GuiaEstudioModulo";
 import BorradorDigital from "@/components/vortice/BorradorDigital";
 import ActividadesModulo from "@/components/vortice/ActividadesModulo";
+import DiagnosticoBase from "@/components/vortice/DiagnosticoBase";
+import ExplicaModulo from "@/components/vortice/ExplicaModulo";
 import { esAsignaturaExcluidaActividades, obtenerActividadesModulo } from "@/data/actividades-modulo/registro";
 import { generarActividades, juegosDisponibles } from "@/data/actividades-modulo/generar";
 import type { EstadoJuegos, JuegoId } from "@shared/juegos";
@@ -84,6 +86,7 @@ interface ComprobacionResult {
   estado: "logrado" | "sigue_practicando";
   detalle: Record<string, boolean>;
   explicaciones?: Record<string, string>;
+  notas?: Record<string, string>;
   progreso: ProgresoLeccionDTO | null;
 }
 
@@ -91,6 +94,7 @@ interface PracticaRespuestaEstado {
   opcionId: string;
   correcta: boolean;
   explicacion: string | null;
+  nota?: string | null;
 }
 
 const ORDEN_NIVELES = ["1b", "2b", "3b", "4b", "5b", "6b", "7b", "8b", "1m", "2m", "3m", "4m"];
@@ -384,7 +388,7 @@ export default function VorticeAula() {
         }),
       });
       if (!res.ok) throw new Error("No pudimos corregir tu respuesta en este momento.");
-      return res.json() as Promise<{ correcta: boolean; explicacion: string | null }>;
+      return res.json() as Promise<{ correcta: boolean; explicacion: string | null; nota: string | null }>;
     },
     onSuccess: (data, variables) => {
       setErrorAccion(null);
@@ -394,6 +398,7 @@ export default function VorticeAula() {
           opcionId: variables.opcionId,
           correcta: data.correcta,
           explicacion: data.explicacion,
+          nota: data.nota,
         },
       }));
       queryClient.invalidateQueries({ queryKey: ["/api/vortice/conocimiento/mapa"] });
@@ -484,6 +489,18 @@ export default function VorticeAula() {
       return res.json();
     },
   });
+  const basesLs = asignaturaActiva?.levelSubjectId ?? null;
+  const basesQuery = useQuery<{ lecciones: string[] }>({
+    queryKey: ["/api/vortice/aula/bases", basesLs],
+    enabled: basesLs !== null,
+    staleTime: 300_000,
+    queryFn: async () => {
+      const res = await fetch(`/api/vortice/aula/bases/${encodeURIComponent(basesLs!)}`, { credentials: "include" });
+      if (!res.ok) throw new Error("No pudimos cargar las bases.");
+      return res.json();
+    },
+  });
+  const tieneBases = !!leccion && !!basesQuery.data?.lecciones.includes(leccion.oaId);
   // Si el estado no carga, los juegos se arman igual con las palabras de las lecciones.
   const juegos = juegosQuery.data;
   const palabrasPorRepasar = (idxMod: number) =>
@@ -1027,6 +1044,7 @@ export default function VorticeAula() {
                     <p className="vx-aula-objetivo" style={{ marginBottom: 20 }}>
                       Aprueba esta evaluación integradora con un <strong>70 % o más</strong> para desbloquear el Módulo {pruebaModuloIdx + 2}.
                     </p>
+                    {asignaturaActiva && <ExplicaModulo key={pruebaModuloIdx} levelSubjectId={asignaturaActiva.levelSubjectId} modulo={pruebaModuloIdx + 1} />}
                     {preguntas.map((ej, idx) => (
                       <div key={ej.id} style={{ marginBottom: 18, paddingBottom: 14, borderBottom: "1px solid #F1ECE3" }}>
                         <p style={{ fontSize: 12, fontWeight: 700, color: "#B8531E", marginBottom: 4 }}>{ej.tema}</p>
@@ -1585,9 +1603,12 @@ export default function VorticeAula() {
                         }}
                       >
                         <strong>{respActual.correcta ? "Bien resuelto." : "Casi, revisa la pista e inténtalo de nuevo."}</strong>
+                        {respActual.nota && <p style={{ margin: "6px 0 0" }}>{respActual.nota}</p>}
                         {respActual.explicacion && <p style={{ margin: "6px 0 0" }}>{respActual.explicacion}</p>}
                       </div>
                     )}
+
+                    {respActual && !respActual.correcta && tieneBases && <DiagnosticoBase key={leccion.oaId} oaId={leccion.oaId} abrirLeccion={navegarAOa} />}
 
                     {verBorrador && (
                       <div style={{ marginTop: 18 }}>
@@ -1650,6 +1671,7 @@ export default function VorticeAula() {
                         {resComprueba && (
                           <p style={{ fontSize: 13.5, marginTop: 6, color: resComprueba.detalle[ej.id] ? "var(--vx-primary, #235446)" : "#B8531E" }}>
                             {resComprueba.detalle[ej.id] ? "Respuesta lograda." : "Conviene repasar esta pregunta en la Guía."}
+                            {resComprueba.notas?.[ej.id] ? ` ${resComprueba.notas[ej.id]}` : ""}
                             {resComprueba.explicaciones?.[ej.id] ? ` ${resComprueba.explicaciones[ej.id]}` : ""}
                           </p>
                         )}
@@ -1676,6 +1698,8 @@ export default function VorticeAula() {
                         )}
                       </div>
                     )}
+
+                    {resComprueba && resComprueba.estado !== "logrado" && tieneBases && <DiagnosticoBase key={leccion.oaId} oaId={leccion.oaId} abrirLeccion={navegarAOa} />}
 
                     {paqueteActividadesLeccion && (
                       <button

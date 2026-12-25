@@ -6,6 +6,7 @@ import { Link } from "wouter";
 import { ArrowRight, Check, Lock, Play } from "lucide-react";
 import { Skeleton } from "@/components/ui/skeleton";
 import StateBlock from "@/components/vortice/StateBlock";
+import RepasoHoy from "@/components/vortice/RepasoHoy";
 import { MALLAS_CURRICULARES } from "@/data/mallas/mallasCurriculares";
 import type { VorticeOverview } from "@shared/vortice";
 import type { useInicioDatos } from "./useInicioDatos";
@@ -136,6 +137,7 @@ export function InicioPanoramico({ datos, muestra, nombre, linkSiguiente, aEvalu
       </section>
 
       <div className="ini-cuerpo">
+        {!muestra && tieneAsignaturas && <RepasoHoy />}
         {!inicioVacio && <section id="asignaturas" aria-labelledby="ini-asignaturas">
           <h2 id="ini-asignaturas" className="ini-seccion">Mis asignaturas</h2>
           {datos?.overview.isLoading ? (

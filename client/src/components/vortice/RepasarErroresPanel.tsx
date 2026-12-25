@@ -29,7 +29,7 @@ export default function RepasarErroresPanel({ dominioId }: { dominioId?: string 
   const queryClient = useQueryClient();
   const [indice, setIndice] = useState(0);
   const [respuesta, setRespuesta] = useState<RespuestaInteractiva | undefined>(undefined);
-  const [feedback, setFeedback] = useState<{ correcta: boolean; explicacion: string | null } | null>(null);
+  const [feedback, setFeedback] = useState<{ correcta: boolean; explicacion: string | null; nota?: string | null } | null>(null);
   const [errorMsg, setErrorMsg] = useState<string | null>(null);
 
   const queryKey = dominioId ? ["/api/vortice/errores-pendientes", dominioId] : ["/api/vortice/errores-pendientes"];
@@ -60,7 +60,7 @@ export default function RepasarErroresPanel({ dominioId }: { dominioId?: string 
       });
       const json = await res.json().catch(() => ({}));
       if (!res.ok) throw new Error(json?.message ?? "No pudimos corregir tu respuesta.");
-      return json as { correcta: boolean; explicacion: string | null };
+      return json as { correcta: boolean; explicacion: string | null; nota: string | null };
     },
     onSuccess: async (data) => {
       setErrorMsg(null);
@@ -140,6 +140,7 @@ export default function RepasarErroresPanel({ dominioId }: { dominioId?: string 
           <p className="font-medium">
             {feedback.correcta ? "¡Superaste esta variante!" : "Todavía conviene revisarlo."}
           </p>
+          {feedback.nota && <p className="text-xs mt-1">{feedback.nota}</p>}
           {feedback.explicacion && <p className="text-xs mt-1">{feedback.explicacion}</p>}
         </div>
       )}

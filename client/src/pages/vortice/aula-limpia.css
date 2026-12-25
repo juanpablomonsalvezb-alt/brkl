@@ -1216,3 +1216,15 @@
     min-width: 0;
   }
 }
+
+/* Apoyos dentro de la lección: base que falta y explicación del módulo */
+.vx-aula-apoyo { margin: 16px 0; padding: 16px 18px; border: 1px solid var(--vx-line, #DDD7CC); border-radius: 14px; background: var(--vx-surface, #FAF8F5); font-size: 15px; line-height: 1.55; }
+.vx-aula-apoyo > p { margin: 0 0 12px; }
+.vx-aula-apoyo summary { cursor: pointer; font-weight: 700; }
+.vx-aula-apoyo summary + div { margin-top: 12px; }
+.vx-aula-apoyo textarea { display: block; width: 100%; padding: 12px 14px; border: 1px solid var(--vx-line-strong, #97A3A0); border-radius: 12px; background: var(--vx-card, #fff); color: inherit; font: inherit; }
+.vx-aula-apoyo ul { list-style: disc; padding-left: 20px; }
+.vx-aula-apoyo ol { list-style: decimal; padding-left: 22px; }
+.vx-aula-apoyo dt { font-weight: 700; }
+.vx-aula-apoyo dd { margin: 0 0 8px; }
+.vx-aula-correccion { padding: 12px 14px; border-radius: 12px; background: var(--vx-primary-soft, #E6F4F0); white-space: pre-line; }

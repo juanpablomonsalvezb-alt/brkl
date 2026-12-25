@@ -32,6 +32,14 @@ const EJEMPLO_PALABRAS = JSON.stringify({
   }],
 }, null, 2);
 
+const EJEMPLO_APOYOS = JSON.stringify({
+  curso: "8b",
+  asignatura: "matematica",
+  errores: [{ pregunta: "8b-mat-oa1-001", alternativas: { A: "Olvidaste el signo: un negativo por un positivo da negativo.", C: "Sumaste en vez de multiplicar." } }],
+  explicaciones: [{ modulo: 1, pregunta: "¿Por qué el producto de dos números negativos es positivo? Usa un ejemplo tuyo.", pauta: ["Explica la regla con sus palabras", "Incluye un ejemplo correcto"] }],
+  prerrequisitos: [{ leccion: "mat-8b-oa1", requiere: ["mat-7b-oa1"], motivo: "Para multiplicar enteros hay que saber ubicarlos y sumarlos" }],
+}, null, 2);
+
 export default function ContenidoAdmin() {
   const cache = useQueryClient();
   const [texto, setTexto] = useState("");
@@ -111,7 +119,7 @@ export default function ContenidoAdmin() {
         </header>
 
         <section aria-labelledby="cargar" className="vx-card space-y-4">
-          <h2 id="cargar" className="text-xl">Cargar preguntas y palabras</h2>
+          <h2 id="cargar" className="text-xl">Cargar contenido de estudio</h2>
           <p>Elige el archivo. Primero se revisa; nada se publica hasta que lo confirmes.</p>
           <div className="flex flex-wrap items-center gap-4">
             <input
@@ -126,6 +134,7 @@ export default function ContenidoAdmin() {
             />
             <a className="underline" download="ejemplo-preguntas.json" href={`data:application/json;charset=utf-8,${encodeURIComponent(EJEMPLO)}`}>Ejemplo de preguntas</a>
             <a className="underline" download="ejemplo-palabras.json" href={`data:application/json;charset=utf-8,${encodeURIComponent(EJEMPLO_PALABRAS)}`}>Ejemplo de palabras para juegos</a>
+            <a className="underline" download="ejemplo-apoyos.json" href={`data:application/json;charset=utf-8,${encodeURIComponent(EJEMPLO_APOYOS)}`}>Ejemplo de errores, explicaciones y bases</a>
           </div>
           <div aria-live="polite" className="space-y-3">
             {ocupado && <p>Trabajando…</p>}
@@ -142,9 +151,11 @@ export default function ContenidoAdmin() {
                   {revision.nuevas} preguntas nuevas en {revision.temas} temas
                   {revision.palabras > 0 && `; palabras para juegos de ${revision.palabras} ${revision.palabras === 1 ? "lección" : "lecciones"}`}
                   {revision.dependencias > 0 && `; cambian las dependencias de ${revision.dependencias} ${revision.dependencias === 1 ? "lección" : "lecciones"}`}
+                  {revision.errores > 0 && `; por qué falla cada alternativa en ${revision.errores} ${revision.errores === 1 ? "pregunta" : "preguntas"}`}
+                  {revision.explicaciones > 0 && `; «Explícalo con tus palabras» de ${revision.explicaciones} ${revision.explicaciones === 1 ? "módulo" : "módulos"}`}
                   {revision.repetidas > 0 && `; ${revision.repetidas} ya estaban cargadas y no cambian`}.
                 </p>
-                {!revision.publicado && (revision.nuevas > 0 || revision.dependencias > 0 || revision.palabras > 0) && (
+                {!revision.publicado && (revision.nuevas > 0 || revision.dependencias > 0 || revision.palabras > 0 || revision.errores > 0 || revision.explicaciones > 0) && (
                   <button type="button" className="vx-btn-primary" onClick={() => enviar(texto, true)}>Publicar</button>
                 )}
               </>
