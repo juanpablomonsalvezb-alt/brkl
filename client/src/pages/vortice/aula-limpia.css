@@ -1202,3 +1202,17 @@
 
 /* Paleta 20: el 10 % menta marca la acción principal. */
 .vx-aula-btn-primario:not(:disabled) { background: #89D7B7; color: #1A312C; }
+
+/* Celular: la barra superior baja de línea en vez de ensanchar la página. */
+@media (max-width: 560px) {
+  .vx-aula-topbar {
+    height: auto;
+    flex-wrap: wrap;
+    row-gap: 8px;
+  }
+  .vx-aula-topbar-izq,
+  .vx-aula-topbar-der {
+    flex-wrap: wrap;
+    min-width: 0;
+  }
+}

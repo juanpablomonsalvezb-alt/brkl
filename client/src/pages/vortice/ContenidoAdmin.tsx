@@ -19,6 +19,19 @@ const EJEMPLO = JSON.stringify({
   prerrequisitos: [{ leccion: "mat-8b-oa2", requiere: ["mat-8b-oa1"], motivo: "Explica por qué la primera es base de la segunda" }],
 }, null, 2);
 
+const EJEMPLO_PALABRAS = JSON.stringify({
+  curso: "8b",
+  asignatura: "ciencias-naturales",
+  palabras: [{
+    leccion: "cie-8b-oa1",
+    fuenteMineduc: "Texto del estudiante, página de ejemplo",
+    lista: [
+      { termino: "Célula", definicion: "Unidad básica que forma a todos los seres vivos.", ejemplo: "Una neurona." },
+      { termino: "Tejido", definicion: "Conjunto de células que cumplen una misma función." },
+    ],
+  }],
+}, null, 2);
+
 export default function ContenidoAdmin() {
   const cache = useQueryClient();
   const [texto, setTexto] = useState("");
@@ -98,11 +111,11 @@ export default function ContenidoAdmin() {
         </header>
 
         <section aria-labelledby="cargar" className="vx-card space-y-4">
-          <h2 id="cargar" className="text-xl">Cargar preguntas</h2>
+          <h2 id="cargar" className="text-xl">Cargar preguntas y palabras</h2>
           <p>Elige el archivo. Primero se revisa; nada se publica hasta que lo confirmes.</p>
           <div className="flex flex-wrap items-center gap-4">
             <input
-              type="file" className="max-w-full" accept=".json" aria-label="Archivo de preguntas" disabled={ocupado}
+              type="file" className="max-w-full" accept=".json" aria-label="Archivo de preguntas o palabras" disabled={ocupado}
               onChange={async (e) => {
                 const archivo = e.target.files?.[0];
                 if (!archivo) return;
@@ -111,7 +124,8 @@ export default function ContenidoAdmin() {
                 await enviar(contenido, false);
               }}
             />
-            <a className="underline" download="ejemplo-preguntas.json" href={`data:application/json;charset=utf-8,${encodeURIComponent(EJEMPLO)}`}>Descargar archivo de ejemplo</a>
+            <a className="underline" download="ejemplo-preguntas.json" href={`data:application/json;charset=utf-8,${encodeURIComponent(EJEMPLO)}`}>Ejemplo de preguntas</a>
+            <a className="underline" download="ejemplo-palabras.json" href={`data:application/json;charset=utf-8,${encodeURIComponent(EJEMPLO_PALABRAS)}`}>Ejemplo de palabras para juegos</a>
           </div>
           <div aria-live="polite" className="space-y-3">
             {ocupado && <p>Trabajando…</p>}
@@ -126,10 +140,11 @@ export default function ContenidoAdmin() {
                 <p>
                   {revision.publicado ? "Publicado" : "Archivo correcto"}: {revision.asignatura}, {revision.curso}.{" "}
                   {revision.nuevas} preguntas nuevas en {revision.temas} temas
+                  {revision.palabras > 0 && `; palabras para juegos de ${revision.palabras} ${revision.palabras === 1 ? "lección" : "lecciones"}`}
                   {revision.dependencias > 0 && `; cambian las dependencias de ${revision.dependencias} ${revision.dependencias === 1 ? "lección" : "lecciones"}`}
                   {revision.repetidas > 0 && `; ${revision.repetidas} ya estaban cargadas y no cambian`}.
                 </p>
-                {!revision.publicado && (revision.nuevas > 0 || revision.dependencias > 0) && (
+                {!revision.publicado && (revision.nuevas > 0 || revision.dependencias > 0 || revision.palabras > 0) && (
                   <button type="button" className="vx-btn-primary" onClick={() => enviar(texto, true)}>Publicar</button>
                 )}
               </>
@@ -159,7 +174,7 @@ export default function ContenidoAdmin() {
             <div className="overflow-x-auto" tabIndex={0} role="region" aria-labelledby="estado">
               <table className="w-full text-left">
                 <thead>
-                  <tr>{["Curso", "Asignatura", "Lecciones", "Con video", "Con podcast", "Con infografía", "En el mapa", "Preguntas", "Con 10 o más"].map((t) => <th key={t} scope="col" className="p-2 border-b border-(--vx-line)">{t}</th>)}</tr>
+                  <tr>{["Curso", "Asignatura", "Lecciones", "Con video", "Con podcast", "Con infografía", "En el mapa", "Preguntas", "Con 10 o más", "Palabras para juegos"].map((t) => <th key={t} scope="col" className="p-2 border-b border-(--vx-line)">{t}</th>)}</tr>
                 </thead>
                 <tbody>
                   {filas.map((f) => (
@@ -173,6 +188,7 @@ export default function ContenidoAdmin() {
                       <td className={`p-2 ${faltan(f.enMapa, f.lecciones)}`}>{f.enMapa}</td>
                       <td className="p-2">{f.preguntas}</td>
                       <td className={`p-2 ${faltan(f.conDiez, f.lecciones)}`}>{f.conDiez}</td>
+                      <td className="p-2">{f.palabras}</td>
                     </tr>
                   ))}
                 </tbody>

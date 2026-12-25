@@ -17,6 +17,7 @@ Sirve para no releer lo que no cambió: `git diff --stat <commit> -- <rutas del 
 | interfaz | `client/src/pages/vortice/`, `client/src/components/vortice/`, `CoursePlayer.tsx`, `AcademicCopilot.tsx` | `819764b` (2026-11-26) | visto en pantalla con datos simulados; ver límites en `areas/interfaz.md` |
 
 ## Registro reciente
+- 2026-12-24: juegos de repaso en todos los cursos menos Matemática. Se arman con el vocabulario de las lecciones (`generar.ts`), se suman palabras por `/vortice/contenido` y se guarda lo que falla cada estudiante (`server/juegosModulo.ts`, tablas `lesson_game_words` y `module_games`, creadas al primer uso). Chequeo: `script/juegos-modulo.check.ts`.
 - 2026-12-24: mapa «Lo que sé» en todos los cursos. Las respuestas del Aula se registran en la asignatura de su lección, el acceso usa la matrícula activa y no la de Matemática 5.º, y `/vortice/contenido` activa los mapas y recibe dependencias entre lecciones. Chequeo `mapa-todos-los-cursos`.
 - 2026-12-23: nota mensual del tutor a cada familia (bandeja `/tutor`, lectura en `/familia`), vínculo de apoderado por correo solo para administración; tabla aditiva `notas_familia` creada al primer uso. Chequeo `notas-familia`.
 - 2026-12-23: tablero y carga de contenido en `/vortice/contenido`, ensayos con nota estimada y avisos desde el 2027-03-01 (PR 184; ver `CARGA_CONTENIDOS.md`).

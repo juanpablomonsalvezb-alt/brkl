@@ -1,3 +1,5 @@
+import { juegoTerminadoSchema } from "@shared/juegos";
+import { guardarJuego, leerJuegos } from "./juegosModulo";
 import { estudiantesParaNota, guardarNota, vincularPorCorreo } from "./notasFamilia";
 import express, { type Express, type RequestHandler, type Response } from "express";
 import { enviarResumenSemanal } from "./resumenEmbudo";
@@ -1331,6 +1333,33 @@ h1{font-size:2rem;line-height:1.2}a{color:#173a83}
     } catch (error) {
       console.error("Error loading module unlocks:", error);
       res.status(500).json({ message: "No se pudo cargar el estado de los módulos." });
+    }
+  });
+
+  app.get("/api/vortice/aula/juegos/:levelSubjectId", async (req: any, res) => {
+    res.set("Cache-Control", "private, no-store");
+    try {
+      const userId = await exigirAccesoPiloto(req, res, undefined, req.params.levelSubjectId);
+      if (!userId) return;
+      res.json(await leerJuegos(dbClient, userId, req.params.levelSubjectId));
+    } catch (error) {
+      console.error("Error loading module games:", error);
+      res.status(500).json({ message: "No pudimos cargar tus juegos." });
+    }
+  });
+
+  app.post("/api/vortice/aula/juegos", async (req: any, res) => {
+    res.set("Cache-Control", "private, no-store");
+    try {
+      const parsed = juegoTerminadoSchema.safeParse(req.body);
+      if (!parsed.success) return res.status(400).json({ message: "Datos del juego inválidos." });
+      const userId = await exigirAccesoPiloto(req, res, undefined, parsed.data.levelSubjectId);
+      if (!userId) return;
+      await guardarJuego(dbClient, userId, parsed.data);
+      res.status(204).end();
+    } catch (error) {
+      console.error("Error saving module game:", error);
+      res.status(500).json({ message: "No pudimos guardar tu juego." });
     }
   });
 

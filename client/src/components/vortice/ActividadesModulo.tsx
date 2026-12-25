@@ -6,12 +6,16 @@ import {
   type CeldaCoord,
   type PaqueteActividadesModulo,
 } from "@/data/actividades-modulo/tipos";
+import { juegosDisponibles } from "@/data/actividades-modulo/generar";
+import type { JuegoId } from "@shared/juegos";
 import "./actividades-modulo.css";
 
-type JuegoId = "rosco" | "parejas" | "clasificador" | "sopa";
 
 interface Props {
   paquete: PaqueteActividadesModulo;
+  terminados: JuegoId[];
+  porRepasar: string[];
+  guardar: (juego: JuegoId, falladas: string[]) => Promise<void>;
   volver: () => void;
   abrirPrueba: () => void;
 }
@@ -28,7 +32,7 @@ function RoscoJuego({
   onCompletar,
 }: {
   paquete: PaqueteActividadesModulo;
-  onCompletar: () => void;
+  onCompletar: (falladas: string[]) => void;
 }) {
   const [estados, setEstados] = useState<Array<"pendiente" | "correcto" | "fallo">>(() =>
     paquete.rosco.map(() => "pendiente"),
@@ -66,7 +70,7 @@ function RoscoJuego({
     );
     const todosResueltos = siguienteEstado.every((est) => est !== "pendiente");
     if (todosResueltos) {
-      onCompletar();
+      onCompletar(paquete.rosco.filter((_, i) => siguienteEstado[i] === "fallo").map((item) => item.respuesta));
     } else {
       setIndice(siguientePendiente(indice, siguienteEstado));
     }
@@ -165,7 +169,7 @@ function ParejasJuego({
   onCompletar,
 }: {
   paquete: PaqueteActividadesModulo;
-  onCompletar: () => void;
+  onCompletar: (falladas: string[]) => void;
 }) {
   // Orden determinista distinto para definiciones para que no coincidan fila a fila.
   const definicionesMezcladas = useMemo(() => {
@@ -176,6 +180,7 @@ function ParejasJuego({
   const [conceptoSel, setConceptoSel] = useState<string | null>(null);
   const [resueltas, setResueltas] = useState<string[]>([]);
   const [errorPar, setErrorPar] = useState<string | null>(null);
+  const [dudas, setDudas] = useState<string[]>([]);
 
   const terminado = resueltas.length === paquete.parejas.length;
 
@@ -186,8 +191,9 @@ function ParejasJuego({
       setResueltas(nuevas);
       setConceptoSel(null);
       setErrorPar(null);
-      if (nuevas.length === paquete.parejas.length) onCompletar();
+      if (nuevas.length === paquete.parejas.length) onCompletar(paquete.parejas.filter((p) => dudas.includes(p.id)).map((p) => p.concepto));
     } else {
+      setDudas((d) => [...d, conceptoSel]);
       setErrorPar("Esa definición corresponde a otro concepto. Intenta de nuevo.");
     }
   }
@@ -196,6 +202,7 @@ function ParejasJuego({
     setConceptoSel(null);
     setResueltas([]);
     setErrorPar(null);
+    setDudas([]);
   }
 
   return (
@@ -274,7 +281,7 @@ function ClasificadorJuego({
   onCompletar,
 }: {
   paquete: PaqueteActividadesModulo;
-  onCompletar: () => void;
+  onCompletar: (falladas: string[]) => void;
 }) {
   const { consigna, categorias, items } = paquete.clasificador;
   const [indice, setIndice] = useState(0);
@@ -299,7 +306,7 @@ function ClasificadorJuego({
     const next = indice + 1;
     setIndice(next);
     setFeedback(null);
-    if (next >= items.length) onCompletar();
+    if (next >= items.length) onCompletar([]);
   }
 
   function reiniciar() {
@@ -365,7 +372,7 @@ function SopaJuego({
   onCompletar,
 }: {
   paquete: PaqueteActividadesModulo;
-  onCompletar: () => void;
+  onCompletar: (falladas: string[]) => void;
 }) {
   const grilla = useMemo(
     () => generarGrillaSopa(paquete.sopa.pistas, paquete.sopa.tamano),
@@ -409,7 +416,7 @@ function SopaJuego({
       const nuevas = [...encontradas, coincidencia.palabra];
       setEncontradas(nuevas);
       setMensaje(`¡Encontraste "${coincidencia.palabra}"!`);
-      if (nuevas.length === grilla.ubicaciones.length) onCompletar();
+      if (nuevas.length === grilla.ubicaciones.length) onCompletar([]);
     } else {
       setMensaje("Esas letras no forman una palabra de las pistas. Prueba tocando la primera y la última letra.");
     }
@@ -489,19 +496,20 @@ function SopaJuego({
   );
 }
 
-export default function ActividadesModulo({ paquete, volver, abrirPrueba }: Props) {
-  const [juegoActivo, setJuegoActivo] = useState<JuegoId>("rosco");
-  const [completados, setCompletados] = useState<Record<JuegoId, boolean>>({
-    rosco: false,
-    parejas: false,
-    clasificador: false,
-    sopa: false,
-  });
+export default function ActividadesModulo({ paquete: paqueteInicial, terminados, porRepasar, guardar, volver, abrirPrueba }: Props) {
+  // Guardar un resultado cambia el orden de las palabras: la partida en curso conserva las suyas.
+  const [paquete] = useState(paqueteInicial);
+  const pestanas = PESTANAS.filter(({ id }) => juegosDisponibles(paquete).includes(id));
+  const [juegoActivo, setJuegoActivo] = useState<JuegoId>(pestanas[0].id);
+  const [recientes, setRecientes] = useState<JuegoId[]>([]);
+  const [errorGuardar, setErrorGuardar] = useState(false);
+  const hecho = (id: JuegoId) => terminados.includes(id) || recientes.includes(id);
+  const totalCompletados = pestanas.filter(({ id }) => hecho(id)).length;
 
-  const totalCompletados = Object.values(completados).filter(Boolean).length;
-
-  function marcarCompletado(id: JuegoId) {
-    setCompletados((prev) => (prev[id] ? prev : { ...prev, [id]: true }));
+  function marcarCompletado(id: JuegoId, falladas: string[]) {
+    setRecientes((prev) => [...prev, id]);
+    setErrorGuardar(false);
+    guardar(id, falladas).catch(() => setErrorGuardar(true));
   }
 
   return (
@@ -511,11 +519,11 @@ export default function ActividadesModulo({ paquete, volver, abrirPrueba }: Prop
           <button type="button" className="vx-act-volver" onClick={volver}>
             <ArrowLeft size={14} /> Volver al contenido
           </button>
-          <div className="vx-act-racha" aria-label={`Actividades completadas: ${totalCompletados} de 4`}>
-            <span>{totalCompletados}/4</span>
+          <div className="vx-act-racha" aria-label={`Actividades completadas: ${totalCompletados} de ${pestanas.length}`}>
+            <span>{totalCompletados}/{pestanas.length}</span>
             <div className="vx-act-medallas" aria-hidden="true">
-              {PESTANAS.map(({ id }) => (
-                <span key={id} className={`vx-act-medalla ${completados[id] ? "ganada" : ""}`} />
+              {pestanas.map(({ id }) => (
+                <span key={id} className={`vx-act-medalla ${hecho(id) ? "ganada" : ""}`} />
               ))}
             </div>
           </div>
@@ -525,38 +533,41 @@ export default function ActividadesModulo({ paquete, volver, abrirPrueba }: Prop
           Repaso interactivo · {paquete.asignatura} · Módulo {paquete.modulo}
         </p>
         <h1 className="vx-act-titulo">{paquete.tituloModulo}</h1>
+        {porRepasar.length > 0 && <p className="vx-act-repasar">Para repasar: <strong>{porRepasar.join(", ")}</strong></p>}
       </header>
 
       <div className="vx-act-cuerpo">
         <div className="vx-act-tabs" role="tablist" aria-label="Juegos de repaso del módulo">
-          {PESTANAS.map(({ id, titulo, Icono }) => (
+          {pestanas.map(({ id, titulo, Icono }) => (
             <button
               key={id}
               type="button"
               role="tab"
               aria-selected={juegoActivo === id}
               onClick={() => setJuegoActivo(id)}
-              className={`vx-act-tab ${juegoActivo === id ? "activo" : ""} ${completados[id] ? "hecho" : ""}`}
+              className={`vx-act-tab ${juegoActivo === id ? "activo" : ""} ${hecho(id) ? "hecho" : ""}`}
             >
               <Icono size={15} />
               <span>{titulo}</span>
-              {completados[id] && <CheckCircle2 size={14} className="vx-act-tab-ok" aria-label="Completado" />}
+              {hecho(id) && <CheckCircle2 size={14} className="vx-act-tab-ok" aria-label="Completado" />}
             </button>
           ))}
         </div>
 
         {juegoActivo === "rosco" && (
-          <RoscoJuego paquete={paquete} onCompletar={() => marcarCompletado("rosco")} />
+          <RoscoJuego paquete={paquete} onCompletar={(f) => marcarCompletado("rosco", f)} />
         )}
         {juegoActivo === "parejas" && (
-          <ParejasJuego paquete={paquete} onCompletar={() => marcarCompletado("parejas")} />
+          <ParejasJuego paquete={paquete} onCompletar={(f) => marcarCompletado("parejas", f)} />
         )}
         {juegoActivo === "clasificador" && (
-          <ClasificadorJuego paquete={paquete} onCompletar={() => marcarCompletado("clasificador")} />
+          <ClasificadorJuego paquete={paquete} onCompletar={(f) => marcarCompletado("clasificador", f)} />
         )}
         {juegoActivo === "sopa" && (
-          <SopaJuego paquete={paquete} onCompletar={() => marcarCompletado("sopa")} />
+          <SopaJuego paquete={paquete} onCompletar={(f) => marcarCompletado("sopa", f)} />
         )}
+
+        {errorGuardar && <p role="alert" className="vx-act-aviso error">Terminaste el juego, pero no pudimos guardarlo. Revisa tu conexión y juégalo de nuevo.</p>}
 
         <div className="vx-act-footer">
           <p>¿Listo para evaluar este módulo?</p>
