@@ -181,7 +181,7 @@ try {
     usoPista: false,
   });
   assert.equal(pracWrong.status, 200);
-  assert.deepEqual(pracWrong.json, { correcta: false, explicacion: null });
+  assert.deepEqual(pracWrong.json, { correcta: false, explicacion: null, nota: null });
 
   // Comprobación parcialmente incorrecta -> solo incluye explicación de las acertadas.
   const compMix = await reqHttp("POST", "/api/vortice/aula/lecciones/oa8/comprobar", "ficticio-estudiante", {

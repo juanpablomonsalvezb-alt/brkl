@@ -10,6 +10,10 @@ Desde la semana del 11 de enero de 2027. Qué va en cada lugar y cómo entra. El
 | Videos, podcast e infografías | Aula, Aprendo | Fábrica Multimedia: `piloto/flujo-multimedia.txt` |
 | Diagnóstico, práctica guiada y comprobación | Aula y prueba final | Dentro de cada lección: 1, 2 y 3 preguntas |
 | Banco de preguntas | Autonomía (10 por tema) y ensayos | `/vortice/contenido`, archivo JSON |
+| Por qué falla cada alternativa | Practico, Compruebo y repasos, solo al elegirla | `/vortice/contenido`, `errores` |
+| «Explícalo con tus palabras» | Antes de la prueba final del módulo | `/vortice/contenido`, `explicaciones`. Sin cargar, usa una pregunta general |
+| Bases de cursos anteriores | Botón «Buscar qué me falta», al fallar | `/vortice/contenido`, `prerrequisitos` |
+| Repaso de hoy | Inicio | Nada: usa las preguntas del mapa |
 | Palabras para juegos | Aula, Actividades didácticas | Automático con el vocabulario de cada lección; se suman más en `/vortice/contenido` |
 
 ## Orden
@@ -36,7 +40,8 @@ El mismo archivo acepta `prerrequisitos`, con o sin preguntas:
 `{ "leccion": "mat-8b-oa3", "requiere": ["mat-8b-oa1"], "motivo": "..." }`.
 
 - Reemplaza las dependencias de esa lección; `requiere: []` las quita. Las demás no cambian.
-- Se rechazan círculos y lecciones de otra asignatura.
+- Se rechazan círculos.
+- `requiere` también acepta lecciones de cursos anteriores (por ejemplo `mat-7b-oa1`), de cualquier asignatura. Esas no entran al mapa: las usa el diagnóstico que busca la base que falta.
 - Solo cambian lo que el mapa sugiere. No bloquean ninguna lección.
 
 ## Palabras para juegos
@@ -50,3 +55,16 @@ archivo acepta `palabras`, con o sin preguntas:
 - `ejemplo` es opcional: con tres ejemplos en el módulo aparece el clasificador.
 - La sopa usa solo términos de una palabra, sin ñ y de 3 a 12 letras.
 - Los juegos no ponen nota ni bloquean. Se guarda lo que el estudiante falló para que vuelva a aparecer primero.
+
+## Por qué falla cada alternativa
+
+`errores`: `{ "pregunta": "8b-mat-oa1-001", "alternativas": { "A": "Olvidaste el signo..." } }`.
+
+- Una frase por alternativa incorrecta; no hace falta cubrirlas todas. Explica el error sin decir la respuesta.
+- Sirve para las preguntas de práctica y Comprueba de cada lección (con el mapa activo) y para las del banco. Las del diagnóstico no: van en la prueba final.
+- Reemplaza las notas de esa pregunta; `alternativas: {}` las quita. Si corriges una pregunta, revisa también sus notas.
+
+## Explícalo con tus palabras
+
+`explicaciones`: `{ "modulo": 1, "pregunta": "...", "pauta": ["...", "..."] }`. `modulo` es su posición en el índice del Aula,
+la misma de «Prueba final Módulo N». El estudiante ve la pauta, y el tutor la recibe junto al texto en su bandeja. No bloquea la prueba.

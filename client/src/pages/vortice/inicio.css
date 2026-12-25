@@ -168,3 +168,18 @@
   .ini-grid[data-una="true"] .ini-pie { align-self: end; font-size: 22px; }
   .ini-grid[data-una="true"] .ini-avance { align-self: start; padding-right: 20px; }
 }
+
+/* Repaso de hoy */
+.ini .ini-repaso { margin-bottom: 30px; border: 1px solid var(--vx-line); }
+.ini-repaso .ini-fila > div { flex: 1 1 260px; }
+.ini-boton { min-height: 46px; padding: 0 24px; border-radius: 999px; background: var(--vx-primary); color: #fff; font-weight: 700; cursor: pointer; }
+.ini-boton:disabled { opacity: .5; cursor: default; }
+.ini-boton:focus-visible { outline: 3px solid var(--vx-primary); outline-offset: 3px; }
+.ini-pregunta { display: grid; gap: 14px; justify-items: start; width: 100%; max-width: 760px; }
+.ini-pregunta > div { width: 100%; }
+.ini-motivo { color: var(--vx-ink-soft); font-size: 14px; }
+.ini-enunciado { font-size: 18px; font-weight: 600; line-height: 1.45; }
+.ini-correccion { padding: 14px 16px; border-radius: 14px; background: var(--vx-naranja-soft); }
+.ini-correccion[data-ok="true"] { background: var(--vx-primary-soft); }
+.ini-correccion p { margin-top: 6px; }
+@media (max-width: 900px) { .ini .ini-repaso { padding: 22px 20px; } }

@@ -154,7 +154,7 @@ export const MAX_ENTREGAS_PENDIENTES = 5;
  * Envía la versión actual de un texto a la bandeja del tutor. Es un caso de tutoría con id derivado de la
  * evidencia y su versión: la clave primaria impide enviar dos veces lo mismo y no hace falta otra tabla.
  */
-export async function entregarEvidencia(db: Db, userId: string, id: string, now: Date): Promise<PortafolioResult<{ version: number }>> {
+export async function entregarEvidencia(db: Db, userId: string, id: string, now: Date, contexto?: string): Promise<PortafolioResult<{ version: number }>> {
   if ((await viewerRole(db, userId)) !== "student") return fail(403, "Solo estudiantes envían trabajos a corrección");
   const ev = await ownEvidence(db, userId, id);
   if (!ev) return fail(404, "Evidencia no encontrada");
@@ -173,6 +173,7 @@ export async function entregarEvidencia(db: Db, userId: string, id: string, now:
 
   const texto = [
     `Entrega escrita, versión ${version}: ${ev.title}`,
+    contexto,
     ev.content ?? "",
     ev.reflection && `Reflexión del estudiante: ${ev.reflection}`,
   ].filter(Boolean).join("\n\n");

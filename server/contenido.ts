@@ -6,6 +6,7 @@ import { z } from "zod";
 import { ejercicioRepositorioSchema, repositorioAsignaturaSchema } from "../shared/repositorioEjercicios";
 import type { LeccionUniversalPublica } from "../shared/aulaUniversal";
 import type { AsignaturaContenido, ResultadoMapa, RevisionPreguntas } from "../shared/contenido";
+import { decodificarPreguntaDesdeBd } from "../shared/ejerciciosInteractivos";
 import { validarGrafo } from "../shared/grafo";
 import { FAMILIA_DE_LECCION, SIN_PREGUNTAS_DE_LECCION } from "./bancoPracticaPiloto";
 import { obtenerLeccionPrivadaPorOa } from "./aulaUniversalCatalogo";
@@ -14,6 +15,7 @@ import { buscarClaveServidor } from "./clavesServidor";
 import { cargarRepositorioAsignatura } from "./cargarRepositorioEjercicios";
 import { palabraSchema } from "../shared/juegos";
 import { asegurarTablasJuegos, guardarPalabras } from "./juegosModulo";
+import { asegurarTablasApoyos, basesExternas, guardarBases, guardarExplicacion, guardarNotas, idBase } from "./apoyosContenido";
 
 type Lector = Pick<Client, "execute">;
 
@@ -31,7 +33,17 @@ const archivoSchema = z.object({
     lista: z.array(palabraSchema).max(30), // vacía: quita las cargadas y quedan las que trae la lección
     fuenteMineduc: z.string().trim().min(3).max(300),
   }).strict()).max(200).default([]),
-}).strict().refine((a) => a.preguntas.length + a.prerrequisitos.length + a.palabras.length > 0, "El archivo no trae preguntas, prerrequisitos ni palabras.");
+  errores: z.array(z.object({
+    pregunta: z.string().trim().min(2).max(96),
+    alternativas: z.record(z.string().trim().min(1).max(40), z.string().trim().min(5).max(400)), // {}: quita las notas de esa pregunta
+  }).strict()).max(200).default([]),
+  explicaciones: z.array(z.object({
+    modulo: z.number().int().min(1).max(31),
+    pregunta: z.string().trim().min(10).max(600),
+    pauta: z.array(z.string().trim().min(3).max(200)).min(1).max(6),
+  }).strict()).max(31).default([]),
+}).strict().refine((a) => a.preguntas.length + a.prerrequisitos.length + a.palabras.length + a.errores.length + a.explicaciones.length > 0,
+  "El archivo no trae preguntas, prerrequisitos, palabras, errores ni explicaciones.");
 
 export async function estadoContenido(c: Lector): Promise<AsignaturaContenido[]> {
   await asegurarTablasJuegos(c);
@@ -79,6 +91,8 @@ interface Temario {
   slug: string;
   curso: string;
   asignatura: string;
+  /** Nombre del módulo de cada lección. */
+  modulos: string[];
   lecciones: { oaId: string; titulo: string; objetivo: string; payload: LeccionUniversalPublica }[];
   /** Lecciones con banco propio en otro dominio (piloto de 5.º). */
   ajenas: Set<string>;
@@ -117,6 +131,7 @@ async function leerTemario(c: Lector, curso: string, asignatura: string): Promis
       const payload = JSON.parse(String(r.payload_json)) as LeccionUniversalPublica;
       return { oaId: String(r.oa_id), titulo: payload.titulo.slice(0, 180), objetivo: payload.objetivo, payload };
     }),
+    modulos: rows.map((r) => (JSON.parse(String(r.payload_json)) as LeccionUniversalPublica).modulo || "Módulo 1"),
     ajenas: new Set(rows.filter(esAjena).map((r) => String(r.oa_id))),
     versionId: pub?.id ?? null, publicadas: new Set(publicadas), aristas,
   };
@@ -244,6 +259,35 @@ export async function activarMapa(c: Client, curso: string, asignatura: string, 
   return { ok: true, lecciones: t.lecciones.length, preguntas: ejercicios.length };
 }
 
+/** De esos ids, los que son lecciones de un curso anterior a `curso`. */
+async function leccionesAnteriores(c: Lector, ids: string[], curso: string): Promise<string[]> {
+  if (!ids.length) return [];
+  const { rows } = await c.execute({
+    sql: `SELECT u.oa_id FROM universal_lessons u JOIN level_subjects ls ON ls.id = u.level_subject_id JOIN levels l ON l.id = ls.level_id
+          WHERE u.oa_id IN (${ids.map(() => "?").join(", ")}) AND l.sort_order < (SELECT sort_order FROM levels WHERE id = ?)`,
+    args: [...ids, curso],
+  });
+  return rows.map((r) => String(r.oa_id));
+}
+
+/** Alternativas y clave de las preguntas que admiten notas: las del archivo, las del banco y las de cada lección. */
+async function alternativasDe(c: Lector, t: Temario, delArchivo: z.infer<typeof ejercicioRepositorioSchema>[]) {
+  const mapa = new Map<string, { opciones: string[]; correcta: string }>();
+  const { rows } = await c.execute({
+    sql: `SELECT q.id, q.options_json, q.correct_option_id FROM question_versions q
+          WHERE q.bank = 'practica' AND q.status = 'aprobada' AND q.item_id IN (SELECT knowledge_item_id FROM universal_lessons WHERE level_subject_id = ?)`,
+    args: [t.lsId],
+  });
+  for (const r of rows) {
+    const { publico } = decodificarPreguntaDesdeBd({ id: String(r.id), stem: "", optionsJson: String(r.options_json), correctOptionId: String(r.correct_option_id) });
+    if (publico.tipo === "alternativas") mapa.set(idBase(String(r.id)), { opciones: (publico.alternativas ?? []).map((a) => a.id), correcta: String(r.correct_option_id) });
+  }
+  for (const p of delArchivo) if (p.tipo === "alternativas" && p.banco === "practica") {
+    mapa.set(idBase(p.id), { opciones: (p.alternativas ?? []).map((a) => a.id), correcta: String(p.respuestaCorrecta) });
+  }
+  return mapa;
+}
+
 export async function cargarPreguntas(c: Client, texto: unknown, aplicar: boolean, adminId: string): Promise<RevisionPreguntas> {
   let crudo: unknown;
   try {
@@ -253,7 +297,7 @@ export async function cargarPreguntas(c: Client, texto: unknown, aplicar: boolea
   }
   const leido = archivoSchema.safeParse(crudo);
   if (!leido.success) return rechazo(leido.error.issues.map((i) => `${i.path.join(" › ") || "archivo"}: ${i.message}`));
-  const { curso, asignatura, preguntas, prerrequisitos, palabras } = leido.data;
+  const { curso, asignatura, preguntas, prerrequisitos, palabras, errores: notas, explicaciones } = leido.data;
 
   const t = await leerTemario(c, curso, asignatura);
   if (!t) return rechazo([`No hay lecciones de «${asignatura}» en el curso «${curso}». Carga primero las lecciones.`]);
@@ -286,10 +330,15 @@ export async function cargarPreguntas(c: Client, texto: unknown, aplicar: boolea
   // Las dependencias de una lección reemplazan a las que tenía; las demás se conservan.
   const reemplazadas = new Set(prerrequisitos.map((p) => p.leccion));
   if (reemplazadas.size < prerrequisitos.length) errores.push("prerrequisitos: cada lección va una sola vez.");
-  const nuevasAristas = prerrequisitos.flatMap((p) => [...new Set(p.requiere)].map((requiere) => ({ leccion: p.leccion, requiere, motivo: p.motivo })));
-  for (const id of new Set([...reemplazadas, ...nuevasAristas.map((a) => a.requiere)])) {
-    if (!oas.has(id)) errores.push(`prerrequisitos: no existe la lección «${id}» en este curso y asignatura.`);
-  }
+  const pedidas = prerrequisitos.flatMap((p) => [...new Set(p.requiere)].map((requiere) => ({ leccion: p.leccion, requiere, motivo: p.motivo })));
+  for (const id of reemplazadas) if (!oas.has(id)) errores.push(`prerrequisitos: no existe la lección «${id}» en este curso y asignatura.`);
+  // Una base de un curso anterior no entra al mapa de este curso: solo la usa el diagnóstico que retrocede.
+  const fuera = [...new Set(pedidas.map((a) => a.requiere))].filter((id) => !oas.has(id));
+  const anteriores = new Set(await leccionesAnteriores(c, fuera, curso));
+  for (const id of fuera) if (!anteriores.has(id)) errores.push(`prerrequisitos: «${id}» no es una lección de esta asignatura ni de un curso anterior.`);
+  const nuevasAristas = pedidas.filter((a) => oas.has(a.requiere));
+  const externas = pedidas.filter((a) => anteriores.has(a.requiere));
+  const externasPrevias = prerrequisitos.length ? (await basesExternas(c, t.lsId)).filter((b) => reemplazadas.has(b.leccion)) : [];
   const aristas = [...t.aristas.filter((a) => !reemplazadas.has(a.leccion)), ...nuevasAristas];
   if (prerrequisitos.length && !errores.length) {
     const grafo = validarGrafo({
@@ -299,7 +348,7 @@ export async function cargarPreguntas(c: Client, texto: unknown, aplicar: boolea
     if (!grafo.ok) for (const e of grafo.errores) errores.push(e.tipo === "ciclo"
       ? `prerrequisitos: ${e.codes.join(", ")} dependen unas de otras en círculo.`
       : `prerrequisitos: ${e.tipo === "autorreferencia" ? `«${e.itemId}» no puede depender de sí misma.` : "hay dependencias que no se pueden ordenar."}`);
-    if (!t.versionId && !preguntas.length) errores.push("prerrequisitos: activa primero el mapa de esta asignatura.");
+    if (!t.versionId && !preguntas.length && nuevasAristas.length) errores.push("prerrequisitos: activa primero el mapa de esta asignatura.");
   }
   if (palabras.length && asignatura === "matematica") errores.push("palabras: Matemática no usa juegos de palabras.");
   if (new Set(palabras.map((p) => p.leccion)).size < palabras.length) errores.push("palabras: cada lección va una sola vez.");
@@ -308,6 +357,21 @@ export async function cargarPreguntas(c: Client, texto: unknown, aplicar: boolea
     const terminos = p.lista.map((x) => x.termino.toLowerCase());
     if (new Set(terminos).size < terminos.length) errores.push(`palabras: la lección «${p.leccion}» repite un término.`);
   }
+  if (new Set(notas.map((n) => idBase(n.pregunta))).size < notas.length) errores.push("errores: cada pregunta va una sola vez.");
+  if (notas.length) {
+    const alternativas = await alternativasDe(c, t, preguntas);
+    for (const n of notas) {
+      const p = alternativas.get(idBase(n.pregunta));
+      if (!p) { errores.push(`errores: no existe la pregunta de alternativas «${n.pregunta}» en este curso y asignatura.`); continue; }
+      for (const opcion of Object.keys(n.alternativas)) {
+        if (!p.opciones.includes(opcion)) errores.push(`errores: «${n.pregunta}» no tiene la alternativa ${opcion}.`);
+        else if (opcion === p.correcta) errores.push(`errores: en «${n.pregunta}» la alternativa ${opcion} es la correcta; explica solo las incorrectas.`);
+      }
+    }
+  }
+  if (new Set(explicaciones.map((e) => e.modulo)).size < explicaciones.length) errores.push("explicaciones: cada módulo va una sola vez.");
+  const modulos = new Set(t.modulos).size;
+  for (const e of explicaciones) if (e.modulo > modulos) errores.push(`explicaciones: esta asignatura tiene ${modulos} módulos; no existe el ${e.modulo}.`);
   if (errores.length) return rechazo(errores);
 
   if (ejercicios.length) {
@@ -318,16 +382,26 @@ export async function cargarPreguntas(c: Client, texto: unknown, aplicar: boolea
   const nuevas = preguntas.filter((p) => !yaCargadas.has(p.id)).length;
   const firma = (lista: Dependencia[]) => lista.map((a) => JSON.stringify([a.leccion, a.requiere, a.motivo])).sort().join();
   const cambianAristas = firma(aristas) !== firma(t.aristas);
+  const cambianExternas = firma(externas) !== firma(externasPrevias);
   if (aplicar) {
     if (ejercicios.length || cambianAristas) await publicar(c, t, ejercicios, aristas, cambianAristas, adminId);
     if (palabras.length) {
       await asegurarTablasJuegos(c);
       await c.batch(palabras.map((p) => guardarPalabras(p.leccion, p.lista, p.fuenteMineduc, adminId)), "write");
     }
+    const apoyos = [
+      ...(cambianExternas ? guardarBases([...reemplazadas], externas, adminId) : []),
+      ...notas.flatMap((n) => guardarNotas(n.pregunta, n.alternativas, adminId)),
+      ...explicaciones.map((e) => guardarExplicacion(t.lsId, e.modulo, e.pregunta, e.pauta, adminId)),
+    ];
+    if (apoyos.length) {
+      await asegurarTablasApoyos(c);
+      await c.batch(apoyos, "write");
+    }
   }
   return {
     ok: true, publicado: aplicar, curso: t.curso, asignatura: t.asignatura, nuevas, repetidas: preguntas.length - nuevas,
-    temas: new Set(preguntas.map((p) => p.oaId)).size, dependencias: cambianAristas ? prerrequisitos.length : 0,
-    palabras: palabras.length,
+    temas: new Set(preguntas.map((p) => p.oaId)).size, dependencias: cambianAristas || cambianExternas ? prerrequisitos.length : 0,
+    palabras: palabras.length, errores: notas.length, explicaciones: explicaciones.length,
   };
 }

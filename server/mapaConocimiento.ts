@@ -291,7 +291,7 @@ export async function registrarPracticaEnMotor(
     const abierta = (
       await c.execute({
         sql: `SELECT id FROM practice_sessions
-              WHERE student_id = ? AND domain_id = ? AND domain_version_id = ? AND ended_at IS NULL
+              WHERE student_id = ? AND domain_id = ? AND domain_version_id = ? AND ended_at IS NULL AND purpose <> 'retencion'
               LIMIT 1`,
         args: [params.estudianteId, dominioId, pub.id],
       })

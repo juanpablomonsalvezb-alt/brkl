@@ -10,6 +10,7 @@ import {
   type RespuestaInteractiva,
 } from "../shared/ejerciciosInteractivos";
 import { registrarPracticaEnMotor } from "./mapaConocimiento";
+import { registrarComprobacionRetencion } from "./retencionMapa";
 
 export interface ErrorPendienteItem {
   itemId: string;
@@ -169,6 +170,8 @@ export async function responderRepasoError(
     preguntaId: string;
     respuesta: RespuestaInteractiva;
     clientSubmissionId: string;
+    /** El tema ya estaba dominado y tocaba comprobarlo: la respuesta avanza su agenda. */
+    retencion?: boolean;
   },
 ): Promise<
   | { ok: true; correcta: boolean; explicacion: string | null; registradoEnMotor: boolean }
@@ -207,18 +210,21 @@ export async function responderRepasoError(
   let registradoEnMotor = false;
   if (opcionParaMotor) {
     try {
-      const m = await registrarPracticaEnMotor(client, {
+      const envio = {
         estudianteId: params.userId,
         dominioId: params.dominioId,
         oaId: params.oaId,
-        preguntaId: params.preguntaId.replace(/^qv-prac-/, ""),
+        preguntaId: params.preguntaId,
         opcionId: opcionParaMotor,
-        usoPista: false,
         clientSubmissionId: params.clientSubmissionId,
-      });
+      };
+      const m = params.retencion
+        ? await registrarComprobacionRetencion(client, envio)
+        : await registrarPracticaEnMotor(client, { ...envio, usoPista: false });
       registradoEnMotor = Boolean(m.registrado);
-    } catch {
+    } catch (error) {
       // No bloquear feedback pedagógico si la sesión de motor tiene restricción
+      console.error("Error registrando el repaso en el mapa:", error);
     }
   }
 

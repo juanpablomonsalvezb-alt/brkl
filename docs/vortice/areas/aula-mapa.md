@@ -13,3 +13,8 @@ El publicador actualiza los videos, el podcast y las infografías de cada conten
 - El dominio se resuelve desde la lección (`dominioDeLeccion`). Lección sin mapa: la respuesta se corrige y no se registra.
 - Lecciones nuevas y dependencias publican otra versión del dominio, con continuidad `compatible`.
 - Acceso sin asignatura indicada: basta una matrícula activa, y solo en rutas que devuelven datos propios.
+
+## Apoyos al aprendizaje (2026-12-24)
+- Repaso de hoy: cinco respuestas al día, marcadas por `client_submission_id` `repaso-hoy-<día>-<pregunta>`. Máximo tres errores si hay otros temas; lo estudiado hoy espera a mañana. Lo dominado y vencido se registra como `retencion`.
+- Diagnóstico que retrocede: sin sesión; el servidor rehace el camino con las respuestas recibidas. No se guarda ni cambia el mapa.
+- Las notas de error solo se devuelven junto a una respuesta ya corregida como incorrecta, y nunca en la prueba final.

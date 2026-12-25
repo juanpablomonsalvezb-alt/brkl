@@ -160,6 +160,11 @@ import {
   registrarPracticaEnMotor,
 } from "./mapaConocimiento";
 import { cargarAgendaRetencion, registrarComprobacionRetencion } from "./retencionMapa";
+import { diagnosticoBaseSchema, explicacionModuloSchema, repasoHoyRespuestaSchema } from "@shared/aprendizaje";
+import { notasDeError } from "./apoyosContenido";
+import { diagnosticarBase, leccionesConBases } from "./diagnosticoBase";
+import { enviarExplicacion, leerExplicacion } from "./explicacionModulo";
+import { cargarRepasoHoy, responderRepasoHoy, ubicarPregunta } from "./repasoHoy";
 import { PracticaError } from "./practica";
 import { registrarPracticaInputSchema } from "@shared/mapaConocimiento";
 import { registrarRetencionInputSchema } from "@shared/retencionMapa";
@@ -1479,7 +1484,8 @@ h1{font-size:2rem;line-height:1.2}a{color:#173a83}
           console.error("Error registrando la práctica en el mapa:", err);
         }
       }
-      res.json({ correcta: evalRes.correcta, explicacion: evalRes.explicacion });
+      const nota = evalRes.correcta ? null : (await notasDeError(dbClient, { [parsed.data.preguntaId]: parsed.data.opcionId }))[parsed.data.preguntaId] ?? null;
+      res.json({ correcta: evalRes.correcta, explicacion: evalRes.explicacion, nota });
     } catch (error) {
       console.error("Error evaluating Aula Universal practice:", error);
       res.status(500).json({ message: "Failed to evaluate practice" });
@@ -1506,7 +1512,8 @@ h1{font-size:2rem;line-height:1.2}a{color:#173a83}
         respuestas: req.body?.respuestas ?? {},
         preguntaIds: meta?.leccion.ejerciciosComprobacion.map((e) => e.id),
       });
-      res.json(r.value);
+      const falladas = Object.entries(r.value.detalle).filter(([, ok]) => !ok).map(([id]) => [id, req.body?.respuestas?.[id]]);
+      res.json({ ...r.value, notas: await notasDeError(dbClient, Object.fromEntries(falladas)) });
     } catch (error) {
       console.error("Error checking Aula Universal comprehension:", error);
       res.status(500).json({ message: "Failed to check comprehension" });
@@ -1656,10 +1663,100 @@ h1{font-size:2rem;line-height:1.2}a{color:#173a83}
       const { responderRepasoError } = await import("./erroresRepaso");
       const r = await responderRepasoError(dbClient, { userId, ...parsed.data });
       if (!r.ok) return res.status(r.status).json({ message: r.reason });
-      res.json(r);
+      const nota = r.correcta ? null : (await notasDeError(dbClient, { [parsed.data.preguntaId]: parsed.data.respuesta }))[parsed.data.preguntaId] ?? null;
+      res.json({ ...r, nota });
     } catch (error) {
       console.error("Error answering wrong answer review:", error);
       res.status(500).json({ message: "No pudimos corregir tu repaso." });
+    }
+  });
+
+  app.get("/api/vortice/repaso-hoy", async (req: any, res) => {
+    res.set("Cache-Control", "private, no-store");
+    try {
+      const userId = currentUserId(req);
+      if (!userId) return res.status(401).json({ message: "Unauthorized" });
+      res.json(await cargarRepasoHoy(dbClient, userId, await listarDominiosConocimientoParaUsuario(db, dbClient, userId)));
+    } catch (error) {
+      console.error("Error loading daily review:", error);
+      res.status(500).json({ message: "No pudimos cargar tu repaso de hoy." });
+    }
+  });
+
+  app.post("/api/vortice/repaso-hoy/responder", async (req: any, res) => {
+    res.set("Cache-Control", "private, no-store");
+    try {
+      if (!currentUserId(req)) return res.status(401).json({ message: "Unauthorized" });
+      const parsed = repasoHoyRespuestaSchema.safeParse(req.body);
+      if (!parsed.success) return res.status(400).json({ message: "Respuesta de repaso inválida." });
+      const lugar = await ubicarPregunta(dbClient, parsed.data.preguntaId);
+      if (!lugar) return res.status(404).json({ message: "Ejercicio no encontrado" });
+      const userId = await exigirAccesoPiloto(req, res, lugar.dominioId);
+      if (!userId) return;
+      const r = await responderRepasoHoy(dbClient, { userId, ...parsed.data, lugar });
+      if (!r.ok) return res.status(r.status).json({ message: r.reason });
+      res.json({ correcta: r.correcta, explicacion: r.explicacion, nota: r.nota });
+    } catch (error) {
+      console.error("Error answering daily review:", error);
+      res.status(500).json({ message: "No pudimos corregir tu repaso." });
+    }
+  });
+
+  app.get("/api/vortice/aula/bases/:levelSubjectId", async (req: any, res) => {
+    res.set("Cache-Control", "private, no-store");
+    try {
+      if (!(await exigirAccesoPiloto(req, res, undefined, req.params.levelSubjectId))) return;
+      res.json({ lecciones: await leccionesConBases(dbClient, req.params.levelSubjectId) });
+    } catch (error) {
+      console.error("Error loading lesson bases:", error);
+      res.status(500).json({ message: "No pudimos cargar las bases." });
+    }
+  });
+
+  app.post("/api/vortice/aula/diagnostico-base", async (req: any, res) => {
+    res.set("Cache-Control", "private, no-store");
+    try {
+      if (!currentUserId(req)) return res.status(401).json({ message: "Unauthorized" });
+      const parsed = diagnosticoBaseSchema.safeParse(req.body);
+      if (!parsed.success) return res.status(400).json({ message: "Respuestas inválidas." });
+      const meta = await obtenerMetaLeccionAulaDesdeDb(db, parsed.data.oaId);
+      if (!meta) return res.status(404).json({ message: "Lección no encontrada" });
+      if (!(await exigirAccesoPiloto(req, res, undefined, meta.levelSubjectId))) return;
+      res.json(await diagnosticarBase(dbClient, parsed.data.oaId, parsed.data.respuestas));
+    } catch (error) {
+      console.error("Error running base diagnostic:", error);
+      res.status(500).json({ message: "No pudimos buscar tu base." });
+    }
+  });
+
+  app.get("/api/vortice/aula/explicacion/:levelSubjectId/:modulo", async (req: any, res) => {
+    res.set("Cache-Control", "private, no-store");
+    try {
+      const modulo = Number(req.params.modulo);
+      if (!Number.isInteger(modulo) || modulo < 1 || modulo > 31) return res.status(400).json({ message: "Módulo inválido." });
+      const userId = await exigirAccesoPiloto(req, res, undefined, req.params.levelSubjectId);
+      if (!userId) return;
+      res.json(await leerExplicacion(db, dbClient, userId, req.params.levelSubjectId, modulo));
+    } catch (error) {
+      console.error("Error loading module explanation:", error);
+      res.status(500).json({ message: "No pudimos cargar tu explicación." });
+    }
+  });
+
+  app.post("/api/vortice/aula/explicacion", async (req: any, res) => {
+    try {
+      if (!currentUserId(req)) return res.status(401).json({ message: "Unauthorized" });
+      const parsed = explicacionModuloSchema.safeParse(req.body);
+      if (!parsed.success) return res.status(400).json({ message: "Escribe entre 40 y 5.000 caracteres." });
+      const userId = await exigirAccesoPiloto(req, res, undefined, parsed.data.levelSubjectId);
+      if (!userId) return;
+      const r = await enviarExplicacion(db, dbClient, userId, parsed.data, new Date());
+      if (!r.ok) return res.status(r.status).json({ message: r.reason });
+      avisarTutor("Un estudiante envió un trabajo para corregir", `Explicación del módulo, versión ${r.value.version}`);
+      res.json(r.value);
+    } catch (error) {
+      console.error("Error sending module explanation:", error);
+      res.status(500).json({ message: "No pudimos enviar tu explicación." });
     }
   });
 

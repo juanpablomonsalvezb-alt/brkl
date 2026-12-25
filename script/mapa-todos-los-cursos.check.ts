@@ -127,7 +127,7 @@ async function main() {
   const archivo = (prerrequisitos: unknown) => JSON.stringify({ curso: "8b", asignatura: "matematica", prerrequisitos });
   const [a, b, d] = lecciones.map((l) => l.oaId);
   const malo = async (p: unknown, patron: RegExp) => { const r = await cargarPreguntas(client, archivo(p), true, "adm"); assert.ok(!r.ok && patron.test(r.errores.join(" ")), JSON.stringify(r)); };
-  await malo([{ leccion: a, requiere: ["no-existe"], motivo: "base" }], /no existe la lección/);
+  await malo([{ leccion: a, requiere: ["no-existe"], motivo: "base" }], /no es una lección/);
   await malo([{ leccion: a, requiere: [a], motivo: "base" }], /sí misma/);
   await malo([{ leccion: a, requiere: [b], motivo: "base" }, { leccion: b, requiere: [a], motivo: "base" }], /círculo/);
   const bien = archivo([{ leccion: d, requiere: [a], motivo: "Usa lo aprendido antes" }]);

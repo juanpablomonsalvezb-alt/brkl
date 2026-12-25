@@ -18,7 +18,7 @@ export interface AsignaturaContenido {
 
 export type RevisionPreguntas =
   | { ok: false; errores: string[] }
-  | { ok: true; publicado: boolean; curso: string; asignatura: string; nuevas: number; repetidas: number; temas: number; dependencias: number; palabras: number };
+  | { ok: true; publicado: boolean; curso: string; asignatura: string; nuevas: number; repetidas: number; temas: number; dependencias: number; palabras: number; errores: number; explicaciones: number };
 
 export type ResultadoMapa = { ok: false; errores: string[] } | { ok: true; lecciones: number; preguntas: number };
 
