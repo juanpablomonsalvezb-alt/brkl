@@ -4,152 +4,447 @@
   "curso": "3.º Medio",
   "asignatura": "Educación Ciudadana",
   "capituloEtiqueta": "OA 7 · Módulo 2 · Derechos Humanos, Participación y Territorio",
-  "fuenteMineduc": "Referencia curricular: manual escolar de Educación Ciudadana para enseñanza media superior (Mineduc / SM) y temario oficial de exámenes libres. Redacción, casos y actividades de elaboración propia.",
+  "fuenteMineduc": "Referencia: Educación Ciudadana 3.º medio, Texto del Estudiante (MINEDUC, 2026), unidad 4, págs. 90 a 112, y temario oficial de exámenes libres. Redacción, ejemplos y diagramas propios.",
   "paginas": [
     {
       "numero": 1,
-      "tituloCorto": "Portada de la guía",
-      "subtituloIndice": "Portada",
-      "textoVoz": "Portada de la guía. Analizar la organización político-administrativa de Chile, la descentralización y los conflictos socioambientales en el espacio geográfico..",
+      "tituloCorto": "El lugar también decide",
+      "subtituloIndice": "Territorio y ciudadanía",
+      "textoVoz": "En esta guía aprenderás a analizar cómo se construye un territorio y quién participa en sus decisiones.",
       "bloques": [
         {
           "tipo": "apertura",
-          "numeroCapitulo": "7",
+          "numeroCapitulo": "3",
           "etiquetaUnidad": "Módulo 2 · Derechos Humanos, Participación y Territorio · OA 7",
-          "titulo": "Territorio, Administración y Espacio Geográfico"
+          "titulo": "Territorio, administración y espacio geográfico"
         },
         {
-          "tipo": "parrafo",
-          "texto": "El territorio no es solo un mapa físico: es un espacio construido por decisiones políticas, actividades económicas, memorias culturales y relaciones con el medio ambiente."
+          "tipo": "bajada",
+          "texto": "Dos niñas nacen el mismo día en la misma ciudad. Una tendrá un parque a dos cuadras. La otra, un basural. ¿Fue casualidad?"
         },
         {
-          "tipo": "parrafo",
-          "texto": "En esta guía comprenderás cómo se organiza administrativamente Chile (regiones, provincias y comunas), qué desafíos plantea la centralización y cómo se abordan conflictos territoriales."
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Chile tiene regiones y comunas",
+            "Las personas transforman el ambiente"
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Explicar el territorio como construcción social",
+            "Usar distintas escalas de análisis",
+            "Evaluar casos de justicia territorial y ambiental",
+            "Reconocer formas de participación local"
+          ]
         },
         {
           "tipo": "recuadro",
-          "titulo": "Propósito",
+          "titulo": "Territorio",
           "parrafos": [
-            "Analizarás la estructura político-administrativa de Chile y evaluarás tensiones entre desarrollo productivo, equidad regional y sustentabilidad."
+            "Es un espacio **habitado, usado, nombrado y disputado**. Incluye naturaleza y también poder, economía y cultura."
           ]
         }
       ]
     },
     {
       "numero": 2,
-      "tituloCorto": "Organización político-administrativa de Chile",
-      "subtituloIndice": "Concepto",
-      "textoVoz": "Organización político-administrativa de Chile. Módulo 2 · Derechos Humanos, Participación y Territorio.",
+      "tituloCorto": "Un espacio que se construye",
+      "subtituloIndice": "Naturaleza y sociedad",
+      "textoVoz": "Los territorios cambian porque cambian las relaciones que los forman.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Organización político-administrativa de Chile"
+          "texto": "Tres tipos de relaciones"
         },
         {
-          "tipo": "subtitulo_h3",
-          "texto": "Niveles territoriales del Estado unitario"
-        },
-        {
-          "tipo": "tabla",
-          "columnas": [
-            "Nivel",
-            "Autoridad electa / clave",
-            "Funciones principales"
-          ],
-          "filas": [
-            [
-              "Nacional",
-              "Presidencia y Congreso Nacional",
-              "Leyes generales, defensa, presupuesto y políticas nacionales"
-            ],
-            [
-              "Regional (16 regiones)",
-              "Gobernador/a Regional y Consejo Regional (CORE)",
-              "Desarrollo regional, inversión territorial y planificación"
-            ],
-            [
-              "Comunal (346 comunas)",
-              "Alcalde/sa y Concejo Municipal",
-              "Aseo, tránsito local, áreas verdes, permisos y apoyo comunitario"
+          "tipo": "figura",
+          "figura": {
+            "tipo": "esquema_conceptos",
+            "rotulo": "Lo que da forma a un lugar",
+            "pie": "Suelen actuar al mismo tiempo.",
+            "nodos": [
+              {
+                "titulo": "Políticas",
+                "detalle": "Límites, leyes, servicios"
+              },
+              {
+                "titulo": "Económicas",
+                "detalle": "Trabajo, comercio, recursos"
+              },
+              {
+                "titulo": "Socioculturales",
+                "detalle": "Identidad, memoria, costumbres"
+              }
             ]
+          }
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 1 · Un puerto",
+          "enunciado": "Una caleta se convierte en puerto industrial.",
+          "pasos": [
+            "Llegan empresas y empleo.",
+            "Cambian el paisaje y el precio del suelo.",
+            "Los pescadores pierden espacio.",
+            "El relieve es casi el mismo; el **territorio**, no."
           ]
         },
         {
           "tipo": "parrafo",
-          "texto": "Chile es un Estado unitario cuya administración busca avanzar hacia una mayor descentralización, transfiriendo competencias y recursos a los gobiernos regionales para reducir brechas entre la capital y las regiones."
+          "texto": "La idea de territorio también ha cambiado en Chile: fue espacio de vida de pueblos originarios, dominio de la Corona y, luego, superficie del Estado nacional."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Un cambio de nombre de calle modifica el territorio?",
+          "respuesta": "Puede modificar su significado: muestra qué se recuerda y quién decide."
         }
       ]
     },
     {
       "numero": 3,
-      "tituloCorto": "Ejemplo guiado: analizar un conflicto territorial",
-      "subtituloIndice": "Ejemplo",
-      "textoVoz": "Ejemplo guiado: analizar un conflicto territorial. Módulo 2 · Derechos Humanos, Participación y Territorio.",
+      "tituloCorto": "Escalas conectadas",
+      "subtituloIndice": "Del barrio al planeta",
+      "textoVoz": "Un problema local puede tener causas nacionales o globales.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Ejemplo guiado: analizar un conflicto territorial"
+          "texto": "Mirar en varios niveles"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "El cobre y una ciudad minera",
+            "pie": "El efecto también puede ir de lo local a lo global.",
+            "pasos": [
+              {
+                "etiqueta": "Global",
+                "expresion": "Baja el precio del cobre",
+                "detalle": "Mercado mundial"
+              },
+              {
+                "etiqueta": "Nacional",
+                "expresion": "Disminuyen ingresos del Estado",
+                "detalle": "Presupuesto"
+              },
+              {
+                "etiqueta": "Local",
+                "expresion": "Se pierden empleos",
+                "detalle": "Comercio y familias"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "**Multiescalar** significa considerar varios niveles a la vez. Si solo miras el barrio, puedes culpar a quien no causó el problema."
         },
         {
           "tipo": "ejemplo",
-          "kicker": "Uso del agua en una cuenca agrícola",
-          "enunciado": "En una cuenca con sequía prolongada compiten el consumo humano rural, la agricultura familiar y grandes proyectos extractivos.",
+          "kicker": "Ejemplo 2 · La falta de agua",
+          "enunciado": "Un pueblo recibe agua en camiones.",
           "pasos": [
-            "Paso 1: Identifica los actores territoriales (comunidades locales, municipios, empresas y Estado).",
-            "Paso 2: Reconoce las dimensiones en tensión: económica (empleo e inversión), social (acceso al agua potable) y ambiental (caudal ecológico).",
-            "Paso 3: Evalúa vías de solución: prioridad legal al consumo humano, ordenamiento territorial y mesas de gobernanza de cuenca.",
-            "Conclusión: Planificar el territorio exige equilibrar desarrollo económico, justicia social y límites ecológicos."
+            "Local: pozos secos.",
+            "Regional: muchos derechos de uso en la misma cuenca.",
+            "Global: cambio climático.",
+            "La solución necesita **acciones en varios niveles**."
           ]
         }
       ]
     },
     {
       "numero": 4,
-      "tituloCorto": "Práctica territorial",
-      "subtituloIndice": "Practica",
-      "textoVoz": "Práctica territorial. Módulo 2 · Derechos Humanos, Participación y Territorio.",
+      "tituloCorto": "Cómo se administra Chile",
+      "subtituloIndice": "Un país unitario",
+      "textoVoz": "El Estado es uno solo, pero sus tareas se distribuyen.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Práctica territorial"
+          "texto": "Autoridades por nivel"
         },
         {
-          "tipo": "subtitulo_h3",
-          "texto": "Examina la geografía ciudadana"
+          "tipo": "tabla",
+          "columnas": [
+            "Nivel",
+            "Autoridad",
+            "Tarea principal"
+          ],
+          "filas": [
+            [
+              "País",
+              "Presidente o Presidenta",
+              "Gobierno y administración del Estado"
+            ],
+            [
+              "Región",
+              "Gobernador o Gobernadora Regional, electa",
+              "Desarrollo regional"
+            ],
+            [
+              "Región",
+              "Delegado o Delegada Presidencial, designada",
+              "Representa al Presidente"
+            ],
+            [
+              "Comuna",
+              "Alcalde o Alcaldesa y concejo",
+              "Servicios y desarrollo local"
+            ]
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Chile tiene **16 regiones**. Los gobernadores regionales se eligen por votación desde 2021."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El **Plan Regulador Comunal** indica qué se puede construir y dónde: viviendas, industrias, áreas verdes o zonas de riesgo."
         },
         {
           "tipo": "pausa_reflexiva",
-          "pregunta": "Desafío 1: Señala dos problemas que genera el exceso de centralización en un país largo y diverso como Chile.",
-          "respuesta": "Orientación: Piensa en acceso a especialistas de salud, empleo y decisiones locales."
-        },
-        {
-          "tipo": "pausa_reflexiva",
-          "pregunta": "Desafío 2: Distingue la función del Gobernador Regional frente a la del Alcalde en tu comuna.",
-          "respuesta": "Orientación: Compara escala regional de inversión frente a gestión directa de servicios locales."
+          "pregunta": "¿A quién pides arreglar una luminaria de tu plaza?",
+          "respuesta": "Al municipio, que está a cargo del espacio público local."
         }
       ]
     },
     {
       "numero": 5,
-      "tituloCorto": "Cierre y vocabulario clave",
-      "subtituloIndice": "Cierre",
-      "textoVoz": "Cierre y vocabulario clave. Módulo 2 · Derechos Humanos, Participación y Territorio.",
+      "tituloCorto": "Descentralizar",
+      "subtituloIndice": "Acercar las decisiones",
+      "textoVoz": "Descentralizar es traspasar poder, no solo oficinas.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Cierre y vocabulario clave"
+          "texto": "Tres aspectos"
         },
         {
-          "tipo": "subtitulo_h3",
-          "texto": "Conceptos clave"
+          "tipo": "tabla",
+          "columnas": [
+            "Aspecto",
+            "Pregunta"
+          ],
+          "filas": [
+            [
+              "Político",
+              "¿La región elige a sus autoridades?"
+            ],
+            [
+              "Administrativo",
+              "¿Puede gestionar servicios?"
+            ],
+            [
+              "Fiscal",
+              "¿Decide sobre recursos?"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Una posta que espera",
+          "enunciado": "Una región necesita una posta rural.",
+          "pasos": [
+            "La autoridad local conoce la urgencia.",
+            "El dinero se aprueba en Santiago y tarda dos años.",
+            "Hay elección de autoridades, pero poca **autonomía fiscal**."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Descentralizar no resuelve todo",
+          "parrafos": [
+            "Se necesitan capacidades, control y solidaridad entre regiones. Sin eso, las más ricas podrían avanzar mucho más."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué puede favorecer la participación?",
+          "respuesta": "Porque la decisión está más cerca y es más fácil proponer y controlar."
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Justicia territorial y ambiental",
+      "subtituloIndice": "Quién gana y quién carga",
+      "textoVoz": "La distribución de beneficios y daños no es neutral.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Cuatro preguntas"
         },
         {
           "tipo": "lista_numerada",
           "items": [
-            "Territorio: espacio geográfico apropiado, organizado y significado por una comunidad y un Estado.",
-            "Descentralización: traspaso de poder de decisión y recursos desde el nivel central hacia regiones y municipios.",
-            "Ordenamiento territorial: planificación pública del uso del suelo para armonizar vivienda, industria y naturaleza.",
-            "Conflicto socioambiental: disputa entre actores por el acceso, uso o impacto sobre recursos naturales."
+            "¿Quién recibe los beneficios?",
+            "¿Quién vive con los daños?",
+            "¿Quién fue consultado?",
+            "¿Se reconocen su cultura y sus derechos?"
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Una zona industrial",
+          "enunciado": "Una comuna reúne termoeléctricas y vertederos.",
+          "pasos": [
+            "La energía abastece a todo el país.",
+            "Las enfermedades se concentran allí.",
+            "El beneficio se reparte y el **daño se concentra**."
+          ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La **justicia ambiental** revisa esa desigualdad. La **justicia territorial** mira también vivienda, transporte, áreas verdes y servicios."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Basta con compensar con dinero?",
+          "respuesta": "No siempre. También importa reducir el daño, participar y proteger la salud."
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Pueblos y población",
+      "subtituloIndice": "Identidad y cambios demográficos",
+      "textoVoz": "Las políticas deben considerar quiénes habitan el territorio.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Territorio como vida"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Para el pueblo **kawésqar**, el mar y los canales australes son camino, alimento y memoria. Reducir ese vínculo a una propiedad impide comprender muchos conflictos."
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Una población que envejece"
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · Planificar con datos",
+          "enunciado": "En una comuna de 20 000 habitantes, los mayores de 65 pasan de 2000 a 3600.",
+          "pasos": [
+            "Antes: 2000 / 20 000 = 10 %.",
+            "Ahora: 3600 / 20 000 = 18 %.",
+            "Se necesitan más asientos, veredas seguras, salud y cuidados.",
+            "Un cambio de población **exige cambiar el territorio**."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿El envejecimiento es solo un asunto de familias?",
+          "respuesta": "No. También requiere servicios públicos, transporte y espacios adecuados."
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Participar donde vives",
+      "subtituloIndice": "Escuela, barrio y comuna",
+      "textoVoz": "Participar de verdad es poder influir.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Una escalera"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "De la foto a la decisión",
+            "pie": "Mientras más alto, mayor influencia.",
+            "pasos": [
+              {
+                "etiqueta": "Aparente",
+                "expresion": "Te invitan, pero no te escuchan",
+                "detalle": "Foto o adorno"
+              },
+              {
+                "etiqueta": "Consulta",
+                "expresion": "Opinas y se considera",
+                "detalle": "Encuesta con respuesta"
+              },
+              {
+                "etiqueta": "Decisión compartida",
+                "expresion": "Resuelves junto a otros",
+                "detalle": "Proyecto común"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En la escuela existen el **centro de estudiantes** y el **consejo escolar**. Además, los establecimientos reconocidos por el Estado deben tener un plan de formación ciudadana."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 6 · Una buena pregunta",
+          "enunciado": "Un grupo quiere investigar el río de su comuna.",
+          "pasos": [
+            "«¿Por qué hay contaminación?» es muy amplia.",
+            "«¿Cómo cambió la basura en la ribera entre marzo y junio?» precisa lugar y tiempo.",
+            "Una pregunta delimitada permite **reunir evidencia**."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Cómo saber si tu participación fue real?",
+          "respuesta": "Pregunta qué cambió gracias a tu opinión y si te explicaron la decisión."
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Errores frecuentes y síntesis",
+      "subtituloIndice": "Lo esencial antes de practicar",
+      "textoVoz": "Revisa las confusiones comunes y las ideas que debes dominar.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Confusiones comunes"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Error",
+            "Corrección"
+          ],
+          "filas": [
+            [
+              "Territorio es solo relieve",
+              "Incluye relaciones sociales y poder"
+            ],
+            [
+              "Lo local tiene causas locales",
+              "Puede haber causas en otras escalas"
+            ],
+            [
+              "Gobernador y delegado son lo mismo",
+              "Uno es electo; el otro, designado"
+            ],
+            [
+              "Descentralizar es mudar oficinas",
+              "Es traspasar decisiones y recursos"
+            ],
+            [
+              "Estar presente es participar",
+              "Participar es poder influir"
+            ]
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Cinco ideas para recordar"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "El territorio se construye.",
+            "Las escalas están conectadas.",
+            "La descentralización necesita recursos y control.",
+            "Los daños no deben concentrarse en los mismos grupos.",
+            "La participación real influye en la decisión."
           ]
         }
       ]

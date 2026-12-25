@@ -1,0 +1,3398 @@
+{
+ "curso": "3m",
+ "asignatura": "educacion-ciudadana",
+ "preguntas": [
+  {
+   "id": "3m-edc-oa1-001",
+   "oaId": "edc-3m-oa1",
+   "familia": "soberania-popular",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "basico",
+   "enunciado": "¿Qué significa que en una democracia exista soberanía popular?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Que gobierna la persona más popular del país."
+    },
+    {
+     "id": "B",
+     "texto": "Que las leyes se aplican solo a quienes votaron."
+    },
+    {
+     "id": "C",
+     "texto": "Que el poder político proviene del pueblo."
+    },
+    {
+     "id": "D",
+     "texto": "Que las autoridades mandan sin límites tras ser electas."
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "La ciudadanía es el origen del poder: lo ejerce al elegir representantes y al decidir en plebiscitos.",
+   "pistas": [
+    "Separa la palabra «soberanía» de «fama».",
+    "Pregúntate de quién nace el poder.",
+    "Piensa en para qué sirve una elección."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º medio (MINEDUC, 2026), pág. 8"
+  },
+  {
+   "id": "3m-edc-oa1-002",
+   "oaId": "edc-3m-oa1",
+   "familia": "estado-derecho",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "Una alcaldesa ordena cerrar un diario local porque la criticó. La ley no le da esa facultad. ¿Qué principio vulnera de forma más directa?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "El Estado de derecho"
+    },
+    {
+     "id": "B",
+     "texto": "La alternancia en el poder"
+    },
+    {
+     "id": "C",
+     "texto": "La descentralización"
+    },
+    {
+     "id": "D",
+     "texto": "El voto secreto"
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "La autoridad solo puede hacer lo que la ley le permite. Además, el cierre afecta la libertad de expresión.",
+   "pistas": [
+    "Busca el dato sobre lo que la ley permite.",
+    "¿Está la autoridad por encima de las normas?",
+    "El principio exige que todos se sometan a la ley."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º medio (MINEDUC, 2026), págs. 12 y 17"
+  },
+  {
+   "id": "3m-edc-oa1-003",
+   "oaId": "edc-3m-oa1",
+   "familia": "estado-y-democracia",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "¿Cuál afirmación distingue correctamente Estado y democracia?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Estado y democracia son nombres distintos de una misma institución."
+    },
+    {
+     "id": "B",
+     "texto": "La democracia es el territorio; el Estado es la población que vive en él."
+    },
+    {
+     "id": "C",
+     "texto": "El Estado existe solo durante los años en que hay elecciones."
+    },
+    {
+     "id": "D",
+     "texto": "El Estado ejerce el poder; la democracia es una forma de ejercerlo."
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "Puede existir un Estado autoritario. La democracia agrega participación, derechos y límites al poder.",
+   "pistas": [
+    "Piensa en un país con dictadura: ¿tiene Estado?",
+    "Uno es una institución; la otra, un modo de gobernar.",
+    "Revisa qué opción conserva esa diferencia."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º medio (MINEDUC, 2026), pág. 16"
+  },
+  {
+   "id": "3m-edc-oa1-004",
+   "oaId": "edc-3m-oa1",
+   "familia": "libertades-indice",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "Un país realiza elecciones cada cuatro años, pero encarcela a periodistas y prohíbe reunirse. ¿Qué se puede concluir?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Es una democracia plena, porque hay elecciones periódicas."
+    },
+    {
+     "id": "B",
+     "texto": "Su democracia es deficiente en libertades civiles."
+    },
+    {
+     "id": "C",
+     "texto": "No tiene Estado, porque restringe la prensa."
+    },
+    {
+     "id": "D",
+     "texto": "Su cultura política es sólida, porque se vota seguido."
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "La calidad de una democracia se evalúa con varios criterios: elecciones, libertades, participación, gobierno y cultura política.",
+   "pistas": [
+    "Compara lo que el país cumple y lo que no.",
+    "¿Basta un solo criterio?",
+    "Prensa y reunión pertenecen a un mismo grupo de derechos."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º medio (MINEDUC, 2026), págs. 12 y 13"
+  },
+  {
+   "id": "3m-edc-oa1-005",
+   "oaId": "edc-3m-oa1",
+   "familia": "modelos-ciudadania",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "basico",
+   "enunciado": "¿Qué idea aportó la antigua Roma al concepto de ciudadanía?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Una condición legal, con derechos y obligaciones"
+    },
+    {
+     "id": "B",
+     "texto": "El voto de todas las personas mayores de 18 años"
+    },
+    {
+     "id": "C",
+     "texto": "La igualdad política de mujeres y personas esclavizadas"
+    },
+    {
+     "id": "D",
+     "texto": "La ciudadanía digital y ambiental"
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "Grecia destacó la participación en la polis; Roma, la condición jurídica. La ciudadanía moderna une ambas.",
+   "pistas": [
+    "Un modelo es político y el otro, jurídico.",
+    "Roma se asocia al derecho.",
+    "Descarta lo que es propio de los últimos siglos."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º medio (MINEDUC, 2026), pág. 14"
+  },
+  {
+   "id": "3m-edc-oa1-006",
+   "oaId": "edc-3m-oa1",
+   "familia": "derechos-deberes",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "Un estudiante exige que respeten su opinión, pero interrumpe y se burla de los demás. ¿Qué relación olvida?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Los derechos se obtienen solo después de cumplir todos los deberes."
+    },
+    {
+     "id": "B",
+     "texto": "Los deberes corresponden solo a las autoridades."
+    },
+    {
+     "id": "C",
+     "texto": "Mis derechos conllevan el deber de respetar los ajenos."
+    },
+    {
+     "id": "D",
+     "texto": "Expresar una opinión es un deber, no un derecho."
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "La convivencia requiere reciprocidad: proteger la libertad propia supone cuidar la de otros.",
+   "pistas": [
+    "Mira qué exige y qué hace.",
+    "¿Podrían opinar todos si cada uno actuara así?",
+    "Busca la opción que habla de reciprocidad."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º medio (MINEDUC, 2026), pág. 15"
+  },
+  {
+   "id": "3m-edc-oa1-007",
+   "oaId": "edc-3m-oa1",
+   "familia": "desafeccion",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "basico",
+   "enunciado": "¿Qué es la desafección política?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "El triunfo de un partido opositor en una elección"
+    },
+    {
+     "id": "B",
+     "texto": "El alejamiento de la ciudadanía respecto de la política"
+    },
+    {
+     "id": "C",
+     "texto": "El debate entre candidatos con ideas distintas"
+    },
+    {
+     "id": "D",
+     "texto": "La renuncia de una autoridad por motivos de salud"
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "Se manifiesta en desconfianza, desinterés y menor participación. Puede debilitar la legitimidad de las instituciones.",
+   "pistas": [
+    "Piensa en «afecto» y su contrario.",
+    "Es un fenómeno de muchas personas.",
+    "Se relaciona con la abstención."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º medio (MINEDUC, 2026), págs. 22 y 23"
+  },
+  {
+   "id": "3m-edc-oa1-008",
+   "oaId": "edc-3m-oa1",
+   "familia": "corrupcion",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "Una funcionaria contrata a la empresa de su hermano sin comparar precios. ¿Por qué este hecho daña la democracia?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Las empresas privadas tienen prohibido trabajar con el Estado."
+    },
+    {
+     "id": "B",
+     "texto": "Todo trabajador del Estado debe carecer de familia empresaria."
+    },
+    {
+     "id": "C",
+     "texto": "El hermano obtuvo menos dinero del que correspondía."
+    },
+    {
+     "id": "D",
+     "texto": "Usa un cargo público para un beneficio particular."
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "La corrupción es abusar del poder en provecho propio o de cercanos. Desvía recursos y destruye la confianza.",
+   "pistas": [
+    "Identifica quién gana y con qué poder.",
+    "El problema no es contratar, sino cómo se hace.",
+    "Compara interés general e interés particular."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º medio (MINEDUC, 2026), pág. 26"
+  },
+  {
+   "id": "3m-edc-oa1-009",
+   "oaId": "edc-3m-oa1",
+   "familia": "polarizacion-algoritmo",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "Una red social muestra a Camila casi solo publicaciones que coinciden con sus ideas. ¿Qué riesgo democrático genera?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Pierde el derecho a voto en las próximas elecciones."
+    },
+    {
+     "id": "B",
+     "texto": "Puede creer que casi todos piensan como ella."
+    },
+    {
+     "id": "C",
+     "texto": "Recibe una muestra equilibrada de la opinión del país."
+    },
+    {
+     "id": "D",
+     "texto": "Queda obligada por ley a compartir esas publicaciones."
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "Al filtrar contenidos afines, el algoritmo puede distorsionar la percepción y favorecer posturas extremas.",
+   "pistas": [
+    "¿Qué deja de ver Camila?",
+    "Piensa en una ventana que muestra un solo lado.",
+    "El riesgo afecta su percepción de la sociedad."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º medio (MINEDUC, 2026), págs. 30 y 31"
+  },
+  {
+   "id": "3m-edc-oa1-010",
+   "oaId": "edc-3m-oa1",
+   "familia": "abstencion-datos",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "En una comuna hay 40 000 personas habilitadas y votan 26 000. ¿Cuál fue el porcentaje de abstención?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "65 %"
+    },
+    {
+     "id": "B",
+     "texto": "26 %"
+    },
+    {
+     "id": "C",
+     "texto": "14 %"
+    },
+    {
+     "id": "D",
+     "texto": "35 %"
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "No votaron 14 000 personas. 14 000 / 40 000 = 0,35, es decir, 35 %.",
+   "pistas": [
+    "Primero calcula cuántas personas no votaron.",
+    "Divide ese número por el total de habilitadas.",
+    "Multiplica por 100."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º medio (MINEDUC, 2026), pág. 23"
+  },
+  {
+   "id": "3m-edc-oa1-e001",
+   "oaId": "edc-3m-oa1",
+   "familia": "mayoria-limites",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "Una mayoría parlamentaria propone quitar el voto a un grupo religioso. ¿Por qué sería contrario a la democracia?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Las leyes necesitan siempre el acuerdo de todos los habitantes."
+    },
+    {
+     "id": "B",
+     "texto": "Los grupos religiosos deben gobernar por turnos."
+    },
+    {
+     "id": "C",
+     "texto": "La mayoría no puede suprimir derechos fundamentales."
+    },
+    {
+     "id": "D",
+     "texto": "El Parlamento carece de facultades para dictar leyes."
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "La democracia combina decisión de la mayoría con igualdad y protección de las minorías.",
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º medio (MINEDUC, 2026), págs. 10 a 13"
+  },
+  {
+   "id": "3m-edc-oa1-e002",
+   "oaId": "edc-3m-oa1",
+   "familia": "constitucion-funcion",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "¿Cuál es una función central de la Constitución en una democracia?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Organizar y limitar el poder del Estado"
+    },
+    {
+     "id": "B",
+     "texto": "Indicar por qué partido se debe votar"
+    },
+    {
+     "id": "C",
+     "texto": "Fijar el precio de los productos básicos"
+    },
+    {
+     "id": "D",
+     "texto": "Reemplazar a los tribunales en los juicios"
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "La Constitución establece órganos, derechos y límites que obligan también a quienes gobiernan.",
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º medio (MINEDUC, 2026), pág. 17"
+  },
+  {
+   "id": "3m-edc-oa1-e003",
+   "oaId": "edc-3m-oa1",
+   "familia": "desafios-interrelacion",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "Un grupo narcotraficante soborna a policías y amenaza a dirigentes vecinales. ¿Qué muestra este caso?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Que el narcotráfico es solo un problema de salud"
+    },
+    {
+     "id": "B",
+     "texto": "Que la corrupción aumenta la confianza pública"
+    },
+    {
+     "id": "C",
+     "texto": "Que violencia y corrupción pueden reforzarse entre sí"
+    },
+    {
+     "id": "D",
+     "texto": "Que la participación vecinal causa el delito"
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "Los riesgos para la democracia suelen relacionarse: uno facilita la aparición del otro.",
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º medio (MINEDUC, 2026), págs. 20 a 29"
+  },
+  {
+   "id": "3m-edc-oa2-001",
+   "oaId": "edc-3m-oa2",
+   "familia": "acceso-justicia",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "basico",
+   "enunciado": "¿Qué significa tener acceso a la justicia?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Poder defender los derechos ante instituciones imparciales"
+    },
+    {
+     "id": "B",
+     "texto": "Ganar todos los juicios que una persona inicie"
+    },
+    {
+     "id": "C",
+     "texto": "Elegir personalmente al juez que resolverá el caso"
+    },
+    {
+     "id": "D",
+     "texto": "Resolver los conflictos por cuenta propia y sin tribunales"
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "No basta con que un derecho esté escrito: debe existir una vía real para reclamarlo.",
+   "pistas": [
+    "Distingue proceso y resultado.",
+    "¿Qué necesitas para que un derecho sea efectivo?",
+    "Imparcial significa que no favorece a ninguna parte."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º medio (MINEDUC, 2026), pág. 48"
+  },
+  {
+   "id": "3m-edc-oa2-002",
+   "oaId": "edc-3m-oa2",
+   "familia": "niveles-poder-judicial",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "basico",
+   "enunciado": "¿Qué órgano encabeza el Poder Judicial en Chile?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "El Ministerio Público"
+    },
+    {
+     "id": "B",
+     "texto": "El Congreso Nacional"
+    },
+    {
+     "id": "C",
+     "texto": "La Corte de Apelaciones de Santiago"
+    },
+    {
+     "id": "D",
+     "texto": "La Corte Suprema"
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "La Corte Suprema está en la cima. Bajo ella están las Cortes de Apelaciones y, en la base, los tribunales que conocen primero cada caso.",
+   "pistas": [
+    "Busca el nivel más alto, no el intermedio.",
+    "Descarta a quien investiga y a quien legisla.",
+    "Su nombre indica su posición."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º medio (MINEDUC, 2026), pág. 50"
+  },
+  {
+   "id": "3m-edc-oa2-003",
+   "oaId": "edc-3m-oa2",
+   "familia": "roles-proceso-penal",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "En un juicio por robo, ¿qué función cumple el Ministerio Público?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Defender gratis a la persona acusada"
+    },
+    {
+     "id": "B",
+     "texto": "Investigar el hecho y presentar la acusación"
+    },
+    {
+     "id": "C",
+     "texto": "Dictar la sentencia al final del juicio"
+    },
+    {
+     "id": "D",
+     "texto": "Administrar la cárcel donde se cumple la pena"
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "Separar a quien acusa, a quien defiende y a quien juzga protege la imparcialidad.",
+   "pistas": [
+    "Hay tres roles: acusar, defender y juzgar.",
+    "También se le llama Fiscalía.",
+    "¿Quién reúne las pruebas del delito?"
+   ],
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º medio (MINEDUC, 2026), pág. 52"
+  },
+  {
+   "id": "3m-edc-oa2-004",
+   "oaId": "edc-3m-oa2",
+   "familia": "defensa-publica",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "Tomás está imputado por un delito y no puede pagar un abogado. ¿Qué corresponde?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Recibe defensa de la Defensoría Penal Pública."
+    },
+    {
+     "id": "B",
+     "texto": "Enfrenta el juicio sin abogado, porque la defensa es optativa."
+    },
+    {
+     "id": "C",
+     "texto": "Es defendido por el mismo fiscal que lo acusa."
+    },
+    {
+     "id": "D",
+     "texto": "Es declarado culpable por no presentar una defensa."
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "Sin defensa pública, la igualdad ante la ley dependería del dinero de cada persona.",
+   "pistas": [
+    "Piensa en la igualdad ante la ley.",
+    "¿Qué organismo se creó para estos casos?",
+    "No es el mismo que investiga."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º medio (MINEDUC, 2026), págs. 52 y 53"
+  },
+  {
+   "id": "3m-edc-oa2-005",
+   "oaId": "edc-3m-oa2",
+   "familia": "presuncion-inocencia",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "Un video viral acusa a un vecino de un robo. Aún no hay juicio. ¿Qué actitud respeta sus garantías?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Publicar su dirección para que el barrio se proteja."
+    },
+    {
+     "id": "B",
+     "texto": "Darlo por culpable, porque el video tiene miles de vistas."
+    },
+    {
+     "id": "C",
+     "texto": "Tratarlo como inocente mientras no haya condena."
+    },
+    {
+     "id": "D",
+     "texto": "Exigirle que demuestre que no lo hizo."
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "La presunción de inocencia rige hasta una sentencia. Protege frente a errores y juicios apresurados.",
+   "pistas": [
+    "Fíjate en la etapa del caso.",
+    "¿Quién debe probar?",
+    "Un video puede ser un antecedente, no una condena."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º medio (MINEDUC, 2026), págs. 50 a 53"
+  },
+  {
+   "id": "3m-edc-oa2-006",
+   "oaId": "edc-3m-oa2",
+   "familia": "debido-proceso",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "Un tribunal condena a una mujer sin permitirle presentar testigos ni conocer las pruebas. ¿Qué falla principalmente?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Faltó una votación popular sobre su culpabilidad."
+    },
+    {
+     "id": "B",
+     "texto": "Se vulneró el debido proceso."
+    },
+    {
+     "id": "C",
+     "texto": "El juicio debió ser secreto de principio a fin."
+    },
+    {
+     "id": "D",
+     "texto": "Debió juzgarla la misma policía que la detuvo."
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "Un juicio justo permite conocer la acusación, defenderse, presentar pruebas y recibir una decisión fundada.",
+   "pistas": [
+    "Haz una lista de lo que no se le permitió.",
+    "¿Pudo defenderse de verdad?",
+    "Busca el nombre del conjunto de garantías."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º medio (MINEDUC, 2026), pág. 50"
+  },
+  {
+   "id": "3m-edc-oa2-007",
+   "oaId": "edc-3m-oa2",
+   "familia": "tribunal-competente",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "Una trabajadora fue despedida sin que le pagaran su sueldo. ¿A qué tribunal corresponde su caso?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Tribunal Ambiental"
+    },
+    {
+     "id": "B",
+     "texto": "Tribunal de Juicio Oral en lo Penal"
+    },
+    {
+     "id": "C",
+     "texto": "Juzgado de Familia"
+    },
+    {
+     "id": "D",
+     "texto": "Juzgado de Letras del Trabajo"
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "Los tribunales se especializan según la materia. Un conflicto entre trabajadora y empleador es laboral.",
+   "pistas": [
+    "Identifica la materia del conflicto.",
+    "No es un delito ni un asunto familiar.",
+    "El nombre del tribunal contiene la pista."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º medio (MINEDUC, 2026), pág. 50"
+  },
+  {
+   "id": "3m-edc-oa2-008",
+   "oaId": "edc-3m-oa2",
+   "familia": "tribunal-ambiental",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "basico",
+   "enunciado": "¿Qué casos resuelven los tribunales ambientales?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Infracciones de tránsito dentro de un parque nacional"
+    },
+    {
+     "id": "B",
+     "texto": "Controversias por daños o decisiones ambientales"
+    },
+    {
+     "id": "C",
+     "texto": "Conflictos familiares en zonas rurales del país"
+    },
+    {
+     "id": "D",
+     "texto": "Reclamos por el resultado de una elección"
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "Fueron creados por ley en 2012 y existen tres, con sede en Antofagasta, Santiago y Valdivia.",
+   "pistas": [
+    "Su nombre señala la materia.",
+    "No importa dónde ocurre, sino sobre qué trata.",
+    "Piensa en contaminación o permisos de proyectos."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º medio (MINEDUC, 2026), pág. 51"
+  },
+  {
+   "id": "3m-edc-oa2-009",
+   "oaId": "edc-3m-oa2",
+   "familia": "juicio-oral",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "¿Qué ventaja aporta que un juicio oral sea público?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "El público asistente vota la sentencia al terminar."
+    },
+    {
+     "id": "B",
+     "texto": "Los testigos evitan responder preguntas incómodas."
+    },
+    {
+     "id": "C",
+     "texto": "La sentencia se dicta antes de escuchar las pruebas."
+    },
+    {
+     "id": "D",
+     "texto": "La ciudadanía puede controlar cómo se imparte justicia."
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "La oralidad y la publicidad permiten escuchar directamente la evidencia y dan transparencia.",
+   "pistas": [
+    "Público significa que se puede observar.",
+    "¿Quién decide el caso?",
+    "Relaciona publicidad con transparencia."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º medio (MINEDUC, 2026), pág. 56"
+  },
+  {
+   "id": "3m-edc-oa2-010",
+   "oaId": "edc-3m-oa2",
+   "familia": "barreras-acceso",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "Una comunidad rural está a cuatro horas del tribunal más cercano y sin transporte. ¿Qué medida reduce mejor esa barrera?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Publicar las leyes en un sitio web nacional"
+    },
+    {
+     "id": "B",
+     "texto": "Exigir que cada trámite se haga en la capital"
+    },
+    {
+     "id": "C",
+     "texto": "Llevar atención jurídica periódica a la localidad"
+    },
+    {
+     "id": "D",
+     "texto": "Reducir los días de atención del tribunal"
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "La igualdad ante la ley exige eliminar obstáculos reales: distancia, costos, idioma o falta de información.",
+   "pistas": [
+    "Nombra primero la barrera.",
+    "¿Qué opción acerca el servicio?",
+    "Una medida útil actúa sobre la causa."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º medio (MINEDUC, 2026), págs. 48, 49 y 52"
+  },
+  {
+   "id": "3m-edc-oa2-e001",
+   "oaId": "edc-3m-oa2",
+   "familia": "separacion-roles",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "¿Por qué el fiscal y el juez deben ser personas distintas?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Para que quien decide sea imparcial"
+    },
+    {
+     "id": "B",
+     "texto": "Para que el proceso sea más caro y lento"
+    },
+    {
+     "id": "C",
+     "texto": "Para que la persona acusada elija a ambos"
+    },
+    {
+     "id": "D",
+     "texto": "Para que ninguno necesite presentar pruebas"
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "Quien acusa ya tomó una posición. El tribunal debe evaluar las pruebas de ambas partes.",
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º medio (MINEDUC, 2026), págs. 50 y 52"
+  },
+  {
+   "id": "3m-edc-oa2-e002",
+   "oaId": "edc-3m-oa2",
+   "familia": "interes-publico",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "Una empresa cobra de más a 80 000 clientes. ¿Por qué puede ser un caso de interés público?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Porque la empresa pertenece necesariamente al Estado"
+    },
+    {
+     "id": "B",
+     "texto": "Porque los clientes prefieren mantenerlo en secreto"
+    },
+    {
+     "id": "C",
+     "texto": "Porque afecta derechos de una gran parte de la comunidad"
+    },
+    {
+     "id": "D",
+     "texto": "Porque los tribunales no atienden casos de una sola persona"
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "El interés público aparece cuando la vulneración o su importancia supera a las partes directas.",
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º medio (MINEDUC, 2026), págs. 54 y 55"
+  },
+  {
+   "id": "3m-edc-oa2-e003",
+   "oaId": "edc-3m-oa2",
+   "familia": "error-judicial",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "Una persona inocente pasó un año en prisión por un reconocimiento equivocado. ¿Qué lección institucional deja el caso?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "El sistema debe revisar sus errores y mejorar sus controles."
+    },
+    {
+     "id": "B",
+     "texto": "Toda investigación penal debería eliminarse del país."
+    },
+    {
+     "id": "C",
+     "texto": "Los testigos nunca aportan información útil al tribunal."
+    },
+    {
+     "id": "D",
+     "texto": "La defensa solo es necesaria para personas culpables."
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "El Proyecto Inocentes estudia casos así para prevenir nuevas condenas o prisiones injustas.",
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º medio (MINEDUC, 2026), pág. 53"
+  },
+  {
+   "id": "3m-edc-oa4-001",
+   "oaId": "edc-3m-oa4",
+   "familia": "oferta-demanda",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "basico",
+   "enunciado": "Una helada destruye gran parte de la cosecha de tomates y la demanda se mantiene. ¿Qué pasará probablemente con su precio?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Bajará, porque los agricultores trabajaron menos."
+    },
+    {
+     "id": "B",
+     "texto": "Quedará igual, porque el precio lo fija siempre el Estado."
+    },
+    {
+     "id": "C",
+     "texto": "Desaparecerá, porque nadie querrá comprar tomates."
+    },
+    {
+     "id": "D",
+     "texto": "Subirá, porque hay menos tomates disponibles."
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "Si la oferta disminuye y la demanda no cambia, la escasez presiona el precio al alza.",
+   "pistas": [
+    "¿Qué cambió: la oferta o la demanda?",
+    "Hay menos producto para la misma gente.",
+    "Piensa en un objeto escaso y muy buscado."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º medio (MINEDUC, 2026), pág. 62"
+  },
+  {
+   "id": "3m-edc-oa4-002",
+   "oaId": "edc-3m-oa4",
+   "familia": "funciones-estado",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "El Estado entrega un subsidio de arriendo a familias de bajos ingresos. ¿Qué función económica cumple?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Fiscalizadora"
+    },
+    {
+     "id": "B",
+     "texto": "Redistribuidora"
+    },
+    {
+     "id": "C",
+     "texto": "Estabilizadora"
+    },
+    {
+     "id": "D",
+     "texto": "Exportadora"
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "Con impuestos y subsidios, el Estado reduce desigualdades en los ingresos y oportunidades.",
+   "pistas": [
+    "¿A quién se dirige la ayuda?",
+    "No está controlando ni regulando precios.",
+    "Busca reducir una desigualdad."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º medio (MINEDUC, 2026), pág. 62"
+  },
+  {
+   "id": "3m-edc-oa4-003",
+   "oaId": "edc-3m-oa4",
+   "familia": "modelos-economicos",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "basico",
+   "enunciado": "En una economía, las empresas privadas producen, pero el Estado regula y ofrece salud y educación. ¿Qué modelo describe?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Mixto"
+    },
+    {
+     "id": "B",
+     "texto": "Centralizado"
+    },
+    {
+     "id": "C",
+     "texto": "De libre mercado puro"
+    },
+    {
+     "id": "D",
+     "texto": "De autoconsumo familiar"
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "Un modelo mixto combina iniciativa privada con regulación y provisión estatal.",
+   "pistas": [
+    "Identifica quiénes participan.",
+    "Hay dos actores importantes.",
+    "El nombre indica combinación."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º medio (MINEDUC, 2026), pág. 63"
+  },
+  {
+   "id": "3m-edc-oa4-004",
+   "oaId": "edc-3m-oa4",
+   "familia": "pobreza-multidimensional",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "Una familia gana sobre la línea de la pobreza, pero vive hacinada, sin agua potable y con niños fuera de la escuela. ¿Qué medición detecta mejor su situación?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "La pobreza por ingresos"
+    },
+    {
+     "id": "B",
+     "texto": "El Producto Interno Bruto"
+    },
+    {
+     "id": "C",
+     "texto": "La pobreza multidimensional"
+    },
+    {
+     "id": "D",
+     "texto": "La tasa de inflación"
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "Esta medición incluye carencias en educación, salud, vivienda, trabajo y redes, además del dinero.",
+   "pistas": [
+    "El ingreso no muestra el problema.",
+    "Cuenta cuántos tipos de carencia hay.",
+    "Busca la medida con varias dimensiones."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º medio (MINEDUC, 2026), págs. 64 y 65"
+  },
+  {
+   "id": "3m-edc-oa4-005",
+   "oaId": "edc-3m-oa4",
+   "familia": "salario-real",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "El sueldo de Rosa subió 4 % y los precios subieron 7 % en el mismo período. ¿Qué ocurrió con su salario real?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Aumentó 4 %: recibe más pesos que antes."
+    },
+    {
+     "id": "B",
+     "texto": "Disminuyó: ahora puede comprar menos."
+    },
+    {
+     "id": "C",
+     "texto": "Aumentó 11 %: se suman ambos porcentajes."
+    },
+    {
+     "id": "D",
+     "texto": "Se mantuvo: los precios no afectan al sueldo."
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "Los precios crecieron más que el sueldo. Aunque recibe más pesos, su poder adquisitivo bajó.",
+   "pistas": [
+    "Compara los dos porcentajes.",
+    "No mires los pesos, sino lo que compra con ellos.",
+    "¿Qué creció más rápido?"
+   ],
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º medio (MINEDUC, 2026), pág. 67"
+  },
+  {
+   "id": "3m-edc-oa4-006",
+   "oaId": "edc-3m-oa4",
+   "familia": "productividad",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "Una panadería hacía 200 panes por hora con 4 personas. Ahora hace 300 con las mismas 4. ¿Cómo cambió la producción por persona?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "De 200 a 300 panes por hora"
+    },
+    {
+     "id": "B",
+     "texto": "De 75 a 50 panes por hora"
+    },
+    {
+     "id": "C",
+     "texto": "De 4 a 8 panes por hora"
+    },
+    {
+     "id": "D",
+     "texto": "De 50 a 75 panes por hora"
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "200 / 4 = 50 y 300 / 4 = 75. La productividad laboral subió porque se produjo más con la misma cantidad de personas.",
+   "pistas": [
+    "Divide la producción por las personas.",
+    "Hazlo antes y después.",
+    "El número de trabajadores no cambió."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º medio (MINEDUC, 2026), pág. 66"
+  },
+  {
+   "id": "3m-edc-oa4-007",
+   "oaId": "edc-3m-oa4",
+   "familia": "tipos-impuesto",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "basico",
+   "enunciado": "¿Cuál de estos impuestos es directo?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "El IVA de una bebida"
+    },
+    {
+     "id": "B",
+     "texto": "El que grava las rentas de una persona"
+    },
+    {
+     "id": "C",
+     "texto": "El IVA de un cuaderno"
+    },
+    {
+     "id": "D",
+     "texto": "El impuesto específico a los combustibles"
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "Los directos se aplican a ingresos, utilidades o propiedades. Los indirectos se pagan al consumir.",
+   "pistas": [
+    "¿Se paga por ganar o por comprar?",
+    "Tres opciones se pagan al consumir.",
+    "Busca la que mira el ingreso."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º medio (MINEDUC, 2026), pág. 68"
+  },
+  {
+   "id": "3m-edc-oa4-008",
+   "oaId": "edc-3m-oa4",
+   "familia": "iva-regresivo",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "Dos personas compran lo mismo y pagan $19 000 de IVA. Una gana $500 000 y la otra, $1 900 000. ¿Para quién pesa más ese pago?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Para quien gana $1 900 000: paga más pesos."
+    },
+    {
+     "id": "B",
+     "texto": "Para ninguna: el mismo monto siempre pesa igual."
+    },
+    {
+     "id": "C",
+     "texto": "Para ambas por igual: cada una paga el 19 % de su sueldo."
+    },
+    {
+     "id": "D",
+     "texto": "Para quien gana $500 000: es el 3,8 % de su ingreso."
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "19 000 / 500 000 = 3,8 %. Para la otra persona es 19 000 / 1 900 000 = 1 %.",
+   "pistas": [
+    "El monto pagado es igual.",
+    "Divide el impuesto por cada ingreso.",
+    "Compara los porcentajes obtenidos."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º medio (MINEDUC, 2026), pág. 68"
+  },
+  {
+   "id": "3m-edc-oa4-009",
+   "oaId": "edc-3m-oa4",
+   "familia": "deber-abstencion",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "Un concejal debe votar un permiso para el negocio de su esposa. ¿Qué exige la probidad?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Votar a favor sin mencionar el parentesco"
+    },
+    {
+     "id": "B",
+     "texto": "Votar en contra para que nadie sospeche"
+    },
+    {
+     "id": "C",
+     "texto": "Abstenerse por conflicto de interés"
+    },
+    {
+     "id": "D",
+     "texto": "Pedir a su esposa que redacte el permiso"
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "Cuando un interés personal puede influir, la persona debe apartarse de la decisión.",
+   "pistas": [
+    "¿Hay un interés familiar en juego?",
+    "No importa si vota a favor o en contra.",
+    "La probidad cuida la imparcialidad."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º medio (MINEDUC, 2026), pág. 70"
+  },
+  {
+   "id": "3m-edc-oa4-010",
+   "oaId": "edc-3m-oa4",
+   "familia": "comercio-justo",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "¿Qué busca principalmente el comercio justo?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Mejores condiciones para productores desfavorecidos"
+    },
+    {
+     "id": "B",
+     "texto": "El precio más bajo posible para quien compra"
+    },
+    {
+     "id": "C",
+     "texto": "La producción más rápida, sin mirar sus efectos"
+    },
+    {
+     "id": "D",
+     "texto": "Eliminar todo intercambio entre países"
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "Combina precios dignos, respeto de derechos y cuidado ambiental.",
+   "pistas": [
+    "Pregunta quién tiene menos poder en el intercambio.",
+    "No es lo mismo que «barato».",
+    "Incluye criterios sociales y ambientales."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º medio (MINEDUC, 2026), págs. 72 y 73"
+  },
+  {
+   "id": "3m-edc-oa4-e001",
+   "oaId": "edc-3m-oa4",
+   "familia": "externalidad-regulacion",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "Una fábrica vierte residuos en un río y los costos los paga el pueblo vecino. ¿Qué acción del Estado corrige mejor el problema?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Pedir al pueblo que financie el tratamiento de los residuos"
+    },
+    {
+     "id": "B",
+     "texto": "Ocultar los datos para no afectar las ventas de la empresa"
+    },
+    {
+     "id": "C",
+     "texto": "Fiscalizar y exigir que la empresa se haga cargo del daño"
+    },
+    {
+     "id": "D",
+     "texto": "Bajar los impuestos de todas las fábricas sin condiciones"
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "El costo recae en terceros. Regular y fiscalizar permite que lo asuma quien lo provoca.",
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º medio (MINEDUC, 2026), págs. 62, 73 y 74"
+  },
+  {
+   "id": "3m-edc-oa4-e002",
+   "oaId": "edc-3m-oa4",
+   "familia": "transparencia-ley",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "Una vecina quiere saber cuánto gastó un servicio público en una obra. ¿Qué herramienta puede usar?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Una solicitud por la Ley de Transparencia"
+    },
+    {
+     "id": "B",
+     "texto": "Una denuncia ante el Juzgado de Familia"
+    },
+    {
+     "id": "C",
+     "texto": "Un reclamo en el Tribunal Ambiental"
+    },
+    {
+     "id": "D",
+     "texto": "Una declaración de intereses propia"
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "La ley obliga a publicar información y permite pedir la que no está disponible.",
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º medio (MINEDUC, 2026), págs. 70 y 71"
+  },
+  {
+   "id": "3m-edc-oa4-e003",
+   "oaId": "edc-3m-oa4",
+   "familia": "carga-tributaria",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "En un país con PIB de 200 unidades se recaudan 42 en impuestos. ¿Cuál es la carga tributaria?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "42 %"
+    },
+    {
+     "id": "B",
+     "texto": "4,8 %"
+    },
+    {
+     "id": "C",
+     "texto": "158 %"
+    },
+    {
+     "id": "D",
+     "texto": "21 %"
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "La carga tributaria compara la recaudación con el PIB: 42 / 200 = 0,21.",
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º medio (MINEDUC, 2026), págs. 68 y 69"
+  },
+  {
+   "id": "3m-edc-oa5-001",
+   "oaId": "edc-3m-oa5",
+   "familia": "universalidad",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "basico",
+   "enunciado": "¿Quiénes son titulares de derechos humanos?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Quienes tienen nacionalidad y sus papeles al día"
+    },
+    {
+     "id": "B",
+     "texto": "Todas las personas, sin ningún requisito"
+    },
+    {
+     "id": "C",
+     "texto": "Quienes cumplen todas las leyes de su país"
+    },
+    {
+     "id": "D",
+     "texto": "Quienes son mayores de edad y pueden votar"
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "Se basan en la dignidad humana, que no se gana ni se pierde.",
+   "pistas": [
+    "¿Se necesita un requisito para tener dignidad?",
+    "Descarta las opciones con condiciones.",
+    "Busca la que incluye a todos."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º medio (MINEDUC, 2026), págs. 38 y 40"
+  },
+  {
+   "id": "3m-edc-oa5-002",
+   "oaId": "edc-3m-oa5",
+   "familia": "generaciones",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "El derecho a vivir en un medioambiente libre de contaminación suele clasificarse como de:",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "tercera generación, por su carácter solidario"
+    },
+    {
+     "id": "B",
+     "texto": "primera generación, por ser una libertad política"
+    },
+    {
+     "id": "C",
+     "texto": "segunda generación, por ser un derecho laboral"
+    },
+    {
+     "id": "D",
+     "texto": "ninguna, porque protege solo a la naturaleza"
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "Los derechos de tercera generación requieren cooperación entre pueblos y Estados, como la paz o el ambiente sano.",
+   "pistas": [
+    "Primera: libertades. Segunda: igualdad.",
+    "¿Puede garantizarlo un país solo?",
+    "Piensa en la palabra «solidaridad»."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º medio (MINEDUC, 2026), pág. 38"
+  },
+  {
+   "id": "3m-edc-oa5-003",
+   "oaId": "edc-3m-oa5",
+   "familia": "interdependencia",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "Una niña no asiste a clases porque se enferma por falta de agua potable. ¿Qué característica de los derechos muestra?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Imprescriptibilidad"
+    },
+    {
+     "id": "B",
+     "texto": "Irrenunciabilidad"
+    },
+    {
+     "id": "C",
+     "texto": "Interdependencia"
+    },
+    {
+     "id": "D",
+     "texto": "No regresión"
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "La falta de agua afecta la salud y luego la educación. El ejercicio de un derecho depende de otros.",
+   "pistas": [
+    "¿Cuántos derechos se ven afectados?",
+    "Uno arrastra a los demás.",
+    "El nombre indica dependencia mutua."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º medio (MINEDUC, 2026), pág. 40"
+  },
+  {
+   "id": "3m-edc-oa5-004",
+   "oaId": "edc-3m-oa5",
+   "familia": "vulneracion-delito",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "Un vecino golpea a otro en una discusión. Según la distinción estudiada, ¿cómo se clasifica en principio?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Como vulneración de derechos humanos, porque hubo daño"
+    },
+    {
+     "id": "B",
+     "texto": "Como delito, porque lo cometió un particular"
+    },
+    {
+     "id": "C",
+     "texto": "Como un hecho sin importancia jurídica"
+    },
+    {
+     "id": "D",
+     "texto": "Como política pública, porque ocurrió en la calle"
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "El Estado responde por sus agentes y también si omite proteger. Entre particulares se trata de un delito.",
+   "pistas": [
+    "Pregunta quién realizó la acción.",
+    "¿Actuó como agente del Estado?",
+    "El daño existe en ambos casos: cambia el responsable."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º medio (MINEDUC, 2026), pág. 44"
+  },
+  {
+   "id": "3m-edc-oa5-005",
+   "oaId": "edc-3m-oa5",
+   "familia": "omision-estado",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "Una mujer denuncia amenazas varias veces y la institución nunca actúa. Luego es agredida. ¿Qué responsabilidad puede tener el Estado?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Ninguna: solo responde si un funcionario golpea"
+    },
+    {
+     "id": "B",
+     "texto": "Ninguna: la denuncia traslada el deber a la víctima"
+    },
+    {
+     "id": "C",
+     "texto": "Total: el agresor queda libre de toda culpa"
+    },
+    {
+     "id": "D",
+     "texto": "Por omisión: no brindó la protección debida"
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "Los Estados deben respetar, proteger y garantizar. Ignorar un riesgo conocido puede ser una vulneración.",
+   "pistas": [
+    "¿El Estado sabía del riesgo?",
+    "No actuar también es una conducta.",
+    "Pueden existir dos responsables."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º medio (MINEDUC, 2026), pág. 44"
+  },
+  {
+   "id": "3m-edc-oa5-006",
+   "oaId": "edc-3m-oa5",
+   "familia": "pro-persona",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "Dos normas aplicables a un caso protegen de forma distinta a una persona. ¿Qué indica el principio pro persona?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Aplicar la más antigua de las dos"
+    },
+    {
+     "id": "B",
+     "texto": "Aplicar la que mejor proteja su dignidad"
+    },
+    {
+     "id": "C",
+     "texto": "Aplicar la que resulte más barata al Estado"
+    },
+    {
+     "id": "D",
+     "texto": "No aplicar ninguna y cerrar el caso"
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "El principio orienta la interpretación hacia la mayor protección posible.",
+   "pistas": [
+    "«Pro» significa «a favor de».",
+    "¿A favor de quién?",
+    "Elige el criterio de protección."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º medio (MINEDUC, 2026), págs. 40 y 41"
+  },
+  {
+   "id": "3m-edc-oa5-007",
+   "oaId": "edc-3m-oa5",
+   "familia": "no-regresion",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "Un gobierno propone eliminar la educación gratuita que ya reconocía la ley, sin alternativa. ¿Qué principio pone en tensión?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Voto secreto"
+    },
+    {
+     "id": "B",
+     "texto": "Alternancia en el poder"
+    },
+    {
+     "id": "C",
+     "texto": "Libre competencia"
+    },
+    {
+     "id": "D",
+     "texto": "No regresión"
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "Los derechos deben avanzar. Retroceder en lo ya reconocido exige una justificación muy fuerte.",
+   "pistas": [
+    "¿El derecho avanza o retrocede?",
+    "Compara la situación anterior con la propuesta.",
+    "El nombre describe lo que se busca impedir."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º medio (MINEDUC, 2026), págs. 38, 40 y 41"
+  },
+  {
+   "id": "3m-edc-oa5-008",
+   "oaId": "edc-3m-oa5",
+   "familia": "interseccionalidad",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "Una adolescente migrante, indígena y con discapacidad enfrenta barreras que se combinan. ¿Qué enfoque ayuda a comprenderlo?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Polarización"
+    },
+    {
+     "id": "B",
+     "texto": "Productividad"
+    },
+    {
+     "id": "C",
+     "texto": "Interseccionalidad"
+    },
+    {
+     "id": "D",
+     "texto": "Desafección"
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "Una persona puede pertenecer a varios grupos. Las desigualdades se cruzan y crean situaciones particulares.",
+   "pistas": [
+    "¿Cuántas condiciones se cruzan?",
+    "Imagina una esquina donde confluyen calles.",
+    "Busca el término que indica cruce."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º medio (MINEDUC, 2026), pág. 42"
+  },
+  {
+   "id": "3m-edc-oa5-009",
+   "oaId": "edc-3m-oa5",
+   "familia": "accesibilidad-aceptabilidad",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "Un consultorio rural funciona, pero nadie habla la lengua de la comunidad ni respeta sus costumbres. ¿Qué exigencia falta?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Aceptabilidad"
+    },
+    {
+     "id": "B",
+     "texto": "Disponibilidad"
+    },
+    {
+     "id": "C",
+     "texto": "Imprescriptibilidad"
+    },
+    {
+     "id": "D",
+     "texto": "Rentabilidad"
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "La aceptabilidad pide que el servicio sea culturalmente adecuado para las personas a quienes se dirige.",
+   "pistas": [
+    "El servicio existe: ¿qué falla?",
+    "Piensa en la cultura de la comunidad.",
+    "No es un problema de cantidad."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º medio (MINEDUC, 2026), pág. 44"
+  },
+  {
+   "id": "3m-edc-oa5-010",
+   "oaId": "edc-3m-oa5",
+   "familia": "acuerdo-escazu",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "basico",
+   "enunciado": "¿Qué promueve el Acuerdo de Escazú?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "La venta libre de recursos naturales entre países"
+    },
+    {
+     "id": "B",
+     "texto": "El fin de las organizaciones que defienden la naturaleza"
+    },
+    {
+     "id": "C",
+     "texto": "Información, participación y justicia en asuntos ambientales"
+    },
+    {
+     "id": "D",
+     "texto": "La creación de un ejército ambiental para América Latina"
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "Es un tratado de América Latina y el Caribe sobre derechos de acceso y protección de defensores ambientales.",
+   "pistas": [
+    "Une derechos humanos y ambiente.",
+    "Piensa en qué necesita alguien para defender un río.",
+    "Son tres derechos de acceso."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º medio (MINEDUC, 2026), pág. 47"
+  },
+  {
+   "id": "3m-edc-oa5-e001",
+   "oaId": "edc-3m-oa5",
+   "familia": "dimensiones-ddhh",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "Un país firma un tratado y crea un programa para cumplirlo. ¿Qué dimensión de los derechos humanos destaca la creación del programa?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "La política"
+    },
+    {
+     "id": "B",
+     "texto": "La estética"
+    },
+    {
+     "id": "C",
+     "texto": "La comercial"
+    },
+    {
+     "id": "D",
+     "texto": "La deportiva"
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "La dimensión política se refiere al compromiso y las acciones de los países. El tratado corresponde a la jurídica.",
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º medio (MINEDUC, 2026), pág. 38"
+  },
+  {
+   "id": "3m-edc-oa5-e002",
+   "oaId": "edc-3m-oa5",
+   "familia": "igualdad-discriminacion",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "Una escuela rechaza a una estudiante por estar embarazada. ¿Qué principio incumple?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Alternancia en el poder"
+    },
+    {
+     "id": "B",
+     "texto": "Descentralización fiscal"
+    },
+    {
+     "id": "C",
+     "texto": "Libre competencia"
+    },
+    {
+     "id": "D",
+     "texto": "Igualdad y no discriminación"
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "Negar un derecho por una condición personal es una exclusión arbitraria.",
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º medio (MINEDUC, 2026), págs. 40 y 42"
+  },
+  {
+   "id": "3m-edc-oa5-e003",
+   "oaId": "edc-3m-oa5",
+   "familia": "educar-ddhh",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "¿Cómo ayuda la educación en derechos humanos a prevenir vulneraciones?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Reemplaza el trabajo de todos los tribunales."
+    },
+    {
+     "id": "B",
+     "texto": "Permite reconocer abusos y saber cómo actuar."
+    },
+    {
+     "id": "C",
+     "texto": "Garantiza que nadie cometa delitos en el futuro."
+    },
+    {
+     "id": "D",
+     "texto": "Limita los derechos a quienes aprueben un curso."
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "Quien conoce sus derechos puede respetarlos, exigirlos y defender los de otros.",
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º medio (MINEDUC, 2026), págs. 46 y 59"
+  },
+  {
+   "id": "3m-edc-oa6-001",
+   "oaId": "edc-3m-oa6",
+   "familia": "mas-que-votar",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "basico",
+   "enunciado": "¿Cuál es una forma de participación ciudadana distinta del voto?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Asistir a un cabildo y fiscalizar un proyecto"
+    },
+    {
+     "id": "B",
+     "texto": "Comentar una serie de televisión con amistades"
+    },
+    {
+     "id": "C",
+     "texto": "Comprar en una tienda durante una liquidación"
+    },
+    {
+     "id": "D",
+     "texto": "Esperar que el municipio resuelva todo por su cuenta"
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "Participar también es deliberar, organizarse y controlar a las autoridades.",
+   "pistas": [
+    "Busca una acción sobre un asunto público.",
+    "Descarta lo que es solo privado.",
+    "Fiscalizar es revisar lo que hace la autoridad."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º medio (MINEDUC, 2026), pág. 76"
+  },
+  {
+   "id": "3m-edc-oa6-002",
+   "oaId": "edc-3m-oa6",
+   "familia": "bienes-publicos",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "¿Por qué el alumbrado de una plaza se considera un bien público?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Cada persona debe pagar una entrada para recibirlo."
+    },
+    {
+     "id": "B",
+     "texto": "Su uso agota rápidamente la cantidad disponible."
+    },
+    {
+     "id": "C",
+     "texto": "Que alguien lo use no reduce la luz para los demás."
+    },
+    {
+     "id": "D",
+     "texto": "Pertenece a toda la humanidad y no a un país."
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "Los bienes públicos son abiertos y no rivales. Suele proveerlos el Estado.",
+   "pistas": [
+    "Imagina que llega una persona más a la plaza.",
+    "¿Queda menos luz para el resto?",
+    "Revisa rivalidad y exclusión."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º medio (MINEDUC, 2026), pág. 77"
+  },
+  {
+   "id": "3m-edc-oa6-003",
+   "oaId": "edc-3m-oa6",
+   "familia": "bienes-comunes",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "Varias caletas comparten una zona de pesca y la cantidad de peces disminuye. ¿Qué solución es coherente con un bien común?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Que cada caleta pesque lo más rápido posible"
+    },
+    {
+     "id": "B",
+     "texto": "Acordar cuotas y vigilar su cumplimiento"
+    },
+    {
+     "id": "C",
+     "texto": "Tratar los peces como un recurso inagotable"
+    },
+    {
+     "id": "D",
+     "texto": "Permitir la pesca solo a la caleta más grande"
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "Los bienes comunes son abiertos, pero rivales. Necesitan reglas colectivas o límites para mantenerse.",
+   "pistas": [
+    "Lo que pesca uno, ¿queda para otro?",
+    "¿Qué pasa si nadie se limita?",
+    "Busca una regla compartida."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º medio (MINEDUC, 2026), pág. 77"
+  },
+  {
+   "id": "3m-edc-oa6-004",
+   "oaId": "edc-3m-oa6",
+   "familia": "liberalismo",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "basico",
+   "enunciado": "¿Qué perspectiva pone el énfasis en la autonomía individual y las libertades?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Comunitarismo"
+    },
+    {
+     "id": "B",
+     "texto": "Republicanismo"
+    },
+    {
+     "id": "C",
+     "texto": "Centralismo"
+    },
+    {
+     "id": "D",
+     "texto": "Liberalismo"
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "El liberalismo protege a la persona frente al poder y defiende la igualdad jurídica.",
+   "pistas": [
+    "La clave es «individual».",
+    "Relaciona el nombre con libertad.",
+    "Descarta la que se centra en la comunidad."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º medio (MINEDUC, 2026), pág. 79"
+  },
+  {
+   "id": "3m-edc-oa6-005",
+   "oaId": "edc-3m-oa6",
+   "familia": "republicanismo",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "«Ser ciudadano no es solo tener derechos: también es comprometerse con lo público». ¿A qué perspectiva se acerca más?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Liberalismo"
+    },
+    {
+     "id": "B",
+     "texto": "Republicanismo"
+    },
+    {
+     "id": "C",
+     "texto": "Desafección"
+    },
+    {
+     "id": "D",
+     "texto": "Polarización"
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "Para el republicanismo, ser ciudadano implica actuar con responsabilidad por lo que es de todos.",
+   "pistas": [
+    "Fíjate en «comprometerse con lo público».",
+    "La frase une derechos y deberes.",
+    "Recuerda el significado de «res publica»: cosa pública."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º medio (MINEDUC, 2026), pág. 80"
+  },
+  {
+   "id": "3m-edc-oa6-006",
+   "oaId": "edc-3m-oa6",
+   "familia": "comunitarismo",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "Una olla común se organiza porque sus integrantes se sienten parte de un mismo barrio. ¿Qué perspectiva explica mejor ese motivo?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Liberalismo"
+    },
+    {
+     "id": "B",
+     "texto": "Libre mercado"
+    },
+    {
+     "id": "C",
+     "texto": "Autoritarismo"
+    },
+    {
+     "id": "D",
+     "texto": "Comunitarismo"
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "Desde el comunitarismo, los lazos y la identidad compartida generan responsabilidades solidarias.",
+   "pistas": [
+    "¿Qué los mueve: contrato, ganancia o pertenencia?",
+    "La palabra clave es «barrio».",
+    "Busca la opción centrada en la comunidad."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º medio (MINEDUC, 2026), pág. 81"
+  },
+  {
+   "id": "3m-edc-oa6-007",
+   "oaId": "edc-3m-oa6",
+   "familia": "presupuesto-participativo",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "Un municipio permite que los vecinos voten en qué obras gastar una parte del dinero. ¿Cómo se llama este mecanismo?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Impuesto progresivo"
+    },
+    {
+     "id": "B",
+     "texto": "Declaración de intereses"
+    },
+    {
+     "id": "C",
+     "texto": "Presupuesto participativo"
+    },
+    {
+     "id": "D",
+     "texto": "Recurso de amparo"
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "La comunidad propone y prioriza proyectos con recursos públicos.",
+   "pistas": [
+    "Se decide sobre dinero público.",
+    "¿Quién toma la decisión?",
+    "Une las palabras «dinero» y «participación»."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º medio (MINEDUC, 2026), pág. 78"
+  },
+  {
+   "id": "3m-edc-oa6-008",
+   "oaId": "edc-3m-oa6",
+   "familia": "deliberacion",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "En una asamblea hay dos propuestas para una multicancha. ¿Qué procedimiento muestra una mejor deliberación?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Comparar razones y datos de ambas antes de decidir"
+    },
+    {
+     "id": "B",
+     "texto": "Votar de inmediato para no perder tiempo en discutir"
+    },
+    {
+     "id": "C",
+     "texto": "Elegir la idea de quien habló más fuerte"
+    },
+    {
+     "id": "D",
+     "texto": "Dejar fuera a quienes no están de acuerdo"
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "Deliberar es intercambiar argumentos con respeto y estar dispuesto a revisar la propia postura.",
+   "pistas": [
+    "Deliberar ocurre antes de decidir.",
+    "¿Dónde se escuchan ambas partes?",
+    "Busca razones y evidencia."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º medio (MINEDUC, 2026), págs. 76 y 84"
+  },
+  {
+   "id": "3m-edc-oa6-009",
+   "oaId": "edc-3m-oa6",
+   "familia": "interes-particular",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "Una agrupación exige cerrar una calle pública solo para estacionar los autos de sus socios. ¿Qué problema presenta?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Toda organización vecinal tiene prohibido hacer peticiones."
+    },
+    {
+     "id": "B",
+     "texto": "La participación debe limitarse siempre al día de votación."
+    },
+    {
+     "id": "C",
+     "texto": "Persigue un interés particular con un bien de todos."
+    },
+    {
+     "id": "D",
+     "texto": "Una petición es válida solo si la presenta una autoridad."
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "Organizarse es legítimo. Una propuesta orientada al bien común considera los derechos de toda la comunidad.",
+   "pistas": [
+    "¿Quién gana y quién pierde?",
+    "La calle pertenece a todos.",
+    "El problema no es organizarse, sino el fin."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º medio (MINEDUC, 2026), pág. 84"
+  },
+  {
+   "id": "3m-edc-oa6-010",
+   "oaId": "edc-3m-oa6",
+   "familia": "consulta-indigena",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "El Estado planea una medida que afecta directamente a una comunidad indígena. ¿Qué exige el Convenio 169 de la OIT?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Consultar a la comunidad mediante un procedimiento adecuado"
+    },
+    {
+     "id": "B",
+     "texto": "Informarle cuando la obra ya esté terminada"
+    },
+    {
+     "id": "C",
+     "texto": "Pedir la opinión de una comunidad de otra región"
+    },
+    {
+     "id": "D",
+     "texto": "Decidir sin diálogo si el proyecto es rentable"
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "El convenio reconoce el derecho de los pueblos indígenas y tribales a participar en decisiones que los afectan.",
+   "pistas": [
+    "¿En qué momento sirve ser escuchado?",
+    "¿Quién resulta afectado?",
+    "No basta con informar."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º medio (MINEDUC, 2026), págs. 85 y 98"
+  },
+  {
+   "id": "3m-edc-oa6-e001",
+   "oaId": "edc-3m-oa6",
+   "familia": "movimiento-social",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "La jornada laboral de ocho horas se logró tras décadas de organización de trabajadores. ¿Qué muestra este ejemplo?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Los derechos laborales existieron siempre igual."
+    },
+    {
+     "id": "B",
+     "texto": "Los cambios sociales dependen de una sola persona."
+    },
+    {
+     "id": "C",
+     "texto": "Organizarse impide mejorar las condiciones de trabajo."
+    },
+    {
+     "id": "D",
+     "texto": "La acción colectiva puede ampliar derechos."
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "Muchos derechos actuales provienen de demandas sostenidas por movimientos sociales.",
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º medio (MINEDUC, 2026), pág. 78"
+  },
+  {
+   "id": "3m-edc-oa6-e002",
+   "oaId": "edc-3m-oa6",
+   "familia": "bien-global",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "¿Cuál es un ejemplo de bien común global?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "El computador de una oficina"
+    },
+    {
+     "id": "B",
+     "texto": "La capa de ozono"
+    },
+    {
+     "id": "C",
+     "texto": "La plaza de una comuna"
+    },
+    {
+     "id": "D",
+     "texto": "El arriendo de una casa"
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "Beneficia a toda la humanidad y su protección requiere acuerdos entre países.",
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º medio (MINEDUC, 2026), pág. 77"
+  },
+  {
+   "id": "3m-edc-oa6-e003",
+   "oaId": "edc-3m-oa6",
+   "familia": "fiscalizar-local",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "Un grupo de vecinos pide las cuentas de una obra atrasada y presenta sus observaciones al concejo. ¿Qué está ejerciendo?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Control ciudadano"
+    },
+    {
+     "id": "B",
+     "texto": "Desafección política"
+    },
+    {
+     "id": "C",
+     "texto": "Monopolio estatal"
+    },
+    {
+     "id": "D",
+     "texto": "Poder judicial"
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "Fiscalizar a las autoridades es una forma de participación orientada al bien común.",
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º medio (MINEDUC, 2026), págs. 76 y 84"
+  },
+  {
+   "id": "3m-edc-oa7-001",
+   "oaId": "edc-3m-oa7",
+   "familia": "espacio-construido",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "basico",
+   "enunciado": "¿Por qué el territorio no es solo un relieve físico?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Sus montañas y ríos dependen de la opinión de cada persona."
+    },
+    {
+     "id": "B",
+     "texto": "Todos los territorios se organizan de la misma forma."
+    },
+    {
+     "id": "C",
+     "texto": "Lo transforman las relaciones y decisiones humanas."
+    },
+    {
+     "id": "D",
+     "texto": "Los mapas crean los lugares al momento de dibujarlos."
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "En el territorio interactúan naturaleza, política, economía y cultura.",
+   "pistas": [
+    "Piensa en tu barrio hace cien años.",
+    "¿Quién cambió sus calles y nombres?",
+    "No niega que exista la naturaleza."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º medio (MINEDUC, 2026), págs. 90 y 92"
+  },
+  {
+   "id": "3m-edc-oa7-002",
+   "oaId": "edc-3m-oa7",
+   "familia": "escalas",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "El precio mundial del cobre baja y en una ciudad minera aumenta la cesantía. ¿Qué muestra este caso?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Que los problemas locales tienen solo causas locales"
+    },
+    {
+     "id": "B",
+     "texto": "Una relación entre las escalas global y local"
+    },
+    {
+     "id": "C",
+     "texto": "Que el territorio no influye en la economía"
+    },
+    {
+     "id": "D",
+     "texto": "Que la escala sirve solo para medir distancias"
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "El enfoque multiescalar conecta lo que ocurre en distintos niveles: local, regional, nacional y global.",
+   "pistas": [
+    "Ubica dónde empieza y dónde se siente el efecto.",
+    "Son dos niveles distintos.",
+    "Busca la palabra que los une."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º medio (MINEDUC, 2026), págs. 90 y 94"
+  },
+  {
+   "id": "3m-edc-oa7-003",
+   "oaId": "edc-3m-oa7",
+   "familia": "relaciones-territorio",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "Una feria en un río, con vendedores en botes, muestra sobre todo cómo:",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "la política exterior fija las fronteras del país"
+    },
+    {
+     "id": "B",
+     "texto": "el Estado central decide la vestimenta de la población"
+    },
+    {
+     "id": "C",
+     "texto": "la naturaleza impide toda actividad comercial"
+    },
+    {
+     "id": "D",
+     "texto": "la economía se adapta a las condiciones del lugar"
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "Los canales y ríos condicionan el transporte y el comercio, y dan identidad al lugar.",
+   "pistas": [
+    "¿Qué actividad se realiza?",
+    "¿Qué elemento natural la hace posible?",
+    "Relaciona ambas cosas."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º medio (MINEDUC, 2026), pág. 93"
+  },
+  {
+   "id": "3m-edc-oa7-004",
+   "oaId": "edc-3m-oa7",
+   "familia": "justicia-territorial",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "En una ciudad, un sector tiene parques y hospital; otro, basurales y micros escasas. ¿Qué concepto permite analizarlo?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Alternancia electoral"
+    },
+    {
+     "id": "B",
+     "texto": "Justicia territorial"
+    },
+    {
+     "id": "C",
+     "texto": "Presunción de inocencia"
+    },
+    {
+     "id": "D",
+     "texto": "Libre competencia"
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "Analiza si los servicios, oportunidades y cargas se distribuyen de manera equitativa en el espacio.",
+   "pistas": [
+    "Compara lo que recibe cada sector.",
+    "La diferencia está en el lugar donde se vive.",
+    "Une equidad y espacio."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º medio (MINEDUC, 2026), págs. 94 y 95"
+  },
+  {
+   "id": "3m-edc-oa7-005",
+   "oaId": "edc-3m-oa7",
+   "familia": "justicia-ambiental",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "Tres industrias contaminantes se instalan junto a la población con menos recursos. ¿Qué pregunta plantea la justicia ambiental?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "¿Cuál industria tiene el logotipo más conocido?"
+    },
+    {
+     "id": "B",
+     "texto": "¿Cómo lograr que la población deje de reclamar?"
+    },
+    {
+     "id": "C",
+     "texto": "¿Cuánto tardará el barrio en acostumbrarse?"
+    },
+    {
+     "id": "D",
+     "texto": "¿Por qué los riesgos se concentran en ese grupo?"
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "La justicia ambiental examina quién carga con los daños, quién se beneficia y quién decide.",
+   "pistas": [
+    "¿Quién gana y quién asume el daño?",
+    "Fíjate en el grupo afectado.",
+    "Busca la pregunta sobre distribución."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º medio (MINEDUC, 2026), págs. 96 y 97"
+  },
+  {
+   "id": "3m-edc-oa7-006",
+   "oaId": "edc-3m-oa7",
+   "familia": "pueblos-territorio",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "Para muchos pueblos originarios, el territorio significa:",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "una mercancía que se compra y se vende como cualquier otra"
+    },
+    {
+     "id": "B",
+     "texto": "un espacio vacío, sin historia hasta la llegada del Estado"
+    },
+    {
+     "id": "C",
+     "texto": "identidad, vida comunitaria y espiritualidad"
+    },
+    {
+     "id": "D",
+     "texto": "un límite administrativo creado por las municipalidades"
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "El vínculo incluye memoria, cultura, sustento y relación con la naturaleza. Por eso su protección es un tema de derechos.",
+   "pistas": [
+    "Piensa en el pueblo Kawésqar y el mar.",
+    "Va más allá de la propiedad.",
+    "Busca la opción con cultura y comunidad."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º medio (MINEDUC, 2026), págs. 91, 98 y 99"
+  },
+  {
+   "id": "3m-edc-oa7-007",
+   "oaId": "edc-3m-oa7",
+   "familia": "descentralizacion",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "basico",
+   "enunciado": "¿Qué es la descentralización?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Traspasar decisiones y recursos a regiones y comunas"
+    },
+    {
+     "id": "B",
+     "texto": "Trasladar a toda la población fuera de la capital"
+    },
+    {
+     "id": "C",
+     "texto": "Eliminar las leyes que rigen en todo el país"
+    },
+    {
+     "id": "D",
+     "texto": "Reunir todas las decisiones en un solo ministerio"
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "Busca acercar las decisiones a quienes viven sus efectos y responder mejor a la realidad local.",
+   "pistas": [
+    "«Des» indica lo contrario de centralizar.",
+    "¿Qué se traspasa?",
+    "Piensa en quién conoce mejor una región."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º medio (MINEDUC, 2026), pág. 100"
+  },
+  {
+   "id": "3m-edc-oa7-008",
+   "oaId": "edc-3m-oa7",
+   "familia": "descentralizacion-fiscal",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "Una región puede proponer obras, pero cada peso debe aprobarse en Santiago. ¿Qué le falta principalmente?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Un mayor número de comunas"
+    },
+    {
+     "id": "B",
+     "texto": "Una nueva Constitución regional"
+    },
+    {
+     "id": "C",
+     "texto": "Autonomía para administrar recursos"
+    },
+    {
+     "id": "D",
+     "texto": "Una frontera con otro país"
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "Sin recursos ni capacidad de decidir su uso, la descentralización queda incompleta.",
+   "pistas": [
+    "Ya puede proponer: ¿qué no puede?",
+    "Fíjate en «cada peso».",
+    "Es la dimensión fiscal."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º medio (MINEDUC, 2026), pág. 100"
+  },
+  {
+   "id": "3m-edc-oa7-009",
+   "oaId": "edc-3m-oa7",
+   "familia": "envejecimiento",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "avanzado",
+   "enunciado": "En una comuna, los mayores de 65 años pasaron de 1500 a 2400 y la población total sigue en 12 000. ¿Qué indica el cambio?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Subieron de 12,5 % a 20 % del total."
+    },
+    {
+     "id": "B",
+     "texto": "Subieron de 15 % a 24 % del total."
+    },
+    {
+     "id": "C",
+     "texto": "Subieron 9 % respecto del total."
+    },
+    {
+     "id": "D",
+     "texto": "Se mantuvieron, porque la población total no varió."
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "1500 / 12 000 = 12,5 % y 2400 / 12 000 = 20 %. La comuna necesitará más salud, cuidado y accesos adecuados.",
+   "pistas": [
+    "Divide cada cantidad por la población total.",
+    "Haz el cálculo antes y después.",
+    "Que el total no cambie no implica igual composición."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º medio (MINEDUC, 2026), pág. 101"
+  },
+  {
+   "id": "3m-edc-oa7-010",
+   "oaId": "edc-3m-oa7",
+   "familia": "participacion-escalera",
+   "variante": 1,
+   "banco": "practica",
+   "dificultad": "intermedio",
+   "enunciado": "Un colegio invita a dos estudiantes a la foto de un proyecto, pero no les pregunta nada. ¿Qué tipo de participación es?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Plena: su imagen aparece en el proyecto"
+    },
+    {
+     "id": "B",
+     "texto": "Compartida: decidieron junto a las personas adultas"
+    },
+    {
+     "id": "C",
+     "texto": "Autónoma: ellos iniciaron y dirigieron el proyecto"
+    },
+    {
+     "id": "D",
+     "texto": "Aparente: no influyen en la decisión"
+    }
+   ],
+   "respuestaCorrecta": "D",
+   "explicacion": "La participación real aumenta cuando se informa, se consulta y se comparte la decisión.",
+   "pistas": [
+    "¿Pudieron opinar?",
+    "¿Cambió algo por su presencia?",
+    "Distingue estar presente de influir."
+   ],
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º medio (MINEDUC, 2026), págs. 104 y 105"
+  },
+  {
+   "id": "3m-edc-oa7-e001",
+   "oaId": "edc-3m-oa7",
+   "familia": "plan-territorial",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "Un plan permite construir viviendas en una quebrada con riesgo de aluvión. ¿Qué debería priorizar una corrección justa?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Rapidez en la venta de todos los terrenos"
+    },
+    {
+     "id": "B",
+     "texto": "Seguridad y participación de quienes vivirán allí"
+    },
+    {
+     "id": "C",
+     "texto": "Silencio sobre el riesgo para no causar alarma"
+    },
+    {
+     "id": "D",
+     "texto": "Ganancia del propietario de los terrenos"
+    }
+   ],
+   "respuestaCorrecta": "B",
+   "explicacion": "El ordenamiento del territorio debe proteger la vida e incluir a la comunidad afectada.",
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º medio (MINEDUC, 2026), págs. 94 a 97"
+  },
+  {
+   "id": "3m-edc-oa7-e002",
+   "oaId": "edc-3m-oa7",
+   "familia": "participacion-escolar",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "¿Cuál es una instancia formal de participación estudiantil?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "Centro de estudiantes"
+    },
+    {
+     "id": "B",
+     "texto": "Tribunal de Familia"
+    },
+    {
+     "id": "C",
+     "texto": "Ministerio Público"
+    },
+    {
+     "id": "D",
+     "texto": "Corte de Apelaciones"
+    }
+   ],
+   "respuestaCorrecta": "A",
+   "explicacion": "Permite representar intereses, deliberar y proponer mejoras en la comunidad educativa.",
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º medio (MINEDUC, 2026), págs. 106 y 107"
+  },
+  {
+   "id": "3m-edc-oa7-e003",
+   "oaId": "edc-3m-oa7",
+   "familia": "indagar-territorio",
+   "variante": 1,
+   "banco": "evaluacion",
+   "dificultad": "intermedio",
+   "enunciado": "¿Qué pregunta de investigación está mejor delimitada?",
+   "alternativas": [
+    {
+     "id": "A",
+     "texto": "¿Por qué existen los territorios y todas las sociedades del mundo?"
+    },
+    {
+     "id": "B",
+     "texto": "¿Es bueno o malo todo lo que ocurre en las ciudades?"
+    },
+    {
+     "id": "C",
+     "texto": "¿Cómo cambió el uso del borde del río de mi comuna desde 2010?"
+    },
+    {
+     "id": "D",
+     "texto": "¿Cuál es el nombre actual de la comuna en que vivo?"
+    }
+   ],
+   "respuestaCorrecta": "C",
+   "explicacion": "Precisa el tema, el lugar y el período. Además, requiere reunir evidencia.",
+   "fuenteMineduc": "Texto del Estudiante Educación Ciudadana 3.º medio (MINEDUC, 2026), pág. 98"
+  }
+ ],
+ "prerrequisitos": [
+  {
+   "leccion": "edc-3m-oa2",
+   "requiere": [
+    "edc-3m-oa1"
+   ],
+   "motivo": "El acceso a la justicia se apoya en el Estado de derecho."
+  },
+  {
+   "leccion": "edc-3m-oa4",
+   "requiere": [
+    "edc-3m-oa1"
+   ],
+   "motivo": "Necesitas reconocer funciones y límites del Estado."
+  },
+  {
+   "leccion": "edc-3m-oa5",
+   "requiere": [
+    "edc-3m-oa1",
+    "edc-3m-oa2"
+   ],
+   "motivo": "Los derechos se exigen ante instituciones democráticas y judiciales."
+  },
+  {
+   "leccion": "edc-3m-oa6",
+   "requiere": [
+    "edc-3m-oa1"
+   ],
+   "motivo": "La participación da contenido a la ciudadanía."
+  },
+  {
+   "leccion": "edc-3m-oa7",
+   "requiere": [
+    "edc-3m-oa6"
+   ],
+   "motivo": "Las decisiones sobre el territorio requieren participación."
+  }
+ ],
+ "errores": [
+  {
+   "pregunta": "3m-edc-oa1-001",
+   "alternativas": {
+    "A": "La popularidad no da poder: se obtiene por reglas y elecciones.",
+    "B": "La ley rige para todas las personas, hayan votado o no.",
+    "D": "Ser elegida no libera a una autoridad de la Constitución."
+   }
+  },
+  {
+   "pregunta": "3m-edc-oa1-002",
+   "alternativas": {
+    "B": "La alternancia trata del cambio de autoridades en elecciones.",
+    "C": "La descentralización reparte decisiones entre niveles del Estado.",
+    "D": "No se está revelando ni controlando el voto de nadie."
+   }
+  },
+  {
+   "pregunta": "3m-edc-oa1-003",
+   "alternativas": {
+    "A": "Hay Estados que no son democráticos.",
+    "B": "Territorio y población son elementos del Estado.",
+    "C": "El Estado permanece aunque cambien sus autoridades."
+   }
+  },
+  {
+   "pregunta": "3m-edc-oa1-004",
+   "alternativas": {
+    "A": "Votar es necesario, pero no suficiente.",
+    "C": "Sí tiene Estado; lo que falla es la calidad democrática.",
+    "D": "La frecuencia del voto no demuestra respeto ni pluralismo."
+   }
+  },
+  {
+   "pregunta": "3m-edc-oa1-005",
+   "alternativas": {
+    "B": "El sufragio universal es una conquista mucho más reciente.",
+    "C": "Ambos grupos estaban excluidos de los derechos políticos.",
+    "D": "Son ampliaciones contemporáneas del concepto."
+   }
+  },
+  {
+   "pregunta": "3m-edc-oa1-006",
+   "alternativas": {
+    "A": "Los derechos fundamentales no son un premio.",
+    "B": "Todas las personas tienen deberes en la vida común.",
+    "D": "La libertad de expresión es un derecho."
+   }
+  },
+  {
+   "pregunta": "3m-edc-oa1-007",
+   "alternativas": {
+    "A": "Eso es alternancia, un rasgo normal de la democracia.",
+    "C": "El debate es parte de la participación.",
+    "D": "Es un hecho individual, no un fenómeno social."
+   }
+  },
+  {
+   "pregunta": "3m-edc-oa1-008",
+   "alternativas": {
+    "A": "Pueden hacerlo, si se cumplen reglas de transparencia.",
+    "B": "Se exige abstenerse e informar, no carecer de familia.",
+    "C": "El problema es el abuso del cargo, no la ganancia baja."
+   }
+  },
+  {
+   "pregunta": "3m-edc-oa1-009",
+   "alternativas": {
+    "A": "Un algoritmo no modifica los derechos políticos.",
+    "C": "Ocurre lo contrario: la muestra está filtrada.",
+    "D": "No existe esa obligación."
+   }
+  },
+  {
+   "pregunta": "3m-edc-oa1-010",
+   "alternativas": {
+    "A": "Es la participación: 26 000 de 40 000.",
+    "B": "Confunde los miles de votantes con un porcentaje.",
+    "C": "Son 14 000 personas que no votaron, pero falta dividir por el total."
+   }
+  },
+  {
+   "pregunta": "3m-edc-oa2-001",
+   "alternativas": {
+    "B": "Se garantiza un proceso justo, no un resultado.",
+    "C": "La imparcialidad impide elegir a quien juzga.",
+    "D": "La autotutela violenta es lo que la justicia busca evitar."
+   }
+  },
+  {
+   "pregunta": "3m-edc-oa2-002",
+   "alternativas": {
+    "A": "Es autónomo y dirige investigaciones: no juzga.",
+    "B": "Pertenece al Poder Legislativo.",
+    "C": "Está en el nivel intermedio, bajo el máximo tribunal."
+   }
+  },
+  {
+   "pregunta": "3m-edc-oa2-003",
+   "alternativas": {
+    "A": "Esa tarea es de la Defensoría Penal Pública.",
+    "C": "La sentencia corresponde al tribunal.",
+    "D": "De eso se encarga Gendarmería."
+   }
+  },
+  {
+   "pregunta": "3m-edc-oa2-004",
+   "alternativas": {
+    "B": "La defensa letrada es una garantía esencial.",
+    "C": "Una persona no puede acusar y defender a la vez.",
+    "D": "Nadie es culpable por falta de recursos."
+   }
+  },
+  {
+   "pregunta": "3m-edc-oa2-005",
+   "alternativas": {
+    "A": "Expone a una persona no condenada y puede causar violencia.",
+    "B": "La popularidad no es una prueba judicial.",
+    "D": "Quien acusa debe probar la culpabilidad."
+   }
+  },
+  {
+   "pregunta": "3m-edc-oa2-006",
+   "alternativas": {
+    "A": "La culpabilidad se decide con pruebas, no por votación.",
+    "C": "La publicidad ayuda a controlar que sea justo.",
+    "D": "Quien detiene no puede juzgar."
+   }
+  },
+  {
+   "pregunta": "3m-edc-oa2-007",
+   "alternativas": {
+    "A": "Resuelve controversias sobre el medioambiente.",
+    "B": "Juzga delitos, no despidos.",
+    "C": "Trata materias como alimentos, cuidado personal o violencia intrafamiliar."
+   }
+  },
+  {
+   "pregunta": "3m-edc-oa2-008",
+   "alternativas": {
+    "A": "Las infracciones de tránsito tienen otros juzgados.",
+    "C": "Son materia de los juzgados de familia.",
+    "D": "Corresponden a la justicia electoral."
+   }
+  },
+  {
+   "pregunta": "3m-edc-oa2-009",
+   "alternativas": {
+    "A": "El tribunal decide según las pruebas.",
+    "B": "Las partes pueden interrogarlos ante el tribunal.",
+    "C": "La decisión debe ser posterior y fundada."
+   }
+  },
+  {
+   "pregunta": "3m-edc-oa2-010",
+   "alternativas": {
+    "A": "Informa, pero no resuelve la distancia ni la conexión.",
+    "B": "Aumenta la distancia y el costo.",
+    "D": "Dificulta todavía más el acceso."
+   }
+  },
+  {
+   "pregunta": "3m-edc-oa4-001",
+   "alternativas": {
+    "A": "El precio depende de oferta y demanda, no solo del trabajo.",
+    "B": "En la mayoría de los productos el precio surge del mercado.",
+    "C": "El enunciado indica que la demanda se mantiene."
+   }
+  },
+  {
+   "pregunta": "3m-edc-oa4-002",
+   "alternativas": {
+    "A": "Fiscalizar es controlar que se cumplan las leyes.",
+    "C": "Estabilizar es cuidar el equilibrio general, como la inflación.",
+    "D": "No es una de las funciones económicas estudiadas."
+   }
+  },
+  {
+   "pregunta": "3m-edc-oa4-003",
+   "alternativas": {
+    "B": "En ese modelo el Estado decide casi toda la producción.",
+    "C": "En su forma pura, el Estado interviene muy poco.",
+    "D": "Aquí hay empresas, mercado y servicios públicos."
+   }
+  },
+  {
+   "pregunta": "3m-edc-oa4-004",
+   "alternativas": {
+    "A": "Por ingreso no aparecería como pobre.",
+    "B": "Mide la producción del país, no las carencias de un hogar.",
+    "D": "Mide la variación general de los precios."
+   }
+  },
+  {
+   "pregunta": "3m-edc-oa4-005",
+   "alternativas": {
+    "A": "Ese es el salario nominal, sin considerar los precios.",
+    "C": "El alza de precios reduce el poder de compra, no se suma.",
+    "D": "Afectan lo que se puede comprar con él."
+   }
+  },
+  {
+   "pregunta": "3m-edc-oa4-006",
+   "alternativas": {
+    "A": "Es el total de la panadería, no lo que corresponde a cada persona.",
+    "B": "Invierte los valores: la producción aumentó.",
+    "C": "No divide la producción por el número de personas."
+   }
+  },
+  {
+   "pregunta": "3m-edc-oa4-007",
+   "alternativas": {
+    "A": "Se paga al consumir, sin importar el ingreso.",
+    "C": "También se cobra dentro del precio de compra.",
+    "D": "Se paga al comprar combustible."
+   }
+  },
+  {
+   "pregunta": "3m-edc-oa4-008",
+   "alternativas": {
+    "A": "Ambas pagan los mismos $19 000.",
+    "B": "El peso relativo depende del ingreso.",
+    "C": "El 19 % se aplica al producto, no al sueldo."
+   }
+  },
+  {
+   "pregunta": "3m-edc-oa4-009",
+   "alternativas": {
+    "A": "Oculta el conflicto y favorece a su familia.",
+    "B": "Seguiría decidiendo en un asunto que le afecta.",
+    "D": "Aumenta la influencia particular sobre la decisión."
+   }
+  },
+  {
+   "pregunta": "3m-edc-oa4-010",
+   "alternativas": {
+    "B": "Pagar muy poco puede perjudicar a quien produce.",
+    "C": "También considera derechos laborales y ambiente.",
+    "D": "No elimina el comercio: cambia sus condiciones."
+   }
+  },
+  {
+   "pregunta": "3m-edc-oa5-001",
+   "alternativas": {
+    "A": "Los derechos humanos no dependen de la situación migratoria.",
+    "C": "Una persona condenada también conserva su dignidad.",
+    "D": "Niños, niñas y adolescentes también son titulares."
+   }
+  },
+  {
+   "pregunta": "3m-edc-oa5-002",
+   "alternativas": {
+    "B": "La primera reúne derechos civiles y políticos.",
+    "C": "La segunda agrupa derechos económicos, sociales y culturales.",
+    "D": "También protege la vida y la salud de las personas."
+   }
+  },
+  {
+   "pregunta": "3m-edc-oa5-003",
+   "alternativas": {
+    "A": "Se refiere a que no caducan con el tiempo.",
+    "B": "Se refiere a que nadie puede renunciar a ellos.",
+    "D": "Se refiere a no retroceder en derechos reconocidos."
+   }
+  },
+  {
+   "pregunta": "3m-edc-oa5-004",
+   "alternativas": {
+    "A": "Se habla así cuando hay acción u omisión del Estado.",
+    "C": "La agresión puede ser denunciada y sancionada.",
+    "D": "El lugar no la convierte en una acción estatal."
+   }
+  },
+  {
+   "pregunta": "3m-edc-oa5-005",
+   "alternativas": {
+    "A": "También puede vulnerar derechos al no actuar.",
+    "B": "Denunciar activa el deber de proteger.",
+    "C": "El agresor sigue siendo responsable de su delito."
+   }
+  },
+  {
+   "pregunta": "3m-edc-oa5-006",
+   "alternativas": {
+    "A": "La antigüedad no es el criterio de este principio.",
+    "C": "El criterio no es el costo, sino la protección.",
+    "D": "Dejaría a la persona sin protección."
+   }
+  },
+  {
+   "pregunta": "3m-edc-oa5-007",
+   "alternativas": {
+    "A": "No se trata de una elección.",
+    "B": "Se refiere al cambio de autoridades.",
+    "C": "Es un principio económico de los mercados."
+   }
+  },
+  {
+   "pregunta": "3m-edc-oa5-008",
+   "alternativas": {
+    "A": "Describe posturas políticas cada vez más extremas.",
+    "B": "Mide producción en relación con recursos.",
+    "D": "Describe el distanciamiento de la política."
+   }
+  },
+  {
+   "pregunta": "3m-edc-oa5-009",
+   "alternativas": {
+    "B": "El consultorio existe y funciona.",
+    "C": "Es una característica del derecho, no del servicio.",
+    "D": "No es una obligación en materia de derechos."
+   }
+  },
+  {
+   "pregunta": "3m-edc-oa5-010",
+   "alternativas": {
+    "A": "Su foco son los derechos de acceso, no el comercio.",
+    "B": "Al contrario, busca proteger a quienes la defienden.",
+    "D": "No contempla fuerzas armadas."
+   }
+  },
+  {
+   "pregunta": "3m-edc-oa6-001",
+   "alternativas": {
+    "B": "Es una actividad privada, sin relación con lo público.",
+    "C": "Es una decisión de consumo personal.",
+    "D": "Es una actitud pasiva."
+   }
+  },
+  {
+   "pregunta": "3m-edc-oa6-002",
+   "alternativas": {
+    "A": "No se excluye a nadie que pase por la plaza.",
+    "B": "Eso ocurre con bienes rivales, como los peces.",
+    "D": "Eso describe mejor a un bien común global."
+   }
+  },
+  {
+   "pregunta": "3m-edc-oa6-003",
+   "alternativas": {
+    "A": "Acelera el agotamiento y perjudica a todas.",
+    "C": "El enunciado muestra que se están agotando.",
+    "D": "Excluye a las demás sin resolver el uso colectivo."
+   }
+  },
+  {
+   "pregunta": "3m-edc-oa6-004",
+   "alternativas": {
+    "A": "Su centro es la pertenencia y el bien de la comunidad.",
+    "B": "Destaca el compromiso cívico y los deberes públicos.",
+    "C": "Describe la concentración territorial de decisiones."
+   }
+  },
+  {
+   "pregunta": "3m-edc-oa6-005",
+   "alternativas": {
+    "A": "Reconoce la participación, pero su énfasis está en las libertades individuales.",
+    "C": "Es el alejamiento de lo público, lo contrario de la frase.",
+    "D": "Se refiere a posturas extremas y opuestas."
+   }
+  },
+  {
+   "pregunta": "3m-edc-oa6-006",
+   "alternativas": {
+    "A": "Parte de la persona y sus libertades más que de la pertenencia.",
+    "B": "Explica intercambios, no lazos de pertenencia.",
+    "C": "No hay una imposición desde el poder."
+   }
+  },
+  {
+   "pregunta": "3m-edc-oa6-007",
+   "alternativas": {
+    "A": "Es una forma de cobrar, no de decidir el gasto.",
+    "B": "La presentan autoridades para mostrar posibles conflictos.",
+    "D": "Es una acción judicial que protege la libertad personal."
+   }
+  },
+  {
+   "pregunta": "3m-edc-oa6-008",
+   "alternativas": {
+    "B": "Se decide sin conocer razones ni consecuencias.",
+    "C": "El volumen no aporta fundamentos.",
+    "D": "Excluir empobrece y deslegitima la decisión."
+   }
+  },
+  {
+   "pregunta": "3m-edc-oa6-009",
+   "alternativas": {
+    "A": "Pueden hacerlas: es un derecho.",
+    "B": "La participación es más amplia que votar.",
+    "D": "La ciudadanía también puede presentar peticiones."
+   }
+  },
+  {
+   "pregunta": "3m-edc-oa6-010",
+   "alternativas": {
+    "B": "La consulta debe hacerse antes de decidir.",
+    "C": "Debe participar la comunidad afectada.",
+    "D": "La rentabilidad no elimina el derecho a participar."
+   }
+  },
+  {
+   "pregunta": "3m-edc-oa7-001",
+   "alternativas": {
+    "A": "La naturaleza existe; lo social le da usos y significados.",
+    "B": "Cada uno tiene historia, cultura y actividades propias.",
+    "D": "Los mapas representan el espacio, no lo producen."
+   }
+  },
+  {
+   "pregunta": "3m-edc-oa7-002",
+   "alternativas": {
+    "A": "El origen del cambio está en el mercado mundial.",
+    "C": "La actividad minera marca la vida de la ciudad.",
+    "D": "También se usa para analizar niveles de un fenómeno."
+   }
+  },
+  {
+   "pregunta": "3m-edc-oa7-003",
+   "alternativas": {
+    "A": "El ejemplo no trata de límites entre Estados.",
+    "B": "No hay información sobre esa decisión.",
+    "C": "Al contrario: el río permite comerciar."
+   }
+  },
+  {
+   "pregunta": "3m-edc-oa7-004",
+   "alternativas": {
+    "A": "Se refiere al cambio de autoridades.",
+    "C": "Es una garantía de los procesos penales.",
+    "D": "Se refiere a empresas y mercados."
+   }
+  },
+  {
+   "pregunta": "3m-edc-oa7-005",
+   "alternativas": {
+    "A": "No se relaciona con riesgos ni derechos.",
+    "B": "La participación es parte de la solución.",
+    "C": "Normaliza el daño en vez de analizar su causa."
+   }
+  },
+  {
+   "pregunta": "3m-edc-oa7-006",
+   "alternativas": {
+    "A": "Reduce a lo económico un vínculo mucho más amplio.",
+    "B": "Fue habitado y nombrado mucho antes.",
+    "D": "Las comunas son divisiones posteriores."
+   }
+  },
+  {
+   "pregunta": "3m-edc-oa7-007",
+   "alternativas": {
+    "B": "Se traspasan atribuciones, no personas.",
+    "C": "El país sigue siendo unitario y con leyes comunes.",
+    "D": "Eso es centralizar."
+   }
+  },
+  {
+   "pregunta": "3m-edc-oa7-008",
+   "alternativas": {
+    "A": "Más comunas no le darían poder de decisión sobre el gasto.",
+    "B": "En un Estado unitario las regiones no tienen Constitución propia.",
+    "D": "La ubicación no resuelve quién decide."
+   }
+  },
+  {
+   "pregunta": "3m-edc-oa7-009",
+   "alternativas": {
+    "B": "Toma las centenas como porcentaje, sin dividir por 12 000.",
+    "C": "El aumento es de 900 personas, no de 9 %.",
+    "D": "El total es igual, pero la composición cambió."
+   }
+  },
+  {
+   "pregunta": "3m-edc-oa7-010",
+   "alternativas": {
+    "A": "Aparecer no equivale a decidir.",
+    "B": "El enunciado dice que nadie les preguntó.",
+    "C": "Lo organizó el colegio sin su opinión."
+   }
+  },
+  {
+   "pregunta": "edc-3m-oa1-p1",
+   "alternativas": {
+    "b": "Concentrar los poderes elimina los límites que la ley impone.",
+    "c": "Sin pluralismo hay menos control sobre la autoridad."
+   }
+  },
+  {
+   "pregunta": "edc-3m-oa1-p2",
+   "alternativas": {
+    "b": "El Congreso aprueba leyes: la separación no lo impide.",
+    "c": "Busca lo contrario: resguardar la independencia judicial."
+   }
+  },
+  {
+   "pregunta": "edc-3m-oa1-c1",
+   "alternativas": {
+    "b": "Prohibir opiniones de la minoría niega el pluralismo.",
+    "c": "El pluralismo no cambia el método de elección."
+   }
+  },
+  {
+   "pregunta": "edc-3m-oa1-c2",
+   "alternativas": {
+    "b": "El clientelismo entrega favores a cambio de apoyo.",
+    "c": "Actuar con arbitrariedad es decidir sin fundamento."
+   }
+  },
+  {
+   "pregunta": "edc-3m-oa1-c3",
+   "alternativas": {
+    "b": "Votar y ser candidato son actos públicos.",
+    "c": "Los cargos públicos no se compran ni se venden."
+   }
+  },
+  {
+   "pregunta": "edc-3m-oa2-p1",
+   "alternativas": {
+    "b": "La Defensoría defiende a la persona imputada.",
+    "c": "Fiscaliza impuestos, no dirige la investigación penal general."
+   }
+  },
+  {
+   "pregunta": "edc-3m-oa2-p2",
+   "alternativas": {
+    "b": "Una patente autoriza un negocio, no protege la libertad.",
+    "c": "El problema es una detención, no un contrato de trabajo."
+   }
+  },
+  {
+   "pregunta": "edc-3m-oa2-c1",
+   "alternativas": {
+    "b": "La Contraloría revisa la legalidad de actos del Estado.",
+    "c": "El Banco Central cuida la estabilidad de los precios."
+   }
+  },
+  {
+   "pregunta": "edc-3m-oa2-c2",
+   "alternativas": {
+    "b": "La acusación necesita pruebas.",
+    "c": "Quien juzga debe ser distinto de quien acusa."
+   }
+  },
+  {
+   "pregunta": "edc-3m-oa2-c3",
+   "alternativas": {
+    "b": "Es un trámite comercial, sin un derecho amenazado.",
+    "c": "Es un trámite administrativo común."
+   }
+  },
+  {
+   "pregunta": "edc-3m-oa4-p1",
+   "alternativas": {
+    "b": "Es una promoción que afecta solo a quienes compran.",
+    "c": "Ahorrar no traslada un costo a terceros."
+   }
+  },
+  {
+   "pregunta": "edc-3m-oa4-p2",
+   "alternativas": {
+    "b": "Lo pagan todas las personas al consumir.",
+    "c": "La tasa es la misma para cualquier sueldo."
+   }
+  },
+  {
+   "pregunta": "edc-3m-oa4-c1",
+   "alternativas": {
+    "b": "La colusión busca subir o mantener altos los precios.",
+    "c": "Al ponerse de acuerdo, reducen las alternativas reales."
+   }
+  },
+  {
+   "pregunta": "edc-3m-oa4-c2",
+   "alternativas": {
+    "b": "Elegir profesión es una libertad personal.",
+    "c": "En una economía mixta existe iniciativa privada."
+   }
+  },
+  {
+   "pregunta": "edc-3m-oa4-c3",
+   "alternativas": {
+    "b": "Un monto fijo no considera la capacidad de pago.",
+    "c": "Progresivo se refiere a la tasa según ingreso, no al origen."
+   }
+  },
+  {
+   "pregunta": "edc-3m-oa5-p1",
+   "alternativas": {
+    "b": "Los derechos humanos son universales.",
+    "c": "No caducan con la edad."
+   }
+  },
+  {
+   "pregunta": "edc-3m-oa5-p2",
+   "alternativas": {
+    "b": "Los derechos humanos no prescriben.",
+    "c": "Se amplía el acceso: no se limita la universalidad."
+   }
+  },
+  {
+   "pregunta": "edc-3m-oa5-c1",
+   "alternativas": {
+    "b": "Primero se usan las vías del propio país.",
+    "c": "Atiende violaciones de derechos por parte de Estados."
+   }
+  },
+  {
+   "pregunta": "edc-3m-oa5-c2",
+   "alternativas": {
+    "b": "No existe un plazo de cinco años para estos crímenes.",
+    "c": "No dependen de la voluntad de un gobierno."
+   }
+  },
+  {
+   "pregunta": "edc-3m-oa5-c3",
+   "alternativas": {
+    "b": "No se trata de una ventaja económica.",
+    "c": "Los derechos no son temporales."
+   }
+  },
+  {
+   "pregunta": "edc-3m-oa6-p1",
+   "alternativas": {
+    "b": "Esperar sin actuar no es participar.",
+    "c": "La fuerza reemplaza al diálogo y vulnera derechos."
+   }
+  },
+  {
+   "pregunta": "edc-3m-oa6-p2",
+   "alternativas": {
+    "b": "Imponer una opinión es lo contrario de deliberar.",
+    "c": "Deliberar exige presentar argumentos."
+   }
+  },
+  {
+   "pregunta": "edc-3m-oa6-c1",
+   "alternativas": {
+    "b": "Hay muchas vías antes de los 18 años.",
+    "c": "La participación no depende de pagar impuestos."
+   }
+  },
+  {
+   "pregunta": "edc-3m-oa6-c2",
+   "alternativas": {
+    "b": "El aislamiento debilita los lazos.",
+    "c": "Las normas comunes también sostienen la convivencia."
+   }
+  },
+  {
+   "pregunta": "edc-3m-oa6-c3",
+   "alternativas": {
+    "b": "Dictar sentencias corresponde a los tribunales.",
+    "c": "El Banco Central es un organismo autónomo nacional."
+   }
+  },
+  {
+   "pregunta": "edc-3m-oa7-p1",
+   "alternativas": {
+    "b": "El alcalde dirige una comuna, no la región.",
+    "c": "Pertenece al Poder Judicial."
+   }
+  },
+  {
+   "pregunta": "edc-3m-oa7-p2",
+   "alternativas": {
+    "b": "Los municipios son parte de la solución.",
+    "c": "Los mapas no concentran decisiones."
+   }
+  },
+  {
+   "pregunta": "edc-3m-oa7-c1",
+   "alternativas": {
+    "b": "Las tasas no se definen en un plan comunal.",
+    "c": "Los senadores se eligen por votación."
+   }
+  },
+  {
+   "pregunta": "edc-3m-oa7-c2",
+   "alternativas": {
+    "b": "Ríos y montañas existen: la sociedad les da usos y sentidos.",
+    "c": "Los climas son diversos."
+   }
+  },
+  {
+   "pregunta": "edc-3m-oa7-c3",
+   "alternativas": {
+    "b": "Las relaciones exteriores dependen del Presidente.",
+    "c": "Los billetes los emite el Banco Central."
+   }
+  }
+ ],
+ "explicaciones": [
+  {
+   "modulo": 1,
+   "pregunta": "Alguien afirma: «Si hay elecciones, ya hay democracia». Responde con tus palabras y explica qué papel cumplen la justicia y el Estado.",
+   "pauta": [
+    "Reconoce que las elecciones son necesarias, pero no suficientes.",
+    "Menciona el Estado de derecho o los límites al poder.",
+    "Explica por qué una persona necesita acceso a una justicia imparcial.",
+    "Da un ejemplo de una función económica del Estado."
+   ]
+  },
+  {
+   "modulo": 2,
+   "pregunta": "Elige un problema de tu barrio o comuna. Explica con tus palabras qué derecho afecta, por qué ocurre en ese lugar y cómo podrían participar los vecinos.",
+   "pauta": [
+    "Relaciona el problema con al menos un derecho.",
+    "Describe una causa vinculada al territorio.",
+    "Propone una acción colectiva y pacífica.",
+    "Explica cómo la propuesta beneficia a la comunidad y no solo a un grupo."
+   ]
+  }
+ ]
+}

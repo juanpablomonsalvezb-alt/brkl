@@ -4,153 +4,430 @@
   "curso": "3.º Medio",
   "asignatura": "Educación Ciudadana",
   "capituloEtiqueta": "OA 6 · Módulo 2 · Derechos Humanos, Participación y Territorio",
-  "fuenteMineduc": "Referencia curricular: manual escolar de Educación Ciudadana para enseñanza media superior (Mineduc / SM) y temario oficial de exámenes libres. Redacción, casos y actividades de elaboración propia.",
+  "fuenteMineduc": "Referencia: Educación Ciudadana 3.º medio, Texto del Estudiante (MINEDUC, 2026), unidad 3, lección 2, págs. 76 a 86, y temario oficial de exámenes libres. Redacción, ejemplos y diagramas propios.",
   "paginas": [
     {
       "numero": 1,
-      "tituloCorto": "Portada de la guía",
-      "subtituloIndice": "Portada",
-      "textoVoz": "Portada de la guía. Comparar mecanismos de participación institucional y comunitaria evaluando su aporte a la cohesión social y democrática..",
+      "tituloCorto": "Lo que hacemos juntos",
+      "subtituloIndice": "Participación y bien común",
+      "textoVoz": "En esta guía aprenderás distintas formas de participar y a evaluar si una propuesta beneficia a la comunidad.",
       "bloques": [
         {
           "tipo": "apertura",
-          "numeroCapitulo": "6",
+          "numeroCapitulo": "2",
           "etiquetaUnidad": "Módulo 2 · Derechos Humanos, Participación y Territorio · OA 6",
-          "titulo": "Participación Ciudadana y Bien Común"
+          "titulo": "Participación ciudadana y bien común"
         },
         {
-          "tipo": "parrafo",
-          "texto": "Participar en democracia no se limita a votar en elecciones: también abarca centros de estudiantes, juntas de vecinos, voluntariados ambientales, presupuestos participativos y debates públicos informados."
+          "tipo": "bajada",
+          "texto": "Afuera del liceo pasan autos a toda velocidad. Todos se quejan. Un día, alguien pregunta: ¿y si hacemos algo?"
         },
         {
-          "tipo": "parrafo",
-          "texto": "En esta guía explorarás los canales de participación institucional y no institucional y cómo fortalecer la convivencia democrática."
+          "tipo": "puente_doble",
+          "izquierdaTitulo": "Lo que ya sabes",
+          "izquierdaItems": [
+            "Votar es una forma de participar",
+            "Los derechos conllevan responsabilidades"
+          ],
+          "derechaTitulo": "Lo que vas a lograr",
+          "derechaItems": [
+            "Reconocer formas de participación",
+            "Distinguir tipos de bienes",
+            "Comparar tres perspectivas",
+            "Diseñar una acción orientada al bien común"
+          ]
         },
         {
           "tipo": "recuadro",
-          "titulo": "Meta de aprendizaje",
+          "titulo": "Bien común",
           "parrafos": [
-            "Evaluarás distintas modalidades de participación ciudadana y diseñarás propuestas viables para problemas reales de tu comunidad."
+            "Son las condiciones que permiten a **todas las personas** desarrollarse. No es la suma de intereses ni lo que pide el grupo más ruidoso."
           ]
         }
       ]
     },
     {
       "numero": 2,
-      "tituloCorto": "Modalidades de participación ciudadana",
-      "subtituloIndice": "Concepto",
-      "textoVoz": "Modalidades de participación ciudadana. Módulo 2 · Derechos Humanos, Participación y Territorio.",
+      "tituloCorto": "Más allá del voto",
+      "subtituloIndice": "Muchas formas de incidir",
+      "textoVoz": "Participar es influir en decisiones que nos afectan.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Modalidades de participación ciudadana"
-        },
-        {
-          "tipo": "subtitulo_h3",
-          "texto": "Canales complementarios de acción cívica"
+          "texto": "Un repertorio amplio"
         },
         {
           "tipo": "tabla",
           "columnas": [
-            "Modalidad",
-            "Ejemplos concretos",
-            "Aporte al bien común"
+            "Forma",
+            "Ejemplo"
           ],
           "filas": [
             [
               "Electoral",
-              "Votaciones municipales, parlamentarias, presidenciales y plebiscitos",
-              "Define representantes y rumbos colectivos"
+              "Votar o ser candidato"
             ],
             [
-              "Institucional local",
-              "Juntas de vecinos, COSOC, audiencias públicas y presupuestos participativos",
-              "Incide directamente en prioridades del barrio"
+              "Consultiva",
+              "Opinar en una consulta pública"
             ],
             [
-              "Comunitaria y social",
-              "Voluntariados, clubes culturales, centros de estudiantes, ONG",
-              "Construye tejido social y solidaridad cotidiana"
+              "Comunitaria",
+              "Junta de vecinos, voluntariado"
             ],
             [
-              "Incidencia digital",
-              "Consultas públicas en línea, campañas informativas verificadas",
-              "Amplía voces jóvenes y fiscalización ciudadana"
+              "Fiscalizadora",
+              "Pedir cuentas de una obra"
+            ],
+            [
+              "Movilización",
+              "Marcha o campaña pacífica"
             ]
           ]
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "La Ley 20.500 reconoce el derecho a asociarse y a participar en la gestión pública. Antes de los 18 años también puedes participar: centro de estudiantes, consejo escolar, agrupaciones culturales o ambientales."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Firmar una petición sirve de algo?",
+          "respuesta": "Puede servir si tiene un objetivo claro, llega a quien decide y se complementa con otras acciones."
         }
       ]
     },
     {
       "numero": 3,
-      "tituloCorto": "Ejemplo guiado: diseñar una iniciativa comunitaria",
-      "subtituloIndice": "Ejemplo",
-      "textoVoz": "Ejemplo guiado: diseñar una iniciativa comunitaria. Módulo 2 · Derechos Humanos, Participación y Territorio.",
+      "tituloCorto": "Bienes y reglas",
+      "subtituloIndice": "Públicos, comunes y globales",
+      "textoVoz": "El tipo de bien ayuda a decidir cómo cuidarlo.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Ejemplo guiado: diseñar una iniciativa comunitaria"
+          "texto": "Dos preguntas"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "¿Se puede **excluir** a alguien? ¿El uso de una persona **reduce** lo que queda para otra? Si queda menos, el bien es **rival**."
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Bien",
+            "¿Es rival?",
+            "Ejemplo"
+          ],
+          "filas": [
+            [
+              "Público",
+              "No",
+              "Alumbrado, defensa"
+            ],
+            [
+              "Común",
+              "Sí",
+              "Peces, bosques"
+            ],
+            [
+              "Común global",
+              "No, y beneficia a la humanidad",
+              "Capa de ozono"
+            ]
+          ]
         },
         {
           "tipo": "ejemplo",
-          "kicker": "De diagnóstico escolar a propuesta ciudadana",
-          "enunciado": "En un liceo detectan falta de iluminación y cruces seguros en la calle de acceso.",
+          "kicker": "Ejemplo 1 · La caleta",
+          "enunciado": "Diez botes pescan sin límite.",
           "pasos": [
-            "Paso 1: Levantan evidencia concreta (fotos, horarios críticos y firmas de familias y vecinos).",
-            "Paso 2: Identifican la autoridad competente (Dirección de Tránsito municipal y Concejo Municipal).",
-            "Paso 3: Presentan una solicitud formal en audiencia pública acompañada por la junta de vecinos.",
-            "Conclusión: Combinar organización estudiantil, evidencia verificable y canales municipales multiplica la eficacia ciudadana."
+            "Cada uno gana más hoy.",
+            "En pocos años casi no quedan peces.",
+            "Acuerdan cuotas y turnos.",
+            "La **regla compartida** protege el recurso y el trabajo."
           ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué cuesta cuidar los bienes globales?",
+          "respuesta": "Porque ningún país puede protegerlos solo y no siempre hay reglas obligatorias."
         }
       ]
     },
     {
       "numero": 4,
-      "tituloCorto": "Práctica de participación",
-      "subtituloIndice": "Practica",
-      "textoVoz": "Práctica de participación. Módulo 2 · Derechos Humanos, Participación y Territorio.",
+      "tituloCorto": "Tres perspectivas",
+      "subtituloIndice": "Persona, república y comunidad",
+      "textoVoz": "Cada perspectiva destaca un aspecto distinto de la ciudadanía.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Práctica de participación"
+          "texto": "Comparar énfasis"
         },
         {
-          "tipo": "subtitulo_h3",
-          "texto": "Piensa en soluciones colectivas"
+          "tipo": "tabla",
+          "columnas": [
+            "Perspectiva",
+            "Pone en el centro",
+            "Riesgo si se exagera"
+          ],
+          "filas": [
+            [
+              "Liberalismo",
+              "Autonomía y libertades",
+              "Descuidar lo colectivo"
+            ],
+            [
+              "Republicanismo",
+              "Compromiso con lo público",
+              "Exigir demasiado a cada persona"
+            ],
+            [
+              "Comunitarismo",
+              "Pertenencia y solidaridad",
+              "Presionar a quien piensa distinto"
+            ]
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 2 · Una plaza abandonada",
+          "enunciado": "Tres vecinos opinan sobre qué hacer.",
+          "pasos": [
+            "Liberal: «Que cada uno decida si ayuda».",
+            "Republicano: «Cuidar lo público es un deber cívico».",
+            "Comunitarista: «Es nuestra plaza: nos une como barrio».",
+            "Las tres razones pueden **complementarse**."
+          ]
         },
         {
           "tipo": "pausa_reflexiva",
-          "pregunta": "Desafío 1: Explica qué es el 'bien común' y por qué no equivale simplemente al interés privado de un grupo pequeño.",
-          "respuesta": "Orientación: Relaciona bien común con condiciones de dignidad compartidas por toda la comunidad."
-        },
-        {
-          "tipo": "pausa_reflexiva",
-          "pregunta": "Desafío 2: Propón una iniciativa participativa concreta que pueda realizarse en tu barrio o liceo en menos de un semestre.",
-          "respuesta": "Orientación: Define objetivo, actores involucrados y canal institucional."
+          "pregunta": "¿Hay que elegir una sola perspectiva?",
+          "respuesta": "No. Son lentes para analizar. Una misma persona puede reconocer valor en las tres."
         }
       ]
     },
     {
       "numero": 5,
-      "tituloCorto": "Cierre y vocabulario clave",
-      "subtituloIndice": "Cierre",
-      "textoVoz": "Cierre y vocabulario clave. Módulo 2 · Derechos Humanos, Participación y Territorio.",
+      "tituloCorto": "Deliberar",
+      "subtituloIndice": "Decidir mejor entre todos",
+      "textoVoz": "Deliberar no es ganar una discusión: es mejorar una decisión.",
       "bloques": [
         {
           "tipo": "subtitulo",
-          "texto": "Cierre y vocabulario clave"
-        },
-        {
-          "tipo": "subtitulo_h3",
-          "texto": "Conceptos clave"
+          "texto": "Condiciones"
         },
         {
           "tipo": "lista_numerada",
           "items": [
-            "Bien común: conjunto de condiciones sociales que permiten el desarrollo integral de todas las personas.",
-            "Tejido social: red de vínculos de confianza, cooperación y organización dentro de una comunidad.",
-            "Presupuesto participativo: mecanismo municipal donde vecinos deciden en qué proyectos locales invertir fondos.",
-            "Deliberación: intercambio respetuoso de razones para tomar decisiones colectivas informadas."
+            "Tener información común.",
+            "Escuchar a quienes serán afectados.",
+            "Dar razones y no solo gustos.",
+            "Aceptar que puedes cambiar de opinión.",
+            "Dejar por escrito los acuerdos."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 3 · Cancha o huerto",
+          "enunciado": "Hay un terreno y dos propuestas.",
+          "pasos": [
+            "Se revisan costo, uso y mantención.",
+            "Personas mayores piden sombra y asientos.",
+            "Surge una tercera idea: huerto con zona de juegos.",
+            "La deliberación **creó una opción** que nadie tenía al comienzo."
+          ]
+        },
+        {
+          "tipo": "alerta",
+          "titulo": "Votar demasiado pronto",
+          "parrafos": [
+            "Una votación sin información puede dividir al grupo y dejar fuera buenas alternativas."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Qué hacer si no hay consenso?",
+          "respuesta": "Aplicar una regla acordada antes, como la mayoría, y registrar las objeciones."
+        }
+      ]
+    },
+    {
+      "numero": 6,
+      "tituloCorto": "Participar en la historia",
+      "subtituloIndice": "Movimientos que cambiaron reglas",
+      "textoVoz": "Muchos derechos nacieron de la acción colectiva.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "De la demanda a la ley"
+        },
+        {
+          "tipo": "figura",
+          "figura": {
+            "tipo": "flujo_pasos",
+            "rotulo": "Un recorrido frecuente",
+            "pie": "No es rápido ni seguro, pero ha ocurrido muchas veces.",
+            "pasos": [
+              {
+                "etiqueta": "Problema",
+                "expresion": "Se comparte una experiencia",
+                "detalle": "Jornadas de 14 horas"
+              },
+              {
+                "etiqueta": "Organización",
+                "expresion": "Se formula una demanda",
+                "detalle": "Sindicatos, campañas"
+              },
+              {
+                "etiqueta": "Cambio",
+                "expresion": "Se crea una norma",
+                "detalle": "Jornada de ocho horas"
+              }
+            ]
+          }
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "En Taiwán, en 2014, estudiantes ocuparon el Parlamento para pedir transparencia en un acuerdo comercial. Se le llamó **Movimiento de los Girasoles**."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "Las crisis económicas también pueden impulsar la participación: ollas comunes, cooperativas o protestas."
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Toda movilización busca el bien común?",
+          "respuesta": "No necesariamente. Hay que revisar sus fines, sus medios y a quién beneficia."
+        }
+      ]
+    },
+    {
+      "numero": 7,
+      "tituloCorto": "Pueblos y participación",
+      "subtituloIndice": "Ser parte de las decisiones",
+      "textoVoz": "La participación debe incluir a quienes han sido excluidos.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Consulta y reconocimiento"
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El **Convenio 169 de la OIT** establece que los pueblos indígenas y tribales deben ser consultados sobre medidas que los afecten directamente. La consulta debe hacerse **antes** de decidir, de buena fe y de forma adecuada."
+        },
+        {
+          "tipo": "parrafo",
+          "texto": "El pueblo tribal afrodescendiente chileno obtuvo reconocimiento legal en 2019, tras años de organización, sobre todo en Arica."
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 4 · Informar no es consultar",
+          "enunciado": "Una empresa anuncia un camino que cruza un lugar ceremonial.",
+          "pasos": [
+            "Entrega folletos cuando la obra ya comenzó.",
+            "La comunidad no pudo influir.",
+            "Hubo **información**, pero no una consulta adecuada."
+          ]
+        },
+        {
+          "tipo": "pausa_reflexiva",
+          "pregunta": "¿Por qué importa el momento?",
+          "respuesta": "Porque participar solo tiene sentido si todavía es posible modificar la decisión."
+        }
+      ]
+    },
+    {
+      "numero": 8,
+      "tituloCorto": "Del problema a la acción",
+      "subtituloIndice": "Un proyecto para tu comunidad",
+      "textoVoz": "Una buena propuesta define problema, responsables y evidencia.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Seis pasos"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "**Observa:** ¿qué ocurre y a quién afecta?",
+            "**Mide:** reúne datos simples.",
+            "**Identifica** quién puede decidir.",
+            "**Propón** una solución posible.",
+            "**Suma** apoyos y escucha objeciones.",
+            "**Evalúa** si el problema cambió."
+          ]
+        },
+        {
+          "tipo": "ejemplo",
+          "kicker": "Ejemplo 5 · El cruce del liceo",
+          "enunciado": "Cuentan autos durante una semana: 3 de cada 10 no se detienen.",
+          "pasos": [
+            "Presentan los datos al municipio.",
+            "Piden señalética y un paso peatonal.",
+            "Un mes después vuelven a medir.",
+            "La evidencia convierte una queja en una **propuesta**."
+          ]
+        },
+        {
+          "tipo": "recuadro",
+          "titulo": "Prueba del bien común",
+          "parrafos": [
+            "Pregunta: ¿quién gana?, ¿quién pierde?, ¿quién no fue escuchado?, ¿se respetan los derechos de todos?"
+          ]
+        }
+      ]
+    },
+    {
+      "numero": 9,
+      "tituloCorto": "Errores frecuentes y síntesis",
+      "subtituloIndice": "Lo esencial antes de practicar",
+      "textoVoz": "Revisa las confusiones comunes y las ideas que debes dominar.",
+      "bloques": [
+        {
+          "tipo": "subtitulo",
+          "texto": "Confusiones comunes"
+        },
+        {
+          "tipo": "tabla",
+          "columnas": [
+            "Error",
+            "Corrección"
+          ],
+          "filas": [
+            [
+              "Participar es solo votar",
+              "También es deliberar, organizarse y fiscalizar"
+            ],
+            [
+              "Bien común es lo que quiere la mayoría",
+              "Debe respetar los derechos de todos"
+            ],
+            [
+              "Bien público y común son iguales",
+              "El uso de un bien común puede agotarlo"
+            ],
+            [
+              "Informar es consultar",
+              "Consultar permite influir antes"
+            ],
+            [
+              "Los menores de 18 no participan",
+              "Tienen muchas vías"
+            ]
+          ]
+        },
+        {
+          "tipo": "subtitulo",
+          "texto": "Cinco ideas para recordar"
+        },
+        {
+          "tipo": "lista_numerada",
+          "items": [
+            "Hay muchas formas de participar.",
+            "Los bienes comunes necesitan reglas.",
+            "Liberalismo, republicanismo y comunitarismo ponen énfasis distintos.",
+            "Deliberar mejora las decisiones.",
+            "Una propuesta se apoya en evidencia."
           ]
         }
       ]
