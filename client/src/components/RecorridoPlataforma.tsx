@@ -73,33 +73,33 @@ function Lamina({ parada, i, pos, quieto, activa }: { parada: Parada; i: number;
 
   return (
     <motion.div
-      className="rp-lamina"
+      className="rpl-lamina"
       style={quieto ? { opacity: activa ? 1 : 0 } : { y, scale, rotateX }}
       inert={!activa}
     >
       {parada.alt ? (
-        <div className="rp-zoom" data-abierto={abierto ? "" : undefined} style={abierto ? { "--x": `${abierto.x}%`, "--y": `${abierto.y}%`, "--mx": `${abierto.mx}%`, "--my": `${abierto.my}%` } as React.CSSProperties : undefined}>
+        <div className="rpl-zoom" data-abierto={abierto ? "" : undefined} style={abierto ? { "--x": `${abierto.x}%`, "--y": `${abierto.y}%`, "--mx": `${abierto.mx}%`, "--my": `${abierto.my}%` } as React.CSSProperties : undefined}>
           <picture>
             <source media="(max-width: 860px)" srcSet={`/images/recorrido/${parada.id}-m.webp`} />
             <img src={`/images/recorrido/${parada.id}.webp`} alt={parada.alt} loading="lazy" decoding="async" />
           </picture>
           {!abierto && parada.puntos.map((q, k) => (
             <button
-              key={q.texto} type="button" className="rp-punto" aria-label={`Acercar: ${q.texto}`}
+              key={q.texto} type="button" className="rpl-punto" aria-label={`Acercar: ${q.texto}`}
               style={{ "--x": `${q.x}%`, "--y": `${q.y}%`, "--mx": `${q.mx}%`, "--my": `${q.my}%` } as React.CSSProperties}
               onClick={() => setPunto(k)}
             />
           ))}
         </div>
       ) : (
-        <div className="rp-familia">
-          <p className="rp-ejemplo">Resumen semanal · Ejemplo</p>
-          <div className="rp-kpis">
+        <div className="rpl-familia">
+          <p className="rpl-ejemplo">Resumen semanal · Ejemplo</p>
+          <div className="rpl-kpis">
             <p><span>Constancia</span><strong>4 de 5 días</strong></p>
             <p><span>Dominio promedio</span><strong>85,5 %</strong></p>
           </div>
           {MATERIAS.map(([m, v]) => (
-            <div key={m} className="rp-materia">
+            <div key={m} className="rpl-materia">
               <p><strong>{m}</strong><span>{v} %</span></p>
               <div aria-hidden="true"><i style={{ width: activa ? `${v}%` : 0 }} /></div>
             </div>
@@ -107,11 +107,11 @@ function Lamina({ parada, i, pos, quieto, activa }: { parada: Parada; i: number;
         </div>
       )}
       {abierto && (
-        <button type="button" className="rp-nota" onClick={() => setPunto(null)} aria-label={`${abierto.texto} Cerrar acercamiento`}>
+        <button type="button" className="rpl-nota" onClick={() => setPunto(null)} aria-label={`${abierto.texto} Cerrar acercamiento`}>
           <span>{abierto.texto}</span><X size={18} aria-hidden="true" />
         </button>
       )}
-      <motion.span className="rp-velo" aria-hidden="true" style={{ opacity: quieto ? 0 : velo }} />
+      <motion.span className="rpl-velo" aria-hidden="true" style={{ opacity: quieto ? 0 : velo }} />
     </motion.div>
   );
 }
@@ -139,30 +139,30 @@ export function RecorridoPlataforma({ medir }: { medir: (evento: AccionPortada) 
   };
 
   return (
-    <section className="rp-sec" aria-labelledby="rp-titulo">
-      <div className="bi-wrap rp-cabeza">
+    <section className="rpl-sec" aria-labelledby="rpl-titulo">
+      <div className="bi-wrap rpl-cabeza">
         <p className="bi-label">En el aula · Plataforma real</p>
-        <h2 id="rp-titulo">Mira el colegio por dentro.</h2>
+        <h2 id="rpl-titulo">Mira el colegio por dentro.</h2>
       </div>
-      <div ref={pista} className="rp-pista" style={{ "--n": N } as React.CSSProperties}>
-        <div className="rp-fijo">
-          <div className="bi-wrap rp-escena">
-            <nav ref={menu} className="rp-nav" aria-label="Partes del colegio">
+      <div ref={pista} className="rpl-pista" style={{ "--n": N } as React.CSSProperties}>
+        <div className="rpl-fijo">
+          <div className="bi-wrap rpl-escena">
+            <nav ref={menu} className="rpl-nav" aria-label="Partes del colegio">
               {PARADAS.map((p, i) => (
                 <button key={p.id} type="button" aria-current={i === activa ? "step" : undefined} onClick={() => irA(i)}>{p.nombre}</button>
               ))}
             </nav>
-            <div className="rp-textos">
+            <div className="rpl-textos">
               {PARADAS.map((p, i) => (
-                <div key={p.id} className="rp-texto" data-estado={i === activa ? "activa" : i < activa ? "antes" : "despues"} inert={i !== activa}>
-                  <p className="rp-nombre">{p.nombre}</p>
+                <div key={p.id} className="rpl-texto" data-estado={i === activa ? "activa" : i < activa ? "antes" : "despues"} inert={i !== activa}>
+                  <p className="rpl-nombre">{p.nombre}</p>
                   <h3>{p.titulo}</h3>
                   <p>{p.texto}</p>
                   <a href={p.enlace} onClick={() => p.id === "vortice" && medir("explora_clase")}>{p.accion} <ArrowRight size={18} aria-hidden="true" /></a>
                 </div>
               ))}
             </div>
-            <div className="rp-mazo">
+            <div className="rpl-mazo">
               {PARADAS.map((p, i) => <Lamina key={p.id} parada={p} i={i} pos={pos} quieto={quieto} activa={i === activa} />)}
             </div>
           </div>
