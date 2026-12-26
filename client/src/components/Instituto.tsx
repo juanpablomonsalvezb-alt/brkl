@@ -8,7 +8,7 @@ import "./instituto.css";
 import BloqueValor from "./BloqueValor";
 import { RutaPaesPortada } from "./RutaPaesPortada";
 import { MetodoPortada } from "./MetodoPortada";
-import { PlataformaPortada } from "./PlataformaPortada";
+import { RecorridoPlataforma } from "./RecorridoPlataforma";
 import { PerfilesFamiliares } from "./PerfilesFamiliares";
 import { SimuladorPlanBarkley } from "./SimuladorPlanBarkley";
 import { DiagnosticoRapido } from "./DiagnosticoRapido";
@@ -201,7 +201,7 @@ export function InicioInstituto({medir}:{medir:(evento:AccionPortada)=>void}){
     </div>
 
     <IntroVideo />
-    <TransicionModulo><PlataformaPortada medir={medir} /></TransicionModulo>
+    <RecorridoPlataforma medir={medir} />
     <TransicionModulo><PerfilesFamiliares /></TransicionModulo>
     <MetodoPortada />
     <TransicionModulo><SimuladorPlanBarkley /></TransicionModulo>
