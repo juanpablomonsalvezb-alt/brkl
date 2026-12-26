@@ -42,7 +42,7 @@ const PARADAS: Parada[] = [
     enlace: "/together", accion: "Conocer la sala de estudio", alt: "Entrada a la sala de estudio en silencio de Together",
     puntos: [
       { x: 71, y: 65, mx: 92, my: 68, texto: "Escribe qué quiere lograr en este bloque." },
-      { x: 71, y: 77, mx: 92, my: 81, texto: "Y entra a la sala para concentrarse." },
+      { x: 71, y: 75, mx: 92, my: 81, texto: "Y entra a la sala para concentrarse." },
     ],
   },
   {
@@ -80,8 +80,8 @@ function Lamina({ parada, i, pos, quieto, activa }: { parada: Parada; i: number;
       {parada.alt ? (
         <div className="rpl-zoom" data-abierto={abierto ? "" : undefined} style={abierto ? { "--x": `${abierto.x}%`, "--y": `${abierto.y}%`, "--mx": `${abierto.mx}%`, "--my": `${abierto.my}%` } as React.CSSProperties : undefined}>
           <picture>
-            <source media="(max-width: 860px)" srcSet={`/images/recorrido/${parada.id}-m.webp`} />
-            <img src={`/images/recorrido/${parada.id}.webp`} alt={parada.alt} loading="lazy" decoding="async" />
+            <source media="(max-width: 860px)" srcSet={`/images/recorrido/${parada.id}-m.webp?v=2`} />
+            <img src={`/images/recorrido/${parada.id}.webp?v=2`} alt={parada.alt} loading="lazy" decoding="async" />
           </picture>
           {!abierto && parada.puntos.map((q, k) => (
             <button
