@@ -1,30 +1,27 @@
 /* Método Barkley · paleta 60/30/10: Hielo #F5F8FC · Medianoche #0A192F · Cian #0284C7 */
-.bk-metodo {position:relative;background:#E9F0F8;color:#0A192F;border-top:1px solid #CFDCEB;border-bottom:1px solid #CFDCEB}
-.bk-metodo h2,.bk-metodo h3 {font-family:'Newsreader',Georgia,serif;font-weight:500;letter-spacing:-.03em;text-wrap:balance}
-.bk-metodo h2 {font-size:clamp(2.4rem,5vw,4.4rem);line-height:1.04;margin:.25em 0 0}
+.bk-metodo {position:relative;padding:clamp(48px,7vw,104px) 0;background:#E9F0F8;color:#0A192F;border-top:1px solid #CFDCEB;border-bottom:1px solid #CFDCEB}
+.bk-metodo h2 {font-family:'Newsreader',Georgia,serif;font-weight:500;letter-spacing:-.03em;text-wrap:balance}
+.bk-metodo h2 {font-size:clamp(2.1rem,3.8vw,3.8rem);line-height:1.05;margin:.3em 0}
 .bk-metodo button:focus-visible,.bk-metodo a:focus-visible {outline:3px solid #0284C7;outline-offset:3px}
 .bk-metodo .bi-label{color:#0369A1}
-.bk-metodo-num{font-variant-numeric:tabular-nums;color:#0284C7;margin-right:6px;font-weight:800}
 
-/* Tarjeta de cada pilar */
+/* Tarjeta única: imagen y texto */
 .bk-metodo-panel {display:grid;grid-template-columns:1.08fr 1fr;background:#FFFFFF;border:1px solid #CFDCEB;border-radius:20px;overflow:hidden;box-shadow:0 24px 54px -26px rgba(10,25,47,.28)}
-.bk-metodo-arte {display:block;position:relative;min-width:0;min-height:340px;background:#071224;overflow:hidden}
+.bk-metodo-arte {display:block;position:relative;min-width:0;min-height:clamp(280px,34vw,480px);background:#071224;overflow:hidden}
 .bk-metodo-copy {align-self:center;min-width:0;padding:clamp(24px,3.6vw,56px)}
-.bk-metodo h3 {font-size:clamp(1.9rem,3vw,3.1rem);line-height:1.08;margin:.3em 0}
 .bk-metodo-copy>p:not(.bi-label) {line-height:1.65;font-size:1.05rem;color:#324966;margin:1em 0 1.5em}
 .bk-metodo-copy a {display:inline-flex;align-items:center;gap:8px;color:#0A192F;font-weight:700;text-decoration:none;border-bottom:2px solid #0284C7;padding-bottom:3px;transition:color .18s ease,gap .18s ease}
 .bk-metodo-copy a:hover {color:#0369A1;gap:11px}
 
-/* Viñetas visuales del método. Una escena por concepto, sin texto superpuesto. */
-.bka-canvas{position:absolute;inset:0;isolation:isolate;overflow:hidden;background:#0b2036;color:#fff}
-.bka-body,.bka-body>div{position:absolute;inset:0;overflow:hidden;container-type:size}
+/* Escena animada, sin texto superpuesto. */
+.bka-canvas{isolation:isolate;overflow:hidden;background:#0b2036;color:#fff}
 .bka-canvas[data-running="false"] *{animation-play-state:paused!important}
 .bka-pause{position:absolute;right:14px;bottom:14px;z-index:4;display:grid;place-items:center;width:42px;height:42px;border-radius:50%;border:1px solid #ffffff65;background:#0b1c30a6;color:#fff;cursor:pointer;transition:background .2s}
 .bka-pause:hover{background:#0b1c30}
 .bka-pause:focus-visible{outline:3px solid #fff;outline-offset:3px}
 
 /* Asincronía: la misma libertad de estudiar a distintas horas. */
-.bka-day{background:#122a40}
+.bka-day{position:absolute;inset:0;background:#122a40}
 .bka-day-photo,.bka-day-shade{position:absolute;inset:0;background-size:cover;background-position:center}
 .bka-day-morning{background-image:url('/images/asincronico-tablet.webp');animation:bka-day-drift 12s ease-in-out infinite alternate}
 .bka-day-evening{background-image:url('/images/metodologia-asincronica.webp');background-position:58% center;opacity:0;animation:bka-evening 8s ease-in-out infinite}
@@ -33,35 +30,8 @@
 @keyframes bka-evening{0%,22%,100%{opacity:0;transform:scale(1.07)}42%,84%{opacity:1;transform:scale(1.01)}}
 @keyframes bka-day-grade{0%,23%,100%{opacity:.65}45%,80%{opacity:1}}
 
-/* Escenas en video y luz cálida de Together. */
-.bka-video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
-.bka-together-shade{position:absolute;inset:0;background:radial-gradient(ellipse at 50% 44%,transparent 18%,#07132940 57%,#071329b0 100%);pointer-events:none}
-.bka-together-halo{position:absolute;inset:0;background:radial-gradient(ellipse at 51% 20%,#ffcda853,transparent 48%);mix-blend-mode:screen;animation:bka-room-light 8s ease-in-out infinite}
-@keyframes bka-room-light{0%,100%{opacity:.25}40%,75%{opacity:.88}}
-
 @media(prefers-reduced-motion:reduce){.bka-canvas *{animation:none!important}.bka-pause{display:none}}
-
-/* Cabecera con contador y paginador */
-.bk-metodo-cabeza{display:flex;align-items:flex-end;justify-content:space-between;gap:24px}
-.bk-metodo-paginador{display:flex;align-items:center;gap:14px;flex-shrink:0;padding-bottom:10px}
-.bk-metodo-contador{font:500 15px/1 system-ui,sans-serif;font-variant-numeric:tabular-nums;color:#4A607A;letter-spacing:.06em}
-.bk-metodo-contador strong{font:500 34px/1 'Newsreader',Georgia,serif;color:#0A192F;letter-spacing:-.02em;margin-right:4px}
-.bk-metodo-flecha{display:grid;place-items:center;width:44px;height:44px;border-radius:50%;border:1px solid #0A192F;background:transparent;color:#0A192F;cursor:pointer}
-.bk-metodo-flecha:disabled{opacity:.3;cursor:default}
-
-/* Carrusel nativo para deslizar */
-.bk-metodo-d{padding:clamp(48px,7vw,104px) 0}
-.bk-metodo-d .bk-metodo-cabeza{margin-bottom:clamp(20px,3vw,36px)}
-.bk-metodo-carrusel{--orilla:max(6.5%,calc((100% - 1480px)/2));display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:var(--orilla);padding:4px var(--orilla) 18px;scrollbar-width:none;overscroll-behavior-x:contain}
-.bk-metodo-carrusel::-webkit-scrollbar{display:none}
-.bk-metodo-d .bk-metodo-panel{flex:0 0 min(880px,86%);scroll-snap-align:start}
 @media(max-width:900px){
-  .bk-metodo-d .bk-metodo-panel{grid-template-columns:minmax(0,1fr);flex-basis:88%}
-  .bk-metodo-d .bk-metodo-arte{min-height:280px}
-  .bk-metodo-cabeza{flex-direction:column;align-items:flex-start;gap:14px}
-}
-@media(max-width:700px){
-  .bk-metodo-d .bk-metodo-copy{padding:20px 18px 24px}
-  .bk-metodo .bi-label{font-size:11.5px}
-  .bk-metodo h3{font-size:1.8rem}
+  .bk-metodo-panel{grid-template-columns:minmax(0,1fr)}
+  .bk-metodo-copy{padding:24px 20px 28px}
 }
