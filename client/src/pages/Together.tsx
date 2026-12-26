@@ -579,9 +579,8 @@ export default function Together() {
       <div style={{ position: "relative", zIndex: 2, height: "100%", display: "flex", flexDirection: "column", overflowY: "auto" }}>
         <header style={{ padding: "clamp(14px,3vw,20px) clamp(16px,4vw,24px)" }}>
           <div style={{ maxWidth: 1200, margin: "0 auto", display: "flex", alignItems: "center", justifyContent: "space-between", gap: 12, flexWrap: "wrap" }}>
-            <a href="/" style={{ display: "flex", alignItems: "center", gap: 9, textDecoration: "none" }}>
-              <div style={{ width: 34, height: 34, background: PAPER, borderRadius: 5, color: "#0B1526", fontWeight: 700, fontSize: 13, display: "flex", alignItems: "center", justifyContent: "center", fontFamily: DISPLAY, flexShrink: 0 }}>BK</div>
-              <span style={{ fontWeight: 500, color: PAPER, fontSize: 13, whiteSpace: "nowrap", textShadow: "0 1px 4px rgba(0,0,0,.5)" }}>Barkley Online</span>
+            <a href="/" style={{ display: "flex", alignItems: "center" }}>
+              <img src="/logos/barkley_logo_blanco.svg" alt="Barkley Instituto" style={{ height: 40, width: "auto", display: "block" }} />
             </a>
             <div className="flex flex-wrap gap-2">
               {oaId && !unido && (
@@ -703,8 +702,7 @@ export default function Together() {
                 Aunque estudies solo,<br />no estás solo
               </h1>
               <p style={{ fontSize: 14.5, color: INK_SOFT_LIGHT, margin: "0 0 30px", lineHeight: 1.7, textShadow: "0 1px 6px rgba(0,0,0,.5)" }}>
-                Sin cámara, sin chat, sin clase. Un cuarto compartido en silencio —
-                el mismo efecto de estudiar en la biblioteca, sin salir de tu pieza.
+                Sin cámara, sin chat, sin clase. Un cuarto compartido en silencio, el mismo efecto de estudiar en la biblioteca, sin salir de tu pieza.
               </p>
 
               <div style={{ background: GLASS, borderRadius: 16, padding: "clamp(24px,5vw,32px)", border: `1px solid ${RULE_DARK}`, textAlign: "left", backdropFilter: "blur(10px)" }}>
@@ -846,7 +844,7 @@ export default function Together() {
 
         {!unido && (
           <footer style={{ padding: "16px 24px", textAlign: "center" }}>
-            <p style={{ fontSize: 11.5, color: INK_SOFT_LIGHT, margin: 0, textShadow: "0 1px 4px rgba(0,0,0,.5)" }}>Barkley Online · The Barkley Online School</p>
+            <p style={{ fontSize: 11.5, color: INK_SOFT_LIGHT, margin: 0, textShadow: "0 1px 4px rgba(0,0,0,.5)" }}>Barkley Instituto · El tiempo de aprender</p>
           </footer>
         )}
       </div>
