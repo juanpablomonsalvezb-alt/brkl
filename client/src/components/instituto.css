@@ -25,25 +25,14 @@
 .bi-nav nav svg{width:16px}
 .bi-nav button{display:none}
 
-/* Hero con paralaje suave y base preparada para la cortina arena */
-.bi-hero{position:relative;isolation:isolate;overflow:hidden;min-height:clamp(740px,96svh,1020px);display:flex;flex-direction:column;padding-top:244px;padding-bottom:64px;background:var(--ink);color:#fff}
-.bi-hero-media{position:absolute;inset:0;overflow:hidden;z-index:-2}
-.bi-imagen,.bi-hero:after{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:66% center}
-.bi-imagen{will-change:transform}
-.bi-hero:after{content:'';z-index:-1;background:linear-gradient(0deg,rgba(var(--ink-rgb),.94),transparent 36%,transparent 73%,rgba(var(--ink-rgb),.92)),linear-gradient(90deg,rgba(var(--ink-rgb),.94),rgba(var(--ink-rgb),.7) 34%,transparent 76%)}
 .bi-label{display:flex;gap:14px;align-items:center;color:#E8DCC9;font:650 12px/1.6 system-ui;text-transform:uppercase;letter-spacing:.18em;margin:0 0 22px}
 .bi-label:before{content:"";width:36px;height:2px;background:var(--tangerine)}
 .bi-historia h1,.bi-intro h1,.bi-home h2{font:400 clamp(75px,7.7vw,140px)/.97 var(--serif);letter-spacing:-.046em;margin:0;text-wrap:balance}
 .bi-historia h1+p,.bi-home h2+p,.bi-intro h1+p{max-width:510px;font-size:clamp(17px,1.35vw,21px);line-height:1.55;margin:22px 0 28px;text-wrap:pretty}
 
 /* Botón CTA unificado en píldora con microinteracción de flecha */
-.bi-hero-ctas{display:flex;flex-wrap:wrap;align-items:center;gap:12px}
 .bi-home .bi-cta{background:var(--cta);color:#fff;font-weight:700;font-size:16px;gap:14px;padding:15px 26px;border-radius:999px;box-shadow:0 8px 24px -8px rgba(2,132,199,.52);transition:background .2s var(--ease),transform .2s var(--ease)}
 .bi-home .bi-cta:hover{background:var(--tangerine-hover);text-decoration:none;transform:translateY(-1px)}
-.bi-cta-sec{display:inline-flex;align-items:center;gap:10px;padding:14px 22px;border-radius:999px;border:1.5px solid rgba(232,220,201,.55);background:rgba(15,45,86,.42);color:#fff;font-weight:600;font-size:15px;text-decoration:none;transition:background .2s var(--ease),border-color .2s var(--ease),transform .2s var(--ease)}
-.bi-cta-sec:hover{background:rgba(232,220,201,.16);border-color:#E8DCC9;text-decoration:none;transform:translateY(-1px)}
-.bi-hero-trust{display:inline-flex;align-items:center;gap:8px;margin:14px 0 0 !important;font-size:13px !important;line-height:1.4 !important;color:rgba(232,220,201,.92);font-weight:500;max-width:100% !important}
-.bi-hero-trust svg{color:#38BDF8;flex-shrink:0}
 .bi-cta svg{width:20px;transition:transform .2s var(--ease)}
 .bi-home .bi-cta:hover svg{transform:translateX(4px)}
 
@@ -118,13 +107,8 @@
 .bi-utility span{display:none}
 .bi-nav{padding:16px 0}
 .bi-marca img{width:clamp(158px,48vw,215px)}
-.bi-hero{min-height:max(740px,95svh);padding-top:clamp(304px,42svh,430px);padding-bottom:48px}
-.bi-imagen{height:68%;object-position:79% 40%}
-.bi-hero:after{background:linear-gradient(0deg,#0F2D56 32%,rgba(15,45,86,.92) 42%,transparent 67%,rgba(10,31,61,.88) 96%)}
 .bi-label{font-size:10px;margin-bottom:13px}
 .bi-home .bi-cta{font-size:14.5px;padding:13px 20px;gap:10px}
-.bi-cta-sec{font-size:13.5px;padding:12px 16px;gap:8px}
-.bi-hero-trust{font-size:12px !important;margin-top:12px !important}
 .bi-hoja-inicio{margin-top:-24px;border-radius:24px 24px 0 0}
 .bi-etapas-grid{grid-template-columns:1fr}
 .bi-etapa-card{aspect-ratio:4/5}
@@ -133,40 +117,8 @@
 .bi-intro nav{font-size:14px;gap:12px}
 }
 @media(max-width:480px){.bi-controles{top:-42px;bottom:auto}}
-@media(max-width:700px){
-}
-@media(max-width:365px){
-}
-@media(min-width:701px) and (max-aspect-ratio: 6/5){
-}
 
 
-/* Hero: un mensaje, el aula real en movimiento y las cifras. */
-.bh-hero{padding-bottom:96px}
-@media(min-width:901px){.bh-hero{padding-top:272px;min-height:clamp(800px,100svh,1020px)}}
-/* La foto se corre a la izquierda: la estudiante queda al centro y la tableta no la tapa. */
-@media(min-width:901px){.bh-hero .bi-imagen{left:-17%;mask-image:linear-gradient(90deg,#000 82%,transparent)}}
-.bh{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(28px,4vw,72px);align-items:center;flex:1;padding-block:0 22px}
-.bh h1{font:400 clamp(56px,min(7vw,10.5svh),116px)/.95 var(--serif);letter-spacing:-.046em;margin:0}
-.bh h1 em{color:#E8DCC9}
-.bh .bi-label{font-family:inherit;font-size:clamp(12px,1.04vw,15px);letter-spacing:.11em;color:#E8DCC9;margin-bottom:18px}
-.bh h1+p{max-width:520px;font-size:clamp(18px,1.45vw,22px);line-height:1.5;margin:16px 0 20px;text-wrap:pretty}
-.bh a.bh-aula{justify-self:end;width:min(100%,330px,40svh);display:flex;flex-direction:column;color:#fff;text-decoration:none;border-radius:28px;padding:10px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.28);backdrop-filter:blur(14px);box-shadow:0 40px 90px -30px rgba(0,0,0,.7);transition:transform .35s var(--ease)}
-.bh-aula:hover{transform:translateY(-6px)}
-.bh-aula video,.bh-aula img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover;border-radius:20px}
-.bh-aula span{display:flex;align-items:center;justify-content:center;gap:6px;padding:12px 8px 4px;font-size:15px;font-weight:600}
-.bh-cifras{list-style:none;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-block:0;padding-block:0;border-top:1px solid rgba(232,220,201,.3)}
-.bh-cifras li{padding:14px 20px 0 0;font-size:14px;line-height:1.4;color:rgba(255,255,255,.82)}
-.bh-cifras a{color:inherit;text-decoration:none;display:block}
-.bh-cifras b{display:block;font:500 clamp(30px,2.8vw,46px)/1.05 var(--serif);color:#fff;margin-bottom:4px}
-@media(max-width:900px){
-.bh{grid-template-columns:minmax(0,1fr);align-content:end;padding-block:0 26px}
-.bh h1{font-size:clamp(50px,13.5vw,84px)}
-.bh a.bh-aula{justify-self:center;width:min(100%,360px)}
-.bh-cifras{grid-template-columns:repeat(2,minmax(0,1fr))}
-.bh-hero .bi-imagen{height:640px;mask-image:linear-gradient(#000 70%,transparent)}
-.bi-hero.bh-hero:after{background:linear-gradient(180deg,rgba(10,31,61,.8),transparent 190px,transparent 230px,rgba(15,45,86,.86) 340px,#0F2D56 640px)}
-}
 
 /* Recorrido escolar: la tarjeta señalada se abre y la información va en vidrio. */
 .bi-etapas-grid{display:flex;gap:14px;height:clamp(500px,44vw,640px)}
