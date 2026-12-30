@@ -1,0 +1,10 @@
+import assert from "node:assert";
+import { luces, momento, reloj } from "../client/src/lib/horasDelDia";
+assert.deepEqual(luces(720), { tarde: 0, noche: 0 });
+assert.deepEqual(luces(1320).noche, 1);
+assert.deepEqual(luces(120).noche, 1);
+assert.equal(luces(1180).tarde, 1);
+assert.equal(reloj(0), "00:00");
+assert.equal(reloj(1430), "23:50");
+for (let m = 0; m < 1440; m += 10) assert.equal(/dormir/.test(momento(m)), m < 330 || m >= 1380, reloj(m));
+console.log("hero-horas ok");

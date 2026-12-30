@@ -1,8 +1,7 @@
-import { useEffect, useRef, useState } from "react";
-import { AnimatePresence, motion, useReducedMotion, useScroll, useTransform } from "framer-motion";
-import { ArrowRight, ArrowUpRight, ArrowLeft, Menu, X, ChevronDown, CheckCircle2 } from "lucide-react";
-import { PRECIOS, matriculaGratisVigente } from "../../../shared/precios";
-import { PROMEDIO_APROBACION } from "./paginas-confianza/datos-examenes";
+import { useEffect, useState } from "react";
+import { motion, useReducedMotion } from "framer-motion";
+import { ArrowRight, ArrowUpRight, ArrowLeft, Menu, X, ChevronDown } from "lucide-react";
+import { HeroHoras } from "./HeroHoras";
 import type { AccionPortada } from "./BarkleyPortada";
 import "./instituto.css";
 import BloqueValor from "./BloqueValor";
@@ -111,57 +110,9 @@ export function CabeceraInstituto({ruta}:{ruta:string}) {
 
 export function InicioInstituto({medir}:{medir:(evento:AccionPortada)=>void}){
   const reducir = useReducedMotion();
-  const heroRef = useRef<HTMLElement>(null);
-  const { scrollYProgress: heroScroll } = useScroll({ target: heroRef, offset: ["start start", "end start"] });
-  const heroImgY = useTransform(heroScroll, [0, 1], reducir ? ["0%", "0%"] : ["0%", "14%"]);
-  const heroImgScale = useTransform(heroScroll, [0, 1], reducir ? [1, 1] : [1, 1.07]);
 
   return <main className="bi-home">
-    <section ref={heroRef} className="bi-hero bh-hero" aria-label="Conoce Barkley">
-      <div className="bi-hero-media" aria-hidden="true">
-        <AnimatePresence mode="sync" initial={false}>
-          <motion.img
-            className="bi-imagen"
-            src="/images/barkley-estudio.webp?v=2"
-            fetchPriority="high"
-            alt=""
-            style={{ y: heroImgY, scale: heroImgScale }}
-            initial={reducir ? false : { opacity: 0.25 }}
-            animate={{ opacity: 1 }}
-            exit={reducir ? undefined : { opacity: 0 }}
-            transition={{ duration: 0.65, ease: [0.23, 1, 0.32, 1] }}
-          />
-        </AnimatePresence>
-      </div>
-      <div className="bi-wrap bh">
-        <div className="bh-texto">
-          <h1>
-            <span className="bi-label">Colegio online 100 % asincrónico en Chile</span>
-            El tiempo de<br/><em>aprender.</em>
-          </h1>
-          <p>De 1.º básico a 4.º medio. Tu hijo estudia a su hora, avanza cuando comprende y un tutor corrige su trabajo.</p>
-          <div className="bi-hero-ctas">
-            <a className="bi-cta" href="#inscripcion">Postular Admisión 2027 <ArrowRight/></a>
-            <a className="bi-cta-sec" href="/vortice/demo">Probar la demo <ArrowUpRight size={17}/></a>
-          </div>
-          <p className="bi-hero-trust">
-            <CheckCircle2 size={15} aria-hidden="true" />
-            <span>{matriculaGratisVigente() ? "Sin pago hoy · Matrícula $0 hasta el 31 dic · Te responde un asesor" : "Sin pago hoy · Pago anual desde febrero o cuotas desde marzo 2027 · Te responde un asesor"}</span>
-          </p>
-        </div>
-        <a className="bh-aula" href="/vortice/demo">
-          {reducir ? <img src="/videos/metodo/vortice.webp" alt="Aula Vórtice en una tableta" width={864} height={864} />
-            : <video src="/videos/metodo/vortice.mp4" poster="/videos/metodo/vortice.webp" autoPlay muted loop playsInline preload="metadata" width={864} height={864} aria-label="Aula Vórtice en una tableta" />}
-          <span>Así estudia en Vórtice, nuestra aula <ArrowUpRight size={17} aria-hidden="true" /></span>
-        </a>
-      </div>
-      <ul className="bi-wrap bh-cifras">
-        <li><a href="/examenes-libres-y-resultados"><b>{PROMEDIO_APROBACION} %</b>aprobó sus Exámenes Libres (2023 a 2025)</a></li>
-        <li><b>12 cursos</b>de 1.º básico a 4.º medio</li>
-        <li><b>0</b>clases en vivo: estudia cuando puede</li>
-        <li><a href="#precio"><b>{PRECIOS.escolar}</b>al mes, de marzo a septiembre</a></li>
-      </ul>
-    </section>
+    <HeroHoras />
 
     {/* Hoja arena que sube cubriendo el hero con galería fotográfica real de las 3 etapas */}
     <div className="bi-hoja-inicio">
