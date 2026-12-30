@@ -826,15 +826,15 @@ h1{font-size:2rem;line-height:1.2}a{color:#173a83}
     <!-- Precarga la foto del hero: es el elemento LCP y sin esto solo empieza
          a descargarse cuando React monta, ya con el JS descargado y ejecutado. -->
     <link rel="preload" as="image" href="/images/barkley-estudio.webp?v=2" fetchpriority="high">
-    <script type="module" crossorigin src="/assets/index-DMjpVsxV.js"></script>
+    <script type="module" crossorigin src="/assets/index-BimWTPBX.js"></script>
     <link rel="modulepreload" crossorigin href="/assets/react-g8vXLZhv.js">
     <link rel="modulepreload" crossorigin href="/assets/query-D4MLmO1g.js">
     <link rel="modulepreload" crossorigin href="/assets/radix-BPTP4Klk.js">
     <link rel="modulepreload" crossorigin href="/assets/lodash-BrzosaXS.js">
     <link rel="modulepreload" crossorigin href="/assets/charts-eQzdydnq.js">
     <link rel="modulepreload" crossorigin href="/assets/icons-Cq4V6JMT.js">
-    <link rel="modulepreload" crossorigin href="/assets/motion-Bn9IQ7-c.js">
-    <link rel="stylesheet" crossorigin href="/assets/index-CF764KmM.css">
+    <link rel="modulepreload" crossorigin href="/assets/motion-D6j1V9Oe.js">
+    <link rel="stylesheet" crossorigin href="/assets/index-DlZZEnS5.css">
   </head>
   <body>
     <div id="root"></div>

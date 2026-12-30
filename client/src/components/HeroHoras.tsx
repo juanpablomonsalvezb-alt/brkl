@@ -47,7 +47,7 @@ export function HeroHoras() {
 
       <div className="bi-wrap hh-cuerpo">
         <h1>
-          Son las <span className="hh-hora">{hora}</span>.<br />La clase lo espera.
+          {hora.startsWith("01") ? "Es la" : "Son las"} <span className="hh-hora">{hora}</span>.<br />La clase lo espera.
         </h1>
         <p className="hh-bajada">
           Colegio online 100 % asincrónico en Chile, de 1.º básico a 4.º medio. Sin clases en vivo: tu hijo estudia a su hora, avanza cuando comprende y un tutor corrige su trabajo.
