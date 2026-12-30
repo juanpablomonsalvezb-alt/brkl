@@ -120,7 +120,7 @@ export default function PlanSettings() {
           Configuración de Planes
         </h1>
         <p className="text-[#002147]/70">
-          Panel de Control para gestionar los planes del Barkley Institute
+          Panel de Control para gestionar los planes de Barkley Online
         </p>
       </div>
 
