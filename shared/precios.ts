@@ -95,6 +95,7 @@ const FRASES_VENCIDAS: ReadonlyArray<readonly [RegExp, string]> = [
   [/(?:🎁 )?Matrícula gratis si postulas hasta el 31 de diciembre/g, `Matrícula ${PRECIOS.matricula}`],
   [/Matrícula \$0 hasta el 31 dic · /g, ""],
   [/Matrícula \$0 postulando hasta el 31 de diciembre/g, `Matrícula ${PRECIOS.matricula}`],
+  [/<b>Matrícula \$0<\/b> hasta el 31 de diciembre(?=<\/li>)/g, "<b>Sin pago hoy.</b> Te responde un asesor"],
   [/Asegurar matrícula \$0/g, "Asegurar matrícula"],
 ];
 
