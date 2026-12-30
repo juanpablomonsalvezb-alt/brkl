@@ -12,6 +12,7 @@ await ev("llega_pagina", "a", "2026-12-16T10:00:00Z");
 await ev("llega_pagina", "b", "2026-12-20T23:00:00Z");
 await ev("llega_pagina", "c", "2026-12-21T01:00:00Z"); // ya es la semana siguiente
 await ev("ve_demo", "a", "2026-12-16T10:00:00Z");
+await ev("demo_termina", "a", "2026-12-16T10:03:00Z");
 
 const enviados: Record<string, string | undefined>[] = [];
 const enviar = async (_: string, filas: Record<string, string | undefined>) => (enviados.push(filas), true);
@@ -20,6 +21,8 @@ assert.equal(await enviarResumenSemanal(c, new Date("2026-12-24T12:00:00Z"), env
 assert.equal(enviados.length, 1);
 assert.equal(enviados[0]["Llegan al sitio"], "2");
 assert.equal(enviados[0]["Abren la demo de Vórtice"], "1");
+assert.equal(enviados[0]["Demo: llegan al final"], "1");
+assert.equal(enviados[0]["Demo: tocan Postular"], "0");
 
 // Si el correo falla, la semana queda libre para reintentar.
 assert.equal(await enviarResumenSemanal(c, new Date("2026-12-29T12:00:00Z"), async () => false), false);

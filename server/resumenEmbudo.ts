@@ -6,6 +6,11 @@ import { notifyByEmail } from "./notify";
 const PASOS = [
   ["llega_pagina", "Llegan al sitio"],
   ["ve_demo", "Abren la demo de Vórtice"],
+  ["demo_clase", "Demo: entran a la clase"],
+  ["demo_practica", "Demo: aciertan la práctica"],
+  ["demo_termina", "Demo: llegan al final"],
+  ["demo_postula", "Demo: tocan Postular"],
+  ["demo_test", "Demo: van al test"],
   ["ve_admision", "Abren Admisión"],
   ["consulta_arancel", "Consultan aranceles"],
   ["ve_formulario", "Ven el formulario"],
@@ -49,7 +54,7 @@ export async function enviarResumenSemanal(
     {
       ...Object.fromEntries(PASOS.map(([paso, nombre]) => [nombre, String(n.get(paso) ?? 0)])),
       "De dónde llegan": origenes.rows.map((r) => `${r.source ?? "sin dato"}: ${r.n}`).join("\n") || "sin datos",
-      "Cómo leerlo": "Cada número es una visita (una pestaña), no una persona. Demo y Admisión se cuentan desde el 23-12-2026.",
+      "Cómo leerlo": "Cada número es una visita (una pestaña), no una persona. Demo y Admisión se cuentan desde el 23-12-2026; los pasos dentro de la demo, desde el 30-12-2026.",
     },
   );
   if (!ok) await c.execute({ sql: "DELETE FROM funnel_events WHERE id = ?", args: [`resumen-${semana}`] });

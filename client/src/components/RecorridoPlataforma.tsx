@@ -12,7 +12,7 @@ const PARADAS: Parada[] = [
   {
     id: "vortice", nombre: "Vórtice", titulo: "Abre su aula y sabe qué sigue.",
     texto: "El libro oficial del MINEDUC, las guías, los videos y los podcasts están en un solo lugar. No hay que buscar ni comprar nada aparte.",
-    enlace: "/vortice/demo", accion: "Entrar al aula de muestra", alt: "Inicio de Vórtice con el siguiente paso en Ciencias Naturales",
+    enlace: "/vortice/demo", accion: "Probar la demo gratis", alt: "Inicio de Vórtice con el siguiente paso en Ciencias Naturales",
     puntos: [
       { x: 40, y: 46, mx: 91, my: 61, texto: "Retoma justo donde quedó, con un solo toque." },
       { x: 48, y: 81, mx: 46, my: 79, texto: "Cada asignatura muestra cuánto ha avanzado." },
