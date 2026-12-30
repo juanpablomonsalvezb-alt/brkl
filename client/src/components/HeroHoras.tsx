@@ -54,7 +54,7 @@ export function HeroHoras() {
         </p>
         <div className="hh-acciones">
           <a className="hh-postular" href="#inscripcion">Postular a Admisión 2027</a>
-          <a className="hh-demo" href="/vortice/demo">Entrar a una clase de prueba</a>
+          <a className="hh-demo" href="/vortice/demo">Probar la demo gratis</a>
         </div>
       </div>
 

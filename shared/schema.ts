@@ -48,7 +48,7 @@ export const funnelEvents = sqliteTable("funnel_events", {
 });
 
 export const insertFunnelEventSchema = z.object({
-  step: z.enum(["llega_pagina", "ve_formulario", "empieza_formulario", "envia_formulario", "reaccion_like", "reaccion_dislike", "explora_clase", "consulta_arancel", "abre_test", "ver_plataforma", "ve_demo", "ve_admision"]),
+  step: z.enum(["llega_pagina", "ve_formulario", "empieza_formulario", "envia_formulario", "reaccion_like", "reaccion_dislike", "explora_clase", "consulta_arancel", "abre_test", "ver_plataforma", "ve_demo", "ve_admision", "demo_clase", "demo_practica", "demo_termina", "demo_postula", "demo_test"]),
   path: z.string().trim().max(200).optional(),
   source: z.string().trim().max(120).optional(),
   sessionId: z.string().trim().max(40).optional(),

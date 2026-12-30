@@ -10,8 +10,8 @@
 .hh-acciones{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center}
 .bi-home a.hh-postular{background:#fff;color:var(--ink);font-weight:700;font-size:17px;padding:17px 28px;border-radius:14px;transition:background .2s var(--ease)}
 .bi-home a.hh-postular:hover{background:#FFE3B0;text-decoration:none}
-.bi-home a.hh-demo{font-weight:600;font-size:17px;padding:12px 0;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:6px}
-.bi-home a.hh-demo:hover{text-decoration-thickness:2px}
+.bi-home a.hh-demo{font-weight:700;font-size:17px;padding:15px 26px;border:2px solid rgba(255,255,255,.85);border-radius:14px;transition:background .2s var(--ease)}
+.bi-home a.hh-demo:hover{background:rgba(255,255,255,.16);text-decoration:none}
 
 .hh-dia{padding-top:34px}
 .hh-momento{margin:0 0 8px;font-size:clamp(17px,1.28vw,20px);line-height:1.4}
@@ -41,8 +41,8 @@
 .hh-cuerpo{justify-content:flex-end}
 .hh h1{font-size:clamp(44px,12.6vw,88px)}
 .hh-bajada{margin:16px 0 20px;font-size:16.5px;line-height:1.5}
-.bi-home a.hh-postular{width:100%;justify-content:center}
-.hh-acciones{width:100%;gap:6px}
+.bi-home a.hh-postular,.bi-home a.hh-demo{width:100%;justify-content:center;text-align:center}
+.hh-acciones{width:100%;gap:12px}
 .hh-dia{padding-top:18px}
 .hh-momento label{display:block}
 .hh-datos{flex-direction:column;margin-top:16px}
