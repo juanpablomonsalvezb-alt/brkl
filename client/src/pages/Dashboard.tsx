@@ -148,7 +148,7 @@ export default function Dashboard() {
               <Link href="/barkley-admin">
                 <button className="w-full flex items-center gap-4 p-3 rounded-xl transition-all group text-sidebar-foreground/60 hover:text-sidebar-foreground hover:bg-white/5">
                   <Sliders className="w-5 h-5 shrink-0 transition-colors group-hover:text-white" />
-                  {!isSidebarCollapsed && <span className="text-[13px] font-medium">Panel Barkley Institute</span>}
+                  {!isSidebarCollapsed && <span className="text-[13px] font-medium">Panel Barkley</span>}
                 </button>
               </Link>
               <Link href="/evaluation-links-admin">

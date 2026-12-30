@@ -306,7 +306,7 @@ export default function BarkleyAdmin() {
         <div className="flex justify-between items-start">
           <div>
             <h1 className="text-4xl font-serif font-bold text-[#002147] mb-2">
-              Panel de Administración - Barkley Institute
+              Panel de Administración - Barkley
             </h1>
             <p className="text-[#002147]/70">
               Gestión completa de la oferta comercial para Landing Page
