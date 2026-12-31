@@ -3,7 +3,7 @@
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 import { aplicarPrecios, FIN_MATRICULA_GRATIS, matriculaGratisVigente, vencerMatriculaGratis } from "../shared/precios";
-import { ESTATICOS_CON_VIGENCIA, PRERENDER_ROUTES, snapshotFile } from "../shared/prerender-routes";
+import { ESTATICOS_CON_VIGENCIA, PRERENDER_ROUTES, limpiarFallback, snapshotFile } from "../shared/prerender-routes";
 import { reglaMatricula } from "../server/salesChatRoutes";
 
 const antes = Date.parse("2026-12-31T23:59:59-03:00");
@@ -52,7 +52,9 @@ for (const ruta of Object.keys(ESTATICOS_CON_VIGENCIA)) {
   assert.ok(rewrites.some((r) => r.source.replace("{/}?", "") === ruta && r.destination === "/api/handler.js"), `rewrite de ${ruta}`);
 }
 assert.match(readFileSync("script/build.ts", "utf8"), /process\.env\.VERCEL\) \{\s+for \(const archivo of Object\.values\(ESTATICOS_CON_VIGENCIA\)\) await rm\(`dist\/public\/\$\{archivo\}`\);/);
-// El shell app.html es estático: el build le quita el plazo.
-assert.match(readFileSync("script/build.ts", "utf8"), /\.replace\(\/ \\\(gratis hasta el 31 de diciembre\\\)\/g, ""\)/);
+// El shell de reserva (app.html en Vercel, server/static.ts en Render) es estático: se le quita el plazo.
+assert.match(readFileSync("script/build.ts", "utf8"), /writeFile\("dist\/public\/app\.html", limpiarFallback\(/);
+assert.match(readFileSync("client/index.html", "utf8"), /gratis hasta el 31 de diciembre/);
+assert.doesNotMatch(limpiarFallback(readFileSync("client/index.html", "utf8")), /31 de diciembre/);
 console.log("matricula-gratis: ok");
 process.exit(0);
