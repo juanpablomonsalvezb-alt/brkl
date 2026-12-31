@@ -75,9 +75,10 @@ function Section({ num, kicker, title, children }: { num: string; kicker: string
 
 /* ─── HERRAMIENTA 1 · Cuenta regresiva a fechas oficiales reales ────────── */
 const PRUEBAS_OFICIALES = [
-  { id: "libres1", label: "Exámenes Libres MINEDUC — 1er período", fecha: new Date("2026-09-21T09:00:00-03:00") },
-  { id: "libres2", label: "Exámenes Libres MINEDUC — 2do período", fecha: new Date("2026-10-19T09:00:00-03:00") },
-  { id: "paes", label: "PAES Regular — Admisión 2027", fecha: new Date("2026-11-30T09:00:00-03:00") },
+  { id: "inicio", label: "Inicio del año académico 2027", fecha: new Date("2027-03-01T09:00:00-03:00"), nota: "Tiempo para revisar el temario y dejar listos los documentos de inscripción." },
+  { id: "libres2", label: "Exámenes Libres, segundo período", fecha: new Date("2026-09-21T09:00:00-03:00") },
+  { id: "libres3", label: "Exámenes Libres, tercer período", fecha: new Date("2026-10-19T09:00:00-03:00") },
+  { id: "paes", label: "PAES Regular, Admisión 2027", fecha: new Date("2026-11-30T09:00:00-03:00") },
 ];
 
 function useCountdown(target: Date) {
@@ -120,15 +121,15 @@ function CuentaRegresivaDemo() {
         <Calendar style={{ width: 40, height: 40, color: GOLD, flexShrink: 0 }} />
         <div>
           {pasada ? (
-            <p style={{ fontFamily: DISPLAY, fontSize: "clamp(22px,3.4vw,30px)", color: PAPER, margin: 0 }}>Este período ya se rindió.</p>
+            <p style={{ fontFamily: DISPLAY, fontSize: "clamp(22px,3.4vw,30px)", color: PAPER, margin: 0 }}>Este período ya se rindió. <a href="/blog/fechas-examenes-libres-mineduc-2027/" style={{ color: GOLD }}>Qué se sabe de las fechas 2027</a></p>
           ) : (
             <>
               <p style={{ fontFamily: DISPLAY, fontSize: "clamp(38px,6.5vw,58px)", fontWeight: 500, color: PAPER, margin: 0, lineHeight: 1 }}>
                 {dias} días
               </p>
               <p style={{ fontSize: 14, color: "rgba(251,246,236,.7)", margin: "6px 0 0" }}>
-                ≈ {semanas} semanas — { "" }
-                {semanas >= 8 ? "todavía alcanza un plan completo de 8 semanas." : semanas >= 4 ? "alcanza para un plan corto, sin tiempo que perder." : "quedan pocos días: prioriza simulacros, no contenido nuevo."}
+                Unas {semanas} semanas. { "" }
+                {"nota" in prueba ? prueba.nota : semanas >= 8 ? "Todavía alcanza un plan completo de 8 semanas." : semanas >= 4 ? "Alcanza para un plan corto, sin tiempo que perder." : "Quedan pocos días: prioriza simulacros, no contenido nuevo."}
               </p>
             </>
           )}
@@ -388,14 +389,15 @@ export default function PreparaTusExamenes() {
       <section style={{ padding: "clamp(56px,9vw,96px) 24px", borderTop: `1px solid ${RULE}` }}>
         <div style={{ maxWidth: 1080, margin: "0 auto" }}>
           <h2 style={{ fontFamily: DISPLAY, fontSize: "clamp(26px,4.2vw,42px)", fontWeight: 400, margin: "0 0 32px", lineHeight: 1.15, fontVariationSettings: "'SOFT' 30" }}>
-            Calendario oficial 2026
+            Calendario oficial 2026, como referencia
           </h2>
           <div style={{ display: "flex", flexDirection: "column", gap: 1, background: RULE, border: `1px solid ${RULE}`, borderRadius: 10, overflow: "hidden" }}>
             {[
-              ["Exámenes Libres MINEDUC — 1er período", "Rendición: 21 de septiembre al 2 de octubre de 2026 · Resultados: 27 de octubre de 2026"],
-              ["Exámenes Libres MINEDUC — 2do período", "Rendición: 19 al 30 de octubre de 2026"],
-              ["PAES Regular — Admisión 2027", "Rendición: 30 de noviembre, 1 y 2 de diciembre de 2026 · Resultados: 4 de enero de 2027"],
-              ["PAES de Invierno 2026", "Rendición: 15, 16 y 17 de junio · Resultados: 17 de julio de 2026 (ya rendida este año)"],
+              ["Exámenes Libres, primer período", "Rendición: 8 al 19 de junio de 2026 · Resultados: 27 de julio de 2026"],
+              ["Exámenes Libres, segundo período (4.º medio y NEE)", "Rendición: 21 de septiembre al 2 de octubre de 2026 · Resultados: 27 de octubre de 2026"],
+              ["Exámenes Libres, tercer período", "Rendición: 19 al 30 de octubre de 2026 · Resultados: 20 de noviembre de 2026"],
+              ["PAES Regular, Admisión 2027", "Rendición: 30 de noviembre, 1 y 2 de diciembre de 2026 · Resultados: 4 de enero de 2027"],
+              ["PAES de Invierno 2026", "Rendición: 15, 16 y 17 de junio · Resultados: 17 de julio de 2026"],
             ].map(([t, d]) => (
               <div key={t} style={{ background: PAPER, padding: "18px 22px", display: "flex", gap: 16, alignItems: "baseline", flexWrap: "wrap" }}>
                 <Clock style={{ width: 16, height: 16, color: GOLD, flexShrink: 0 }} />
@@ -442,10 +444,10 @@ export default function PreparaTusExamenes() {
           { etiqueta: "Calendario oficial PAES · DEMRE", href: "https://demre.cl/" },
         ]}
         relacionadas={[
-          { titulo: "Exámenes Libres Chile (2026): temarios y 92 % aprobación", href: "/examenes-libres-y-resultados" },
+          { titulo: "Exámenes Libres Chile 2027: temarios y resultados", href: "/examenes-libres-y-resultados" },
           { titulo: "Colegio online sin Zoom: costos y ahorro", href: "/por-que-barkley" },
           { titulo: "Colegio online para TEA, dislexia y TDAH", href: "/neurodivergentes" },
-          { titulo: "Terminar el colegio siendo adulto en Chile", href: "/blog/terminar-el-colegio-siendo-adulto" },
+          { titulo: "Fechas de Exámenes Libres 2027: qué se sabe", href: "/blog/fechas-examenes-libres-mineduc-2027/" },
         ]}
       />
 

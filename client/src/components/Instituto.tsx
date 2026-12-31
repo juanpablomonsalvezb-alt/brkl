@@ -34,7 +34,7 @@ const ETAPAS = [
     rango: "1.º a 4.º básico",
     nivel: "Primer ciclo básico",
     resumen: "4 asignaturas · Hábito de estudio y comprensión sin apuro.",
-    img: "/images/etapa-basica-1-4.webp?v=3",
+    img: "/images/etapa-basica-1-4.webp?v=4",
     url: "/plataforma/basica-1-4",
   },
   {
@@ -42,7 +42,7 @@ const ETAPAS = [
     rango: "5.º a 8.º básico",
     nivel: "Segundo ciclo básico",
     resumen: "5 asignaturas · Autonomía guiada y dominio real por módulo.",
-    img: "/images/etapa-basica-5-8.webp?v=3",
+    img: "/images/etapa-basica-5-8.webp?v=4",
     url: "/plataforma/basica-5-8",
   },
   {
@@ -50,7 +50,7 @@ const ETAPAS = [
     rango: "1.º a 4.º medio",
     nivel: "Enseñanza media",
     resumen: "Validación MINEDUC + preparación PAES integrada.",
-    img: "/images/etapa-media.webp?v=3",
+    img: "/images/etapa-media.webp?v=4",
     url: "/plataforma/media",
   },
 ];

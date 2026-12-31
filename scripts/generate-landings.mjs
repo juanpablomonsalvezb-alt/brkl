@@ -274,7 +274,7 @@ function faqsFor(n) {
   return [
     {
       q: `¿Cuánto dura la preparación de ${n.nombre} en Barkley?`,
-      a: `Se estudia a tu propio ritmo durante el año lectivo (marzo a octubre). Las fechas de rendición oficial MINEDUC 2026 son el 3-7 de junio (1er período) y 7-11 de octubre (2do período).`,
+      a: `Se estudia a tu propio ritmo durante el año lectivo (marzo a octubre). En 2026 el MINEDUC rindió en junio (primer período), entre fines de septiembre e inicios de octubre (segundo período, solo 4° medio y NEE) y a fines de octubre (tercer período). Las fechas de 2027 aún no se publican.`,
     },
     {
       q: `¿Qué asignaturas se rinden en ${n.nombre}?`,

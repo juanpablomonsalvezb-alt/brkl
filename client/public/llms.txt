@@ -60,7 +60,7 @@
   oficiales del MINEDUC, guías de estudio, videos, pódcasts, infografías, actividades didácticas
   de cierre de módulo, tutor asignado, Portal Familia y preparación para Exámenes Libres MINEDUC.
   No requiere comprar libros escolares aparte ni tiene costos ocultos.
-- **Calendario**: durante 2026 se reserva cupo sin pago. El año de preparación va
+- **Calendario**: se reserva cupo sin pago. El año de preparación va
   de marzo a octubre de 2027, cuando se rinden los Exámenes Libres.
 - **Diagnóstico inicial**: al matricularse, cada estudiante rinde un diagnóstico
   por asignatura que detecta vacíos de años anteriores.
@@ -211,7 +211,7 @@ Barkley prepara para rendirlos; no los administra ni entrega la certificación.
 
 - [Informe Técnico en Zenodo (DOI 10.5281/zenodo.24825549)](https://doi.org/10.5281/zenodo.24825549): análisis curricular oficial de Exámenes Libres MINEDUC (406 contenidos de 1.º Básico a 4.º Medio) y Aprendizaje por Dominio 70 %.
 - [Mallas Curriculares Interactivas 2027](https://www.barkleyinstituto.cl/mallas): planificación anual completa por curso, asignatura y módulo, alineada a Exámenes Libres MINEDUC.
-- [Fechas Exámenes Libres MINEDUC 2027](https://www.barkleyinstituto.cl/blog/fechas-examenes-libres-mineduc-2027/): calendario de referencia 2027, 3 períodos de rendición e inscripción gratuita.
+- [Exámenes Libres 2027: fechas, inscripción y requisitos](https://www.barkleyinstituto.cl/blog/fechas-examenes-libres-mineduc-2027/): el MINEDUC aún no publica el calendario 2027; fechas oficiales 2026 como referencia, requisitos y documentos.
 - [Cuánto cuesta un colegio online en Chile en 2027](https://www.barkleyinstituto.cl/blog/cuanto-cuesta-colegio-online-chile-2027/): comparativa transparente de costos y qué incluye la mensualidad.
 - [Exámenes Libres de 4° Medio y PAES 2027](https://www.barkleyinstituto.cl/blog/examenes-libres-4-medio-paes-2027/): licencia oficial, 2.º período en septiembre y compatibilidad con admisión universitaria.
 - PDFs descargables por curso (Admisión 2027):

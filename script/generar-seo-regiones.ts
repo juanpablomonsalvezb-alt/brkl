@@ -203,7 +203,7 @@ function esc(s: string): string {
 function generarHtmlRegion(r: RegionSeo, idx: number): string {
   const url = `https://www.barkleyinstituto.cl/colegio-online-chile/${r.slug}/`;
   const title = `Colegio Online ${r.nombreCorto} (2027): Exámenes Libres`;
-  const desc = `Colegio online 100 % asincrónico en ${r.nombre} (${r.capital} y comunas). Preparación oficial para Exámenes Libres MINEDUC 2027, 1.º Básico a 4.º Medio, sin Zoom.`;
+  const desc = `Colegio online 100 % asincrónico en ${r.nombreCorto}: 1.º básico a 4.º medio, sin clases en vivo y con preparación para los Exámenes Libres 2027.`;
   const vecinas = [
     REGIONES[(idx - 1 + REGIONES.length) % REGIONES.length],
     REGIONES[(idx + 1) % REGIONES.length],
@@ -217,7 +217,7 @@ function generarHtmlRegion(r: RegionSeo, idx: number): string {
     },
     {
       q: `¿Puedo estudiar en Barkley si vivo en ${r.comunas.slice(0, 3).join(", ")} u otra comuna de ${r.nombreCorto}?`,
-      a: `Sí. Barkley Instituto es 100 % online y asincrónico: los 12 cursos (1.º Básico a 4.º Medio), guías editoriales, libros MINEDUC y evaluaciones funcionan igual en todas las comunas de ${r.nombre}.`,
+      a: `Sí. Barkley es 100 % online y asincrónico: los 12 cursos (1.º Básico a 4.º Medio), guías editoriales, libros MINEDUC y evaluaciones funcionan igual en todas las comunas de ${r.nombre}.`,
     },
     {
       q: "¿Cuándo comienzan las clases y cuándo se rinden los Exámenes Libres 2027?",
@@ -259,7 +259,7 @@ function generarHtmlRegion(r: RegionSeo, idx: number): string {
   const orgJson = JSON.stringify({
     "@context": "https://schema.org",
     "@type": "EducationalOrganization",
-    name: "Barkley Instituto",
+    name: "Barkley, Colegio Online",
     url: "https://www.barkleyinstituto.cl/",
     areaServed: { "@type": "AdministrativeArea", name: r.nombre },
     educationalLevel: "1.º Básico a 4.º Medio",
@@ -335,7 +335,7 @@ function generarHtmlRegion(r: RegionSeo, idx: number): string {
 <body>
   <nav class="nav">
     <div class="nav-inner">
-      <a class="brand" href="/">Barkley Instituto · Colegio Online Chile</a>
+      <a class="brand" href="/">Barkley · Colegio Online Chile</a>
       <a class="nav-cta" href="/#inscripcion">Admisión 2027</a>
     </div>
   </nav>
@@ -366,7 +366,7 @@ function generarHtmlRegion(r: RegionSeo, idx: number): string {
     <p>${esc(r.contextoLocal)}</p>
     <p>${esc(r.beneficioClave)}</p>
 
-    <h2>¿Qué comunas de ${esc(r.nombreCorto)} cubre Barkley Instituto?</h2>
+    <h2>¿Qué comunas de ${esc(r.nombreCorto)} cubre Barkley?</h2>
     <p>Nuestra plataforma Vórtice funciona igual en toda la ${esc(r.nombre)}, sin diferencia de precio ni de calidad académica entre la capital regional y sectores rurales:</p>
     <div class="chips">
       ${r.comunas.map((c) => `<span class="chip">${esc(c)}</span>`).join("")}
@@ -414,14 +414,14 @@ function generarHtmlRegion(r: RegionSeo, idx: number): string {
       .join("\n    ")}
 
     <aside class="trust-box" aria-label="Autoría y fuentes oficiales">
-      <p style="margin-bottom: 8px;"><strong>Revisado por:</strong> Dirección Académica de Barkley Instituto (Juan Pablo Monsálvez, Profesor de Estado UdeC) · <strong>Actualizado:</strong> diciembre de 2026.</p>
+      <p style="margin-bottom: 8px;"><strong>Revisado por:</strong> Dirección Académica de Barkley · <strong>Actualizado:</strong> diciembre de 2026.</p>
       <p style="margin-bottom: 0;"><strong>Fuentes oficiales:</strong> <a href="https://www.ayudamineduc.cl/" target="_blank" rel="noopener noreferrer">Ayuda MINEDUC</a> · <a href="https://www.curriculumnacional.cl/" target="_blank" rel="noopener noreferrer">Currículum Nacional UCE</a> · <a href="https://www.bcn.cl/leychile/" target="_blank" rel="noopener noreferrer">Decreto Exento 2272 (BCN)</a></p>
     </aside>
 
     <h2>Explora más recursos 2027</h2>
     <div class="links-row">
       <a href="/colegio-online-chile/">Todas las regiones de Chile</a>
-      <a href="/examenes-libres-y-resultados">Exámenes Libres y resultados (92 %)</a>
+      <a href="/examenes-libres-y-resultados">Exámenes Libres y resultados</a>
       <a href="/prepara-tus-examenes">Cómo preparar Exámenes Libres</a>
       <a href="/neurodivergentes">TEA, dislexia y TDAH</a>
       <a href="/mallas">Mallas Curriculares 2027</a>
@@ -429,7 +429,7 @@ function generarHtmlRegion(r: RegionSeo, idx: number): string {
     </div>
   </main>
   <footer>
-    <a href="/">Barkley Instituto</a> · <a href="/colegio-online-chile/">Cobertura Nacional</a> · <a href="/#mallas-2027">Mallas 2027 PDF</a> · <a href="/#inscripcion">Admisión 2027</a>
+    <a href="/">Barkley</a> · <a href="/colegio-online-chile/">Cobertura Nacional</a> · <a href="/#mallas-2027">Mallas 2027 PDF</a> · <a href="/#inscripcion">Admisión 2027</a>
   </footer>
 </body>
 </html>

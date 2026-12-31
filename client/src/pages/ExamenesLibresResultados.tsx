@@ -104,7 +104,7 @@ function Hero() {
               Aprobar con tranquilidad es consecuencia de entrenar con un estándar superior
             </p>
             <h1 style={{ fontFamily: FONT_DISPLAY, fontSize: "clamp(27px,4.5vw,48px)", fontWeight: 500, lineHeight: 1.08, letterSpacing: "-0.02em", color: "#fff", margin: "0 0 20px", textWrap: "balance" as React.CSSProperties["textWrap"] }}>
-              Exámenes Libres en Chile (2026): temarios MINEDUC y 92 % de aprobación
+              Exámenes Libres en Chile 2027: temarios y resultados
             </h1>
             <p style={{ fontFamily: FONT_UI, fontSize: "clamp(16px,1.9vw,19px)", lineHeight: 1.65, color: "#cfe0f5", margin: "0 0 26px", maxWidth: 560 }}>
               Del total de estudiantes que se inscriben en Barkley, un <strong style={{ color: "#fff" }}>92 % promedio aprueba sus Exámenes Libres</strong> ({pct1(RESULTADOS[0].valor)} % en 2023, {pct1(RESULTADOS[1].valor)} % en 2024 y {pct1(RESULTADOS[2].valor)} % en 2025).
@@ -348,8 +348,8 @@ function CierreCta() {
 
 export default function ExamenesLibresResultados() {
   usePageMeta(
-    "Exámenes Libres Chile (2026): 92 % aprobación | Barkley",
-    "Exámenes Libres MINEDUC en Chile (2026): 92 % de aprobación promedio (2023-2025), exigencia Umbral™ del 70 % frente al 60 % oficial y temarios por ciclo.",
+    "Exámenes Libres Chile 2027: temarios y resultados | Barkley",
+    "Qué evalúan los Exámenes Libres del MINEDUC en cada ciclo, qué nota se necesita y por qué en Barkley se avanza con 70 % y no con el 60 % oficial.",
     "/examenes-libres-y-resultados",
   );
   return (
@@ -398,7 +398,7 @@ export default function ExamenesLibresResultados() {
             { etiqueta: "Decreto Exento 2272 (Biblioteca del Congreso Nacional)", href: "https://www.bcn.cl/leychile/" },
           ]}
           relacionadas={[
-            { titulo: "Cómo preparar Exámenes Libres y PAES (2026)", href: "/prepara-tus-examenes" },
+            { titulo: "Cómo preparar Exámenes Libres y PAES 2027", href: "/prepara-tus-examenes" },
             { titulo: "Colegio online sin Zoom: costos y ahorro", href: "/por-que-barkley" },
             { titulo: "Colegio online para TEA, dislexia y TDAH", href: "/neurodivergentes" },
             { titulo: "Colegio online por región en Chile", href: "/colegio-online-chile/" },

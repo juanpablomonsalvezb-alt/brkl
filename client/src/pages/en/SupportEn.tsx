@@ -39,7 +39,7 @@ const FORMAS = [
 export default function SupportEn() {
   usePageMeta({
     title: "Support Barkley · Help every child learn their own way",
-    description: "Barkley is a 100% asynchronous online school in Chile designed for every learner. Sponsor a student, fund scholarships or partner with us from our first school year in 2027.",
+    description: "Barkley is a 100% asynchronous online school in Chile. Sponsor a student, fund scholarships or partner with us from our first school year in 2027.",
     ogLocale: "en_US",
   });
   useIdioma("en", "/en/support");

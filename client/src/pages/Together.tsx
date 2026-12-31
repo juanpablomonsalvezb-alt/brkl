@@ -322,7 +322,7 @@ function ListaTareas() {
 
 export default function Together() {
   useEffect(() => {
-    document.title = "Together — Sala de estudio en silencio | Barkley";
+    document.title = "Together: sala de estudio en silencio | Barkley";
     const desc = document.querySelector('meta[name="description"]');
     if (desc) desc.setAttribute("content", "Estudia en silencio con video ambiental, cronómetro, lista de tareas y un contador anónimo de la sala.");
     const canonical = document.querySelector('link[rel="canonical"]');

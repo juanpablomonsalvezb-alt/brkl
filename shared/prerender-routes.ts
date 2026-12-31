@@ -20,6 +20,7 @@ export const PRERENDER_ROUTES = [
   "/privacidad",
   "/terminos",
   "/reembolso",
+  "/mallas",
   "/en",
   "/en/support",
 ] as const;
@@ -35,3 +36,23 @@ export function snapshotFile(route: string): string {
 export const ESTATICOS_CON_VIGENCIA: Record<string, string> = {
   "/llms.txt": "llms.txt",
 };
+
+/** Shell del SPA sin la identidad de la portada (canónica, og:url, FAQ): sirve a rutas privadas y al 404. */
+export function limpiarFallback(html: string): string {
+  return html
+    // El shell es estático: no puede vencer solo, así que no anuncia el plazo de la matrícula gratis.
+    .replace(/ \(gratis hasta el 31 de diciembre\)/g, "")
+    .replace(/\s*<link rel="canonical"[^>]*>/i, "")
+    .replace(/\s*<meta property="og:url"[^>]*>/i, "")
+    .replace(/\s*<link rel="preload" as="image"[^>]*>/gi, "")
+    .replace(/\s*<script type="application\/ld\+json"[^>]*>(?:(?!<\/script>)[\s\S])*?"FAQPage"[\s\S]*?<\/script>/gi, "");
+}
+
+// Rutas del SPA que no se prerenderizan. Lo que no esté acá ni en PRERENDER_ROUTES responde 404.
+// script/rutas-404.check.ts falla si una ruta de client/src/App.tsx queda fuera.
+const RUTA_SPA = /^\/(?:(?:familia|tutor|admin\/evaluaciones-perfil)|(?:dashboard|course|drive-sync|textbook-config|textbook-config-new|reservations|plan-settings|level-plan-settings|planes-2026|barkley-admin|evaluation-links-admin|gemini-copilots-admin|faq-admin|paes-admin|reservations-admin|academic-copilot|payment-result|plataforma|together|asi-trabajamos|vortice)(?:\/.*)?)\/?$/i;
+
+export function esRutaSpa(ruta: string): boolean {
+  const sinSlash = ruta.length > 1 ? ruta.replace(/\/$/, "") : ruta;
+  return RUTA_SPA.test(ruta) || (PRERENDER_ROUTES as readonly string[]).includes(sinSlash.toLowerCase());
+}
