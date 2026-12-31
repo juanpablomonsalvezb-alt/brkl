@@ -44,7 +44,7 @@ const NAV_GROUPS_ES: NavGroup[] = [
     items: [
       { label: "Valores y Admisión 2027", href: "/admision#inscripcion" },
       { label: "Preguntas Frecuentes", href: "/preguntas-frecuentes" },
-      { label: "Consultas", href: "/#consultas" },
+      { label: "Consultas", href: "/familias#consultas" },
     ],
   },
 ];

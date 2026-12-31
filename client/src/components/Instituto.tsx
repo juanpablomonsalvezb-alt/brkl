@@ -10,7 +10,7 @@ import { RutaPaesPortada } from "./RutaPaesPortada";
 import { MetodoPortada } from "./MetodoPortada";
 import { RecorridoPlataforma } from "./RecorridoPlataforma";
 import { PerfilesFamiliares } from "./PerfilesFamiliares";
-import { SimuladorPlanBarkley } from "./SimuladorPlanBarkley";
+import { ArmaTu2027 } from "./ArmaTu2027";
 import { DiagnosticoRapido } from "./DiagnosticoRapido";
 import { TransicionModulo } from "./TransicionModulo";
 import { AdornoNavidad } from "./AdornoNavidad";
@@ -157,7 +157,7 @@ export function InicioInstituto({medir}:{medir:(evento:AccionPortada)=>void}){
     <RecorridoPlataforma medir={medir} />
     <TransicionModulo><PerfilesFamiliares /></TransicionModulo>
     <MetodoPortada />
-    <TransicionModulo><SimuladorPlanBarkley /></TransicionModulo>
+    <TransicionModulo><ArmaTu2027 /></TransicionModulo>
     <TransicionModulo><BloqueValor /></TransicionModulo>
     <TransicionModulo><RutaPaesPortada /></TransicionModulo>
     <TransicionModulo><DiagnosticoRapido /></TransicionModulo>

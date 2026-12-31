@@ -161,5 +161,8 @@
 .ins button{display:flex;align-items:center;justify-content:center;gap:10px;min-height:56px;border:0;border-radius:14px;background:var(--cta);color:#fff;font:700 17px/1 'Instrument Sans',system-ui,sans-serif;cursor:pointer;transition:background .2s var(--ease)}
 .ins button:hover{background:var(--tangerine-hover)}
 .ins button[aria-disabled=true]{opacity:.7;cursor:progress}
+.ins .ins-permiso{display:flex;gap:12px;align-items:flex-start;margin-top:14px;font-size:15.5px;line-height:1.5;cursor:pointer}
+.ins .ins-permiso input{flex:none;width:24px;min-height:24px;height:24px;margin:0;padding:0}
+.ins-nota a{color:var(--tangerine-text);text-decoration:underline}
 .ins-nota{margin:-6px 0 0;color:var(--ink-soft);font-size:14.5px;line-height:1.5}
 @media(max-width:480px){.ins-cursos{grid-template-columns:repeat(3,minmax(0,1fr))}}
