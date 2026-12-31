@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
 import { motion, useReducedMotion } from "framer-motion";
 import { ArrowRight, ArrowUpRight, ArrowLeft, Menu, X, ChevronDown } from "lucide-react";
 import { HeroHoras } from "./HeroHoras";
+import { ClasePrueba } from "./ClasePrueba";
 import type { AccionPortada } from "./BarkleyPortada";
 import "./instituto.css";
 import BloqueValor from "./BloqueValor";
@@ -113,6 +114,7 @@ export function InicioInstituto({medir}:{medir:(evento:AccionPortada)=>void}){
 
   return <main className="bi-home">
     <HeroHoras />
+    <ClasePrueba />
 
     {/* Hoja arena que sube cubriendo el hero con galería fotográfica real de las 3 etapas */}
     <div className="bi-hoja-inicio">

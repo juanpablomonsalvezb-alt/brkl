@@ -16,8 +16,10 @@ export function HeroHoras() {
   useEffect(() => {
     const ahora = new Date();
     const meta = Math.floor((ahora.getHours() * 60 + ahora.getMinutes()) / PASO) * PASO;
-    completar(true); // las fotos de tarde y noche se piden después de la principal
-    if (matchMedia("(prefers-reduced-motion: reduce)").matches) { fijar(meta); return; }
+    // Las fotos de tarde y noche se piden cuando la página ya cargó, para no competir con la principal.
+    const pedir = () => completar(true);
+    if (document.readyState === "complete") pedir(); else window.addEventListener("load", pedir, { once: true });
+    if (matchMedia("(prefers-reduced-motion: reduce)").matches) { fijar(meta); return () => window.removeEventListener("load", pedir); }
     let id = 0, inicio = 0;
     const desde = 990;
     const cuadro = (t: number) => {
@@ -28,7 +30,7 @@ export function HeroHoras() {
       if (p < 1) id = requestAnimationFrame(cuadro);
     };
     const espera = setTimeout(() => { id = requestAnimationFrame(cuadro); }, 700);
-    return () => { clearTimeout(espera); cancelAnimationFrame(id); };
+    return () => { window.removeEventListener("load", pedir); clearTimeout(espera); cancelAnimationFrame(id); };
   }, []);
 
   const { tarde, noche } = luces(min);

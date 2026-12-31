@@ -1,7 +1,7 @@
 import express, { type Express } from "express";
 import fs from "fs";
 import path from "path";
-import { ESTATICOS_CON_VIGENCIA, PRERENDER_ROUTES, esRutaSpa, limpiarFallback, snapshotFile } from "../shared/prerender-routes";
+import { ESTATICOS_CON_VIGENCIA, PRERENDER_ROUTES, aligerarSnapshot, assetsTrasPintado, esRutaSpa, limpiarFallback, snapshotFile } from "../shared/prerender-routes";
 import { matriculaGratisVigente, vencerMatriculaGratis } from "../shared/precios";
 
 const ASSET_TAG = /<(?:script|link)\b[^>]*["']\/assets\/[^>]*>(?:\s*<\/script>)?/gi;
@@ -66,7 +66,7 @@ function componer(shell: string, snapshot: string): string {
   if (!headShell || !headSnap || contenido === null || !shell.includes(marcadorVacio)) return shell;
 
   const assets = headShell[2].match(ASSET_TAG) ?? [];
-  const head = headSnap[2].replace(ASSET_TAG, "") + assets.join("\n");
+  const head = headSnap[2].replace(ASSET_TAG, "") + assetsTrasPintado(assets);
   const lang = snapshot.match(/<html[^>]*\blang="([^"]+)"/i)?.[1];
   const conLang = lang ? shell.replace(/(<html[^>]*\blang=")[^"]*(")/i, (_m, a, b) => `${a}${lang}${b}`) : shell;
   return conLang
@@ -110,7 +110,7 @@ export function serveStatic(app: Express) {
   for (const ruta of PRERENDER_ROUTES) {
     const archivo = path.resolve(prerenderDir, snapshotFile(ruta));
     if (!fs.existsSync(archivo) || !spaShellHtml) continue;
-    const html = componer(spaShellHtml, fs.readFileSync(archivo, "utf-8"));
+    const html = componer(spaShellHtml, aligerarSnapshot(fs.readFileSync(archivo, "utf-8")));
     const vencido = vencerMatriculaGratis(html, Number.POSITIVE_INFINITY);
     app.get(ruta, (_req, res) => {
       res.setHeader("Cache-Control", "no-cache");

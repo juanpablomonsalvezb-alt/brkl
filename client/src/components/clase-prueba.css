@@ -1,0 +1,43 @@
+/* Clase de prueba en la portada: usa la paleta de Vórtice (crema, bosque, menta) porque es el producto mismo. */
+.cp{--crema:#FFF4E1;--bosque:#1F5345;--noche:#1A312C;--menta:#89D7B7;--menta-suave:#DCF2E7;--borde:#66796F;--texto:#2F463E;position:relative;z-index:2;margin-top:-44px;padding:clamp(52px,6vw,92px) 0 calc(clamp(56px,6vw,92px) + 44px);background:var(--crema);color:#14241F;border-radius:36px 36px 0 0}
+.cp + .bi-hoja-inicio{box-shadow:none}
+.cp-cabeza{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,500px);gap:20px 48px;align-items:end;margin-bottom:clamp(24px,3vw,44px)}
+.bi-home .cp-cabeza h2{font-size:clamp(38px,4.5vw,76px);line-height:1.03;color:#14241F}
+.bi-home .cp-cabeza h2+p{margin:0;max-width:none;font-size:clamp(16.5px,1.2vw,18.5px);line-height:1.55;color:var(--texto)}
+.cp-clase{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);background:#FFFCF6;border:1px solid #E4D9C2;border-radius:28px;overflow:hidden}
+.cp-video{position:relative;display:grid;align-items:center;background:var(--noche)}
+.cp-video video{display:block;width:100%;aspect-ratio:16/9;background:#fff}
+.cp-video>button{position:absolute;inset:0;display:flex;align-items:flex-end;padding:clamp(12px,1.6vw,22px);border:0;background:none;cursor:pointer}
+.cp-play{display:flex;align-items:center;gap:10px;min-height:52px;padding:0 24px 0 20px;border-radius:999px;background:var(--bosque);color:#fff;font:700 16px/1 'Instrument Sans',system-ui,sans-serif;box-shadow:0 0 0 4px rgba(255,255,255,.9);transition:background .18s}
+.cp-video>button:hover .cp-play{background:var(--noche)}
+.cp-pregunta{display:flex;flex-direction:column;align-items:flex-start;padding:clamp(22px,2.6vw,42px);border-left:1px solid #E4D9C2;min-height:clamp(430px,34vw,520px)}
+.cp-pregunta p{margin:0}
+.cp-paso{color:#4A5F56;font-size:15px;font-weight:600}
+.cp-pregunta h3{margin:6px 0 20px;font:500 clamp(23px,1.9vw,30px)/1.2 var(--serif);letter-spacing:-.015em;text-wrap:pretty}
+.bk-landing .cp-pregunta h3:focus{outline:none}
+.cp-pregunta h3+p{color:var(--texto);font-size:17px;line-height:1.6}
+.cp-opciones{display:grid;gap:10px;width:100%}
+.cp-opciones button{display:flex;align-items:center;justify-content:space-between;gap:6px;min-height:52px;padding:12px 14px;border:1.5px solid var(--borde);border-radius:14px;background:#fff;color:#14241F;font:550 16px/1.4 'Instrument Sans',system-ui,sans-serif;text-align:left;cursor:pointer;transition:background .18s,border-color .18s}
+.cp-opciones button:hover:not(:disabled){border-color:var(--bosque);background:var(--menta-suave)}
+.cp-opciones button:disabled{cursor:default;border-color:#D5CDBB;color:#4A5F56}
+.cp-opciones svg{flex:none}
+.cp-opciones [data-estado=bien]{background:var(--menta)!important;border-color:var(--bosque)}
+.cp-opciones [data-estado=mal]{background:#FDEEDF!important;border-color:#A8480A}
+.cp-respuesta{color:var(--texto);font-size:16px;line-height:1.55}
+.cp-respuesta p{margin:16px 0}
+.cp-respuesta strong{color:#14241F}
+.cp-acciones{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.bi-home .cp-primario,.bi-home .cp-suave{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 24px;border-radius:14px;font:700 16px/1.2 'Instrument Sans',system-ui,sans-serif;cursor:pointer;text-decoration:none;transition:background .18s}
+.bi-home .cp-primario{border:0;background:var(--bosque);color:#fff}
+.bi-home .cp-primario:hover{background:var(--noche)}
+.bi-home .cp-suave{border:1.5px solid var(--bosque);background:transparent;color:var(--bosque)}
+.bi-home .cp-suave:hover{background:var(--menta-suave)}
+@media(max-width:900px){
+.cp-cabeza,.cp-clase{grid-template-columns:minmax(0,1fr)}
+.cp-pregunta{border-left:0;border-top:1px solid #E4D9C2;min-height:0}
+}
+@media(max-width:700px){
+.cp{margin-top:-24px;padding:40px 0 calc(48px + 24px);border-radius:24px 24px 0 0}
+.cp-clase{border-radius:20px}
+.cp-pregunta .cp-primario,.cp-pregunta .cp-suave,.cp-acciones{width:100%}
+}

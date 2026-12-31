@@ -268,12 +268,12 @@ function AdmisionSection({ anchorId }: { anchorId?: string }) {
           <p style={{ fontSize: "clamp(18px,2.4vw,23px)", fontWeight: 600, color: "rgba(255,255,255,.88)", margin: "0 0 6px", lineHeight: 1.4 }}>
             Sin compromiso, sin costo hoy: <span style={{ color: CELESTE }}>pagas a partir de febrero 2027 con pago anual, o desde marzo en cuotas</span>.
           </p>
-          <p style={{ fontSize: 16, color: "rgba(255,255,255,.78)", margin: 0, lineHeight: 1.6 }}>Cupos limitados para el año académico 2027. No hay matrícula disponible para el año en curso.</p>
+          <p style={{ fontSize: 16, color: "rgba(255,255,255,.78)", margin: 0, lineHeight: 1.6 }}>Cupos limitados para el año académico 2027, que comienza en marzo.</p>
           <a href="/neurodivergentes" style={{ display: "inline-flex", alignItems: "center", gap: 8, marginTop: 22, color: CELESTE, fontWeight: 700, fontSize: 15, textDecoration: "underline", textUnderlineOffset: 4 }}>
             ¿Tu hijo tiene TEA, dislexia o TDAH? Mira cómo trabajamos <ArrowUpRight size={16} />
           </a>
         </div>
-        <div style={{ flex: "1 1 460px", minWidth: "min(300px,100%)", maxWidth: 560, background: "#fff", borderRadius: 16, padding: "44px 40px", boxShadow: "0 32px 80px rgba(0,0,0,0.35)", border: `1px solid rgba(255,255,255,0.08)` }}>
+        <div style={{ flex: "1 1 460px", minWidth: "min(300px,100%)", maxWidth: 560, background: "#fff", borderRadius: 16, padding: "clamp(24px,3vw,40px) clamp(18px,3vw,40px)", boxShadow: "0 32px 80px rgba(0,0,0,0.35)", border: `1px solid rgba(255,255,255,0.08)` }}>
           <InscripcionForm />
         </div>
       </div>
@@ -336,30 +336,30 @@ function ConsultaSection() {
   );
 }
 
-// Pasos del formulario tipo wizard: una pregunta a la vez, menos fricción que
-// un formulario largo tradicional. El apoderado/estudiante avanza con Enter o
-// clic, ve su progreso, y puede volver atrás. Los campos opcionales (perfil de
-// aprendizaje, consultas) se agrupan al final para no interrumpir el impulso inicial.
-type StepId = "name" | "email" | "level" | "learningProfile" | "confirmYear";
-const STEPS: StepId[] = ["name", "email", "level", "learningProfile", "confirmYear"];
+// Una sola pantalla: curso, nombre y correo. Los apoyos son opcionales y van plegados.
+const CURSOS = ["1° Básico","2° Básico","3° Básico","4° Básico","5° Básico","6° Básico","7° Básico","8° Básico","1° Medio","2° Medio","3° Medio","4° Medio"];
 
 function InscripcionForm() {
   const [paes] = useState(() => leerSeleccionPaes(window.location.search));
-  const [step, setStep] = useState(0);
   const [name, setName] = useState("");
   const [email, setEmail] = useState("");
   const [level, setLevel] = useState(paes?.nivel ?? "");
   const [learningProfile, setLearningProfile] = useState("");
-  const [confirmedYear, setConfirmedYear] = useState(false);
+  const [revisado, setRevisado] = useState(false);
   const [st, setSt] = useState<"idle"|"loading"|"success"|"error"|"duplicate">("idle");
   const [err, setErr] = useState("");
-  const wrapRef = useRef<HTMLDivElement>(null);
+  const formRef = useRef<HTMLFormElement>(null);
+  const recibido = useRef<HTMLDivElement>(null);
   const empezado = useRef(false);
+  const enviando = useRef(false); // el estado llega tarde a un segundo envío inmediato
+
+  // El formulario desaparece al terminar: el foco pasa a la confirmación.
+  useEffect(() => { recibido.current?.focus(); }, [st]);
 
   // "Vio el formulario": entró al viewport. Distingue a quien llegó a la página
   // de quien de verdad bajó hasta la inscripción.
   useEffect(() => {
-    const el = wrapRef.current;
+    const el = formRef.current;
     if (!el || typeof IntersectionObserver === "undefined") return;
     const obs = new IntersectionObserver(
       (entradas) => {
@@ -380,150 +380,101 @@ function InscripcionForm() {
     medir("empieza_formulario");
   };
 
-  const submit = async () => {
+  const faltaNombre = name.trim().length < 2;
+  const faltaCorreo = !/^\S+@\S+\.\S+$/.test(email.trim());
+
+  const enviar = async (e: React.FormEvent) => {
+    e.preventDefault();
+    if (enviando.current) return;
+    marcarInicio();
+    setRevisado(true);
+    if (faltaNombre || faltaCorreo) {
+      formRef.current?.querySelector<HTMLInputElement>(faltaNombre ? "#ins-nombre" : "#ins-correo")?.focus();
+      return;
+    }
+    enviando.current = true;
     setSt("loading"); setErr("");
+    const corte = new AbortController();
+    const reloj = setTimeout(() => corte.abort(), 25_000);
     try {
-      const res = await fetch("/api/waitlist", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ email, name: name||undefined, levelInterest: level||undefined, notes: paes?.resumen, learningProfileInterest: learningProfile||undefined, cohortYear: "2027" }) });
+      const res = await fetch("/api/waitlist", { method: "POST", signal: corte.signal, headers: { "Content-Type": "application/json" }, body: JSON.stringify({ email: email.trim(), name: name.trim(), levelInterest: level||undefined, notes: paes?.resumen, learningProfileInterest: learningProfile||undefined, cohortYear: "2027" }) });
       const d = await res.json().catch(() => ({}));
-      if (!res.ok) { setErr(d.message||"Error"); setSt("error"); return; }
+      if (!res.ok) { setErr(d.message || "No pudimos enviar tu postulación. Intenta de nuevo."); setSt("error"); return; }
       setSt(d.alreadySubscribed ? "duplicate" : "success");
       medir("envia_formulario");
-    } catch { setErr("Sin conexión"); setSt("error"); }
+    } catch {
+      setErr(corte.signal.aborted
+        ? "Está tardando más de lo normal. Revisa tu internet y vuelve a enviarla: si ya nos llegó, no se duplica."
+        : "No hay conexión. Revisa tu internet e intenta de nuevo.");
+      setSt("error");
+    } finally {
+      clearTimeout(reloj);
+      enviando.current = false;
+    }
   };
 
   if (st === "success" || st === "duplicate") return (
-    <div style={{ display: "flex", flexDirection: "column", gap: 16, padding: "40px 0" }}>
-      <Check style={{ width: 32, height: 32, color: NAVY }} />
+    <div ref={recibido} tabIndex={-1} role="status" style={{ outline: "none", display: "flex", flexDirection: "column", gap: 16, padding: "40px 0" }}>
+      <Check style={{ width: 32, height: 32, color: NAVY }} aria-hidden="true" />
       <p style={{ fontSize: 24, fontWeight: 600, margin: 0, color: NAVY }}>{st === "duplicate" ? "Ya tenemos tu inscripción." : "Inscripción recibida."}</p>
-      <p style={{ fontSize: 16, opacity: 0.7, margin: 0 }}>Un asesor te contactará a la brevedad.</p>
+      <p style={{ fontSize: 16, color: TEXT, margin: 0 }}>Un asesor te contactará a la brevedad.</p>
+      <a href="/vortice/demo" style={{ color: AZUL_TEXTO, fontWeight: 700, fontSize: 16, textUnderlineOffset: 4 }}>Mientras tanto, prueba la demo con tu hijo</a>
     </div>
   );
 
-  const inp: React.CSSProperties = { border: "1px solid #d5dbe3", borderRadius: 8, background: "#fff", fontSize: 18, padding: "14px 16px", outline: "none", width: "100%", fontFamily: FONT, color: TEXT };
-  const stepId = STEPS[step];
-  const isLast = step === STEPS.length - 1;
-  const requiredOk = stepId === "name" ? name.trim().length > 0 : stepId === "email" ? /\S+@\S+\.\S+/.test(email) : stepId === "confirmYear" ? confirmedYear : true;
-
-  const goNext = () => {
-    marcarInicio();
-    if (!requiredOk) return;
-    if (isLast) { submit(); return; }
-    setStep((s) => s + 1);
-  };
-  const goBack = () => step > 0 && setStep((s) => s - 1);
-  const onKeyDown = (e: React.KeyboardEvent) => {
-    if (e.key === "Enter") { e.preventDefault(); goNext(); }
-  };
-
-  const QUESTION: Record<StepId, string> = {
-    name: "¿Cómo te llamas?",
-    email: "¿Cuál es tu correo electrónico?",
-    level: "¿Qué nivel te interesa?",
-    learningProfile: "¿Tiene TDAH o dislexia?",
-    confirmYear: "Antes de continuar",
-  };
-
+  const cursos = paes ? CURSOS.slice(-2) : CURSOS;
   return (
-    <div ref={wrapRef} onKeyDown={onKeyDown} style={{ display: "flex", flexDirection: "column", gap: 28, minHeight: 360 }}>
-      <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between" }}>
-        <span style={{ fontSize: 13, fontWeight: 700, color: SLATE, textTransform: "uppercase", letterSpacing: "0.08em" }}>
-          Postulación 2027
-        </span>
-        <span style={{ fontSize: 13, fontWeight: 600, color: SLATE, fontVariantNumeric: "tabular-nums" }}>
-          {step + 1} / {STEPS.length}
-        </span>
-      </div>
+    <form ref={formRef} className="ins" onSubmit={enviar} onChange={marcarInicio} noValidate>
+      <h3>Postula en un minuto</h3>
       {paes && <div aria-label="Selección Ruta PAES" style={{ padding: 16, borderLeft: "3px solid #187676", background: "#eef6f5", color: NAVY }}><strong>Tu inscripción en Ruta PAES</strong><p>{paes.resumen}</p></div>}
-      {/* Barra de progreso — señal de avance, clave en formularios multi-paso */}
-      <div style={{ display: "flex", gap: 6, marginTop: -16 }}>
-        {STEPS.map((s, i) => (
-          <div key={s} style={{ flex: 1, height: 5, borderRadius: 3, background: i <= step ? NAVY : "#e5e5e5", transition: "background 0.3s" }} />
-        ))}
+
+      <fieldset>
+        <legend>¿A qué curso entraría en 2027?</legend>
+        <div className="ins-cursos">
+          {cursos.map((c) => (
+            <label key={c}>
+              <input type="radio" name="curso" value={c} checked={level === c} onChange={() => setLevel(c)} data-testid="radio-level" />
+              <span>{c.replace("°", ".º").replace("B", "b").replace("M", "m")}</span>
+            </label>
+          ))}
+        </div>
+      </fieldset>
+
+      <div>
+        <label htmlFor="ins-nombre">Tu nombre</label>
+        <input id="ins-nombre" value={name} onChange={(e) => setName(e.target.value)} autoComplete="name" maxLength={120}
+          aria-invalid={revisado && faltaNombre} aria-describedby={revisado && faltaNombre ? "ins-nombre-error" : undefined} data-testid="input-name" />
+        {revisado && faltaNombre && <p id="ins-nombre-error" className="ins-error">Escribe tu nombre.</p>}
+      </div>
+      <div>
+        <label htmlFor="ins-correo">Tu correo</label>
+        <input id="ins-correo" type="email" value={email} onChange={(e) => setEmail(e.target.value)} autoComplete="email" maxLength={200}
+          aria-invalid={revisado && faltaCorreo} aria-describedby={revisado && faltaCorreo ? "ins-correo-error" : undefined} data-testid="input-email" />
+        {revisado && faltaCorreo && <p id="ins-correo-error" className="ins-error">Escribe un correo válido, como nombre@correo.cl.</p>}
       </div>
 
-      <AnimatePresence mode="wait">
-        <motion.div
-          key={stepId}
-          initial={{ opacity: 0, x: 20 }}
-          animate={{ opacity: 1, x: 0 }}
-          exit={{ opacity: 0, x: -20 }}
-          transition={{ duration: 0.25, ease: "easeInOut" }}
-          style={{ display: "flex", flexDirection: "column", gap: 18, flex: 1 }}
-        >
-          <label style={{ fontSize: 30, fontWeight: 800, color: NAVY, lineHeight: 1.2, letterSpacing: "-0.01em" }}>
-            {QUESTION[stepId]}
-            {stepId === "learningProfile" && (
-              <span style={{ display: "block", fontSize: 15, fontWeight: 400, opacity: 0.6, marginTop: 6 }}>
-                Opcional — apoyos para tu hijo
-              </span>
-            )}
-          </label>
+      <details>
+        <summary>¿Tu hijo necesita algún apoyo? Cuéntanos, es opcional</summary>
+        <label htmlFor="ins-apoyo">Apoyo para tu hijo</label>
+        <select id="ins-apoyo" value={learningProfile} onChange={(e) => setLearningProfile(e.target.value)} data-testid="select-learning-profile">
+          <option value="">Prefiero no decir / no aplica</option>
+          <option value="tdah">TDAH</option>
+          <option value="dislexia">Dislexia</option>
+          <option value="tea">TEA (autismo)</option>
+          <option value="motor">Dificultades motoras</option>
+          <option value="ambos">TDAH y dislexia</option>
+        </select>
+      </details>
 
-          {stepId === "name" && (
-            <input autoFocus={step > 0} value={name} onChange={e=>setName(e.target.value)} placeholder="Nombre completo" style={inp} data-testid="input-name" />
-          )}
-          {stepId === "email" && (
-            <input autoFocus type="email" value={email} onChange={e=>setEmail(e.target.value)} placeholder="tu@correo.com" style={inp} data-testid="input-email" />
-          )}
-          {stepId === "level" && (
-            <select autoFocus value={level} onChange={e=>setLevel(e.target.value)} style={{ ...inp, cursor: "pointer" }} data-testid="select-level">
-              <option value="">Selecciona un nivel</option>
-              {(paes ? ["3° Medio","4° Medio"] : ["1° Básico","2° Básico","3° Básico","4° Básico","5° Básico","6° Básico","7° Básico","8° Básico","1° Medio","2° Medio","3° Medio","4° Medio"]).map(l=><option key={l} value={l}>{l}</option>)}
-            </select>
-          )}
-          {stepId === "learningProfile" && (
-            <select autoFocus value={learningProfile} onChange={e=>setLearningProfile(e.target.value)} style={{ ...inp, cursor: "pointer" }} data-testid="select-learning-profile">
-              <option value="">Prefiero no decir / no aplica</option>
-              <option value="tdah">TDAH</option>
-              <option value="dislexia">Dislexia</option>
-              <option value="tea">TEA (autismo)</option>
-              <option value="motor">Dificultades motoras</option>
-              <option value="ambos">TDAH y dislexia</option>
-            </select>
-          )}
-          {stepId === "confirmYear" && (
-            <div style={{ display: "flex", flexDirection: "column", gap: 14 }}>
-              <div style={{ background: "#eef6fc", border: `1px solid ${CELESTE}`, borderRadius: 10, padding: "16px 18px" }}>
-                <p style={{ margin: 0, fontSize: 15, fontWeight: 700, color: NAVY }}>Cupos disponibles solo para Admisión 2027.</p>
-                <p style={{ margin: "6px 0 0", fontSize: 14, color: TEXT }}>No hay matrícula disponible para el año en curso (2026). Esta postulación reserva un cupo para el ciclo académico que comienza en 2027.</p>
-              </div>
-              <label style={{ display: "flex", alignItems: "flex-start", gap: 10, cursor: "pointer", fontSize: 15 }}>
-                <input
-                  autoFocus
-                  type="checkbox"
-                  checked={confirmedYear}
-                  onChange={e => setConfirmedYear(e.target.checked)}
-                  style={{ width: 20, height: 20, marginTop: 2, cursor: "pointer", flexShrink: 0 }}
-                  data-testid="checkbox-confirm-year"
-                />
-                <span>Entiendo y confirmo que esta postulación es para <strong>Admisión 2027</strong>, no para el año en curso.</span>
-              </label>
-            </div>
-          )}
-        </motion.div>
-      </AnimatePresence>
-
-      {st==="error" && <p style={{ color: RED, fontSize: 14, margin: 0 }}>{err}</p>}
-
-      <div style={{ display: "flex", alignItems: "center", gap: 12 }}>
-        {step > 0 && (
-          <button type="button" onClick={goBack} style={{ background: "none", border: "none", color: SLATE, fontSize: 14, fontWeight: 600, cursor: "pointer", fontFamily: FONT, padding: "10px 4px" }}>
-            ← Atrás
-          </button>
-        )}
-        <button
-          type="button"
-          onClick={goNext}
-          disabled={st==="loading" || !requiredOk}
-          style={{ display: "inline-flex", alignItems: "center", justifyContent: "center", gap: 8, fontSize: 16, fontWeight: 700, background: CELESTE, color: NAVY, border: "none", borderRadius: 999, padding: "14px 28px", cursor: requiredOk ? "pointer" : "not-allowed", fontFamily: FONT, opacity: (st==="loading" || !requiredOk) ? 0.5 : 1 }}
-        >
-          {st==="loading" ? <Loader2 style={{ width: 18, height: 18 }} className="animate-spin" /> : isLast ? <>Quiero inscribirme <ArrowUpRight style={{ width: 18, height: 18 }} /></> : <>Siguiente <ArrowUpRight style={{ width: 18, height: 18 }} /></>}
-        </button>
-      </div>
-      <p style={{ fontSize: 13, opacity: 0.72, margin: 0 }}>
-        {matriculaGratisVigente() ? "Sin pago hoy · Matrícula $0 hasta el 31 dic · Pago anual desde febrero o cuotas desde marzo 2027" : "Sin pago hoy · Pago anual desde febrero o cuotas desde marzo 2027"}
+      {st === "error" && <p role="alert" className="ins-error">{err}</p>}
+      {/* aria-disabled y no disabled: así el botón no pierde el foco si hay que reintentar */}
+      <button type="submit" aria-disabled={st === "loading"}>
+        {st === "loading" ? <><Loader2 size={18} className="animate-spin" aria-hidden="true" /> Enviando</> : "Quiero inscribirme"}
+      </button>
+      <p className="ins-nota">
+        Hoy no pagas nada. Un asesor te contactará, y el pago parte en febrero (anual) o marzo de 2027 (cuotas).
       </p>
-    </div>
+    </form>
   );
 }
 
@@ -660,7 +611,7 @@ function BarraInscripcion({ ruta }: { ruta: string }) {
       entries.forEach((e) => (e.isIntersecting ? visibles.add(e.target) : visibles.delete(e.target)));
       setFormVisible(visibles.size > 0);
     });
-    document.querySelectorAll("[data-admision]").forEach((el) => io.observe(el));
+    document.querySelectorAll("[data-admision], [data-sin-barra]").forEach((el) => io.observe(el));
     return () => {
       mq.removeEventListener("change", onMq);
       window.removeEventListener("scroll", onScroll);
@@ -688,10 +639,9 @@ function BarraInscripcion({ ruta }: { ruta: string }) {
           transition={{ duration: 0.3, ease: [0.22, 1, 0.36, 1] }}
           style={{ position: "fixed", left: 0, right: 0, bottom: 0, zIndex: 40, background: "#fff", borderTop: "1px solid #e8ecf1", boxShadow: "0 -6px 24px rgba(0,20,60,0.1)", padding: "10px 14px calc(10px + env(safe-area-inset-bottom))", display: "flex", alignItems: "center", gap: 10, fontFamily: FONT }}
         >
-          <div style={{ flex: 1, minWidth: 0, lineHeight: 1.25 }}>
-            <p style={{ margin: 0, fontSize: 13.5, fontWeight: 700, color: NAVY, whiteSpace: "nowrap" }}>Admisión 2027</p>
-            <p style={{ margin: 0, fontSize: 12.5, color: TEXT, whiteSpace: "nowrap", overflow: "hidden", textOverflow: "ellipsis" }}>{sub}</p>
-          </div>
+          <a href="/vortice/demo" style={{ flex: 1, textAlign: "center", color: NAVY, border: `1.5px solid ${NAVY}`, textDecoration: "none", fontWeight: 700, fontSize: 15, borderRadius: 999, padding: "11px 8px", whiteSpace: "nowrap" }}>
+            Probar demo
+          </a>
           <button
             type="button"
             aria-label="Abrir chat con Barkley"
@@ -700,8 +650,8 @@ function BarraInscripcion({ ruta }: { ruta: string }) {
           >
             <MessageCircle style={{ width: 19, height: 19, color: "#fff" }} />
           </button>
-          <a href={hrefCta} style={{ background: RED, color: "#fff", textDecoration: "none", fontWeight: 700, fontSize: 14, borderRadius: 999, padding: "12px 16px", whiteSpace: "nowrap", flexShrink: 0 }}>
-            Postular →
+          <a href={hrefCta} style={{ background: RED, color: "#fff", textDecoration: "none", flex: 1, textAlign: "center", fontWeight: 700, fontSize: 15, borderRadius: 999, padding: "12.5px 8px", whiteSpace: "nowrap" }}>
+            Postular
           </a>
         </motion.div>
       )}
@@ -720,6 +670,7 @@ function BarraInscripcion({ ruta }: { ruta: string }) {
               <p style={{ margin: 0, fontSize: 13, fontWeight: 700, color: "#fff" }}>Admisión 2027</p>
               <p style={{ margin: 0, fontSize: 12, color: "rgba(232,220,201,0.9)" }}>{sub}</p>
             </div>
+            <a href="/vortice/demo" style={{ color: "#fff", fontWeight: 600, fontSize: 13.5, whiteSpace: "nowrap", textUnderlineOffset: 4 }}>Probar demo</a>
             <a href={hrefCta} style={{ background: RED, color: "#fff", textDecoration: "none", fontWeight: 700, fontSize: 13.5, borderRadius: 999, padding: "10px 18px", whiteSpace: "nowrap", flexShrink: 0 }}>
               Postular ahora →
             </a>
@@ -1168,7 +1119,7 @@ export default function Home() {
       </footer>
 
       <ReservationDialog open={callOpen} onOpenChange={setCallOpen} />
-      <MicroUXPremium mostrarBarraContextual={ruta === "/"} />
+      <MicroUXPremium />
       <SalesChatbot />
       <BarraInscripcion ruta={ruta} />
     </div>

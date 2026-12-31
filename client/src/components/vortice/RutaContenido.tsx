@@ -28,7 +28,7 @@ export function RutaContenido({ etapa, logradas, cambiar }: {
                   <Check size={11} strokeWidth={3} />
                 </span>
               ) : (
-                <span aria-hidden="true" className="text-xs font-semibold opacity-70">{i + 1}.</span>
+                <span aria-hidden="true" className="text-xs font-semibold">{i + 1}.</span>
               )}
               <span>{titulo}{lograda && <span className="sr-only">, completada</span>}</span>
             </button>

@@ -56,3 +56,29 @@ export function esRutaSpa(ruta: string): boolean {
   const sinSlash = ruta.length > 1 ? ruta.replace(/\/$/, "") : ruta;
   return RUTA_SPA.test(ruta) || (PRERENDER_ROUTES as readonly string[]).includes(sinSlash.toLowerCase());
 }
+
+/**
+ * El snapshot se toma con la página ya cargada: las fuentes de Google quedan con media="all" (y pasan a
+ * bloquear el primer pintado) y trae las fotos de tarde y noche de la portada, que compiten con la visible.
+ * Se devuelve a como lo pide client/index.html; React agrega el resto al montar.
+ */
+export function aligerarSnapshot(html: string): string {
+  return html
+    .replace(/<link\b[^>]*fonts\.googleapis\.com[^>]*\bonload=[^>]*>/gi, (tag) => tag.replace(/\bmedia="all"/i, 'media="print"'))
+    .replace(/<img\b[^>]*\/barkley-estudio-(?:tarde|noche)\.webp[^>]*>/gi, "");
+}
+
+/**
+ * El HTML ya viene pintado, así que el JavaScript no debe atrasarlo: baja con prioridad baja y se ejecuta
+ * después del primer cuadro. El temporizador cubre las pestañas abiertas en segundo plano, donde no hay cuadros.
+ */
+export function assetsTrasPintado(assets: string[]): string {
+  const esCss = (tag: string) => /rel="stylesheet"/i.test(tag);
+  const js = assets.filter((tag) => !esCss(tag)).map((tag) => {
+    const src = tag.match(/^<script\b[^>]*\bsrc="([^"]+)"/i)?.[1];
+    return src
+      ? `<link rel="modulepreload" crossorigin fetchpriority="low" href="${src}"><script>(function(){var f=function(){import("${src}")};requestAnimationFrame(function(){setTimeout(f)});setTimeout(f,3000)})()</script>`
+      : tag.replace(/^<link\b/i, '<link fetchpriority="low"');
+  });
+  return [...assets.filter(esCss), ...js].join("\n");
+}
