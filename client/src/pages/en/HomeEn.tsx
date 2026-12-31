@@ -84,7 +84,7 @@ export default function HomeEn() {
             {[
               ["No live classes", "No fixed timetable and no Zoom. Every lesson is available on demand, in video and podcast."],
               ["Official certification", "Students validate each grade through Chile's official Exámenes Libres, administered by the Ministry of Education (MINEDUC)."],
-              ["Opening March 2027", "Enrolment is open now. The first school year runs from March to October 2027."],
+              ["2027 school year", "Enrolment is open now. The school year runs from March to October 2027."],
             ].map(([t, d]) => (
               <div key={t} style={{ flex: "1 1 280px", borderTop: `3px solid ${GOLD}`, paddingTop: 16 }}>
                 <p style={{ fontSize: 19, fontWeight: 700, margin: "0 0 8px" }}>{t}</p>
@@ -219,7 +219,7 @@ export default function HomeEn() {
             <H2 center>Help a student whose school never fit them</H2>
             <p style={{ fontSize: 17, color: TEXT, lineHeight: 1.7, margin: "0 0 30px" }}>
               Many families who need Barkley the most — children with learning differences, chronic illness or no nearby school that works for them —
-              cannot afford it. Your support can open that door from our very first school year.
+              cannot afford it. Your support can open that door in the 2027 school year.
             </p>
             <BotonOro href="/en/support">See how you can help <ArrowUpRight style={{ width: 18, height: 18 }} /></BotonOro>
           </div>
