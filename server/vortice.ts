@@ -227,13 +227,10 @@ export async function loadVorticeInput(
     for (const cierre of obtenerEvaluacionesDeCierre(lista)) closingIds.add(cierre.id);
   }
   // La evaluación del módulo (o la 2 en módulos heredados sin clasificar) siempre cuenta aunque no esté marcada obligatoria.
-  // En el Aula Universal se avanza con la prueba final de cada módulo: las evaluaciones heredadas que nunca
-  // recibieron preguntas no se pueden rendir, así que no cuentan en el avance, el plan ni los avisos.
-  const lsAula = new Set(rows.filter((r) => r.deliveryMode === "aula_universal").map((r) => r.levelSubjectId));
-  const oaAula = new Set(objectives.filter((o) => lsAula.has(o.levelSubjectId)).map((o) => o.id));
+  // Las evaluaciones heredadas que nunca recibieron preguntas no se pueden rendir (igual que en `openEvaluationsForStudent`):
+  // no cuentan en el avance, el plan ni los avisos. El Aula Universal avanza con la prueba final de cada módulo.
   const e2Activa = rutasEvaluacionHabilitadas();
-  const rendible = (e: (typeof allEvaluations)[number]) =>
-    e2Activa || !oaAula.has(e.learningObjectiveId) || !!(e.questionsJson || e.htmlContent || e.formUrl);
+  const rendible = (e: (typeof allEvaluations)[number]) => e2Activa || !!(e.questionsJson || e.htmlContent || e.formUrl);
   const evaluations = allEvaluations.filter((e) => (e.isRequired || closingIds.has(e.id)) && rendible(e));
   const passed = await db.select({ evaluationId: evaluationProgress.evaluationId }).from(evaluationProgress)
     .where(and(eq(evaluationProgress.userId, userId), eq(evaluationProgress.passed, true)));

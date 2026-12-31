@@ -45,10 +45,10 @@ await db.insert(weeklyResources).values([
   { id: "rx", learningObjectiveId: "oa2", resourceType: "video", title: "Inactivo", sortOrder: 1, isActive: false },
 ]);
 await db.insert(moduleEvaluations).values([
-  { id: "e1", learningObjectiveId: "oa1", evaluationNumber: 1, title: "Mini evaluación 1", releaseWeek: 1 },
+  { id: "e1", learningObjectiveId: "oa1", evaluationNumber: 1, title: "Mini evaluación 1", releaseWeek: 1, questionsJson: "[]" },
   // Evaluación 2 marcada opcional: igual es un paso, porque aprobarla completa el módulo y abre el siguiente.
-  { id: "e2", learningObjectiveId: "oa1", evaluationNumber: 2, title: "Cierre de módulo", releaseWeek: 1, isRequired: false },
-  { id: "e3", learningObjectiveId: "oa1", evaluationNumber: 3, title: "Opcional", releaseWeek: 2, isRequired: false },
+  { id: "e2", learningObjectiveId: "oa1", evaluationNumber: 2, title: "Cierre de módulo", releaseWeek: 1, isRequired: false, questionsJson: "[]" },
+  { id: "e3", learningObjectiveId: "oa1", evaluationNumber: 3, title: "Opcional", releaseWeek: 2, isRequired: false, questionsJson: "[]" },
 ]);
 await db.insert(studentProgress).values([{ userId: "u1", resourceId: "r1" }, { userId: "u1", resourceId: "r2" }]);
 
@@ -63,6 +63,13 @@ assert.equal(o.subjects.length, 1);
 // r1, r2, r3 + e1 + e2 (rx inactivo y e3 opcional quedan fuera).
 assert.deepEqual([o.subjects[0].completedItems, o.subjects[0].totalItems], [2, 5]);
 assert.deepEqual([o.nextStep?.kind, o.nextStep?.itemId], ["evaluation", "e1"]);
+
+// Una evaluación que nunca recibió preguntas no se puede rendir: no cuenta ni es el siguiente paso.
+await db.update(moduleEvaluations).set({ questionsJson: null });
+const sinPreguntas = await loadVorticeOverview(db, "u1", despues);
+assert.deepEqual([sinPreguntas.subjects[0].completedItems, sinPreguntas.subjects[0].totalItems], [2, 3]);
+assert.notEqual(sinPreguntas.nextStep?.kind, "evaluation");
+await db.update(moduleEvaluations).set({ questionsJson: "[]" });
 
 // Antes del inicio del programa todo está cerrado: sin siguiente paso, esperando calendario.
 const temprano = await loadVorticeOverview(db, "u1", antes);
