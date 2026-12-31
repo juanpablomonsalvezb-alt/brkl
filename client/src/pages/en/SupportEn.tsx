@@ -39,7 +39,7 @@ const FORMAS = [
 export default function SupportEn() {
   usePageMeta({
     title: "Support Barkley · Help every child learn their own way",
-    description: "Barkley is a 100% asynchronous online school in Chile. Sponsor a student, fund scholarships or partner with us from our first school year in 2027.",
+    description: "Barkley is a 100% asynchronous online school in Chile. Sponsor a student, fund scholarships or partner with us for the 2027 school year.",
     ogLocale: "en_US",
   });
   useIdioma("en", "/en/support");
@@ -59,7 +59,7 @@ export default function SupportEn() {
             </h1>
             <p style={{ fontSize: "clamp(17px,1.6vw,20px)", lineHeight: 1.65, opacity: 0.9, maxWidth: 760, margin: "0 0 30px" }}>
               Barkley is a 100% asynchronous online school in Chile where no one moves on without understanding — designed from day one for students
-              with ADHD, dyslexia, autism, chronic illness and anyone the traditional classroom left behind. We open in March 2027, and we are looking
+              with ADHD, dyslexia, autism, chronic illness and anyone the traditional classroom left behind. The 2027 school year starts in March, and we are looking
               for founding partners to make sure cost is never the reason a child can't join.
             </p>
             <div style={{ display: "flex", flexWrap: "wrap", gap: 12 }}>
@@ -146,7 +146,7 @@ export default function SupportEn() {
             <Eyebrow color={GOLD}>Founding partners · 2027</Eyebrow>
             <H2 color="#fff" center>Be part of Barkley from day one</H2>
             <p style={{ fontSize: 17, lineHeight: 1.7, opacity: 0.9, margin: "0 0 30px" }}>
-              Our first school year starts in March 2027. Write to us and we will share our plan, how scholarship students are selected and how we
+              The 2027 school year starts in March. Write to us and we will share our plan, how scholarship students are selected and how we
               report on the use of every contribution.
             </p>
             <div style={{ display: "flex", flexWrap: "wrap", gap: 12, justifyContent: "center" }}>
