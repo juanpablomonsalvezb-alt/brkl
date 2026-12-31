@@ -12,7 +12,7 @@ import spaShellHtml from "../dist/public/index.html";
 import snapshots from "virtual:prerendered";
 // @ts-ignore
 import estaticos from "virtual:estaticos";
-import { PRERENDER_ROUTES } from "../shared/prerender-routes";
+import { PRERENDER_ROUTES, aligerarSnapshot, assetsTrasPintado } from "../shared/prerender-routes";
 import { matriculaGratisVigente, vencerMatriculaGratis } from "../shared/precios";
 
 /**
@@ -69,7 +69,7 @@ function componer(shell: string, snapshot: string): string {
   if (!headShell || !headSnap || contenido === null || !shell.includes(marcadorVacio)) return shell;
 
   const assets = headShell[2].match(ASSET_TAG) ?? [];
-  const head = headSnap[2].replace(ASSET_TAG, "") + assets.join("\n");
+  const head = headSnap[2].replace(ASSET_TAG, "") + assetsTrasPintado(assets);
   // Funciones replacer, no strings: el HTML puede contener "$&", "$'" o "$$",
   // que en un string de reemplazo se expanden como patrones.
   // El idioma de la página (<html lang>) viene del snapshot: /en es "en", el resto "es-CL".
@@ -84,7 +84,7 @@ function componer(shell: string, snapshot: string): string {
 const paginas = new Map<string, string>();
 for (const ruta of PRERENDER_ROUTES) {
   const snapshot = (snapshots as Record<string, string>)[ruta];
-  if (snapshot) paginas.set(ruta, componer(spaShellHtml, snapshot));
+  if (snapshot) paginas.set(ruta, componer(spaShellHtml, aligerarSnapshot(snapshot)));
 }
 
 // Create Express app for Vercel

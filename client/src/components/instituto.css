@@ -134,4 +134,30 @@
 .bi-etapa-ver{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:14px;padding-top:12px;border-top:1px solid rgba(255,255,255,.22);font-size:14px;font-weight:600}
 .bi-etapas-grid .bi-etapa-orb{width:38px;height:38px;background:#fff;color:var(--ink);box-shadow:none}
 @media(max-width:900px){.bi-etapas-grid{flex-direction:column;height:auto}.bi-etapas-grid .bi-etapa-card{flex:none;aspect-ratio:4/5;max-height:560px;width:100%}}
+/* Celular: las tres etapas se deslizan de lado, así la página no crece tres pantallas. */
+@media(max-width:700px){.bi-etapas-grid{flex-direction:row;margin-inline:-6vw;padding:0 6vw 24px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:6vw;scrollbar-width:none}.bi-etapas-grid::-webkit-scrollbar{display:none}.bi-etapas-grid .bi-etapa-card{width:78%;aspect-ratio:2/3;scroll-snap-align:start}}
 @media(prefers-reduced-motion:reduce){.bi-etapas-grid .bi-etapa-card{transition:none}}
+
+/* Postulación en una sola pantalla. */
+.ins{display:grid;gap:22px;color:var(--ink);font-family:'Instrument Sans',system-ui,sans-serif}
+.ins h3{margin:0;font:500 clamp(28px,2.4vw,34px)/1.1 var(--serif);letter-spacing:-.02em}
+.ins fieldset{margin:0;padding:0;border:0;min-width:0}
+.ins legend,.ins label[for]{display:block;margin:0 0 8px;padding:0;font-size:16px;font-weight:650}
+.ins-cursos{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.ins-cursos label{position:relative;cursor:pointer}
+.ins-cursos input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}
+.ins-cursos span{display:grid;place-items:center;min-height:46px;border:1.5px solid #71849C;border-radius:10px;font-size:15px;font-weight:600;white-space:nowrap;transition:background .15s,color .15s}
+.ins-cursos label:hover span{background:var(--sand-soft)}
+.ins-cursos input:checked+span{background:var(--ink);border-color:var(--ink);color:#fff}
+.ins-cursos input:focus-visible+span{outline:3px solid #0284C7;outline-offset:2px}
+.ins input:not([type=radio]),.ins select{width:100%;min-height:52px;padding:12px 16px;border:1.5px solid #71849C;border-radius:10px;background:#fff;color:var(--ink);font:400 17px/1.4 'Instrument Sans',system-ui,sans-serif}
+.ins input:not([type=radio]):focus-visible,.ins select:focus-visible,.ins summary:focus-visible{outline:3px solid #0284C7;outline-offset:1px}
+.ins [aria-invalid=true]{border-color:#B3261E!important}
+.ins-error{margin:6px 0 0;color:#B3261E;font-size:15px;font-weight:600}
+.ins summary{padding:10px 0;color:var(--tangerine-text);font-size:15.5px;font-weight:600;cursor:pointer}
+.ins details[open] summary{margin-bottom:8px}
+.ins button{display:flex;align-items:center;justify-content:center;gap:10px;min-height:56px;border:0;border-radius:14px;background:var(--cta);color:#fff;font:700 17px/1 'Instrument Sans',system-ui,sans-serif;cursor:pointer;transition:background .2s var(--ease)}
+.ins button:hover{background:var(--tangerine-hover)}
+.ins button:disabled{opacity:.7;cursor:progress}
+.ins-nota{margin:-6px 0 0;color:var(--ink-soft);font-size:14.5px;line-height:1.5}
+@media(max-width:480px){.ins-cursos{grid-template-columns:repeat(3,minmax(0,1fr))}}

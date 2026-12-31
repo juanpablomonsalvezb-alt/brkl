@@ -2,7 +2,8 @@ import { medirUnaVez } from "@/lib/medir";
 import { BannerModulo } from "@/components/vortice/BannerModulo";
 import { InicioContenido, RutaContenido, TramosContenido, type EtapaContenido, type PaginasContenido, type TramoContenido } from "@/components/vortice/RutaContenido";
 import { etapasLogradas } from "@/components/vortice/etapasLogradas";
-import { ActividadDemo, recorridoCiencias } from "./ActividadesDemoCiencias";
+import { ActividadDemo } from "./ActividadesDemoCiencias";
+import { FRAGMENTO_CLASE, recorridoCiencias } from "@/data/recorridoCiencias";
 import { BienvenidaDemo, CierreDemo } from "./DemoFamilias";
 import "./aula-limpia.css";
 import { lazy, Suspense, useEffect, useState } from "react";
@@ -21,8 +22,7 @@ const Visor = lazy(() => import("@/components/vortice/VisorLibro"));
 
 const inicio = "/vortice/demo";
 const modulo = inicio + "/modulo-1";
-/** Tramo del video 2 que responde las dos preguntas del recorrido corto: la sangre lleva el oxígeno (segundos). */
-const FRAGMENTO = "#t=101,143";
+const FRAGMENTO = `#t=${FRAGMENTO_CLASE.join(",")}`;
 const navegacion = [
   { id: "inicio", texto: "Inicio", href: inicio },
   { id: "aula", texto: "Aula", href: modulo },
