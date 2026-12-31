@@ -28,6 +28,8 @@ function TikTokIcon({ style }: { style?: React.CSSProperties }) {
 import { useQuery } from "@tanstack/react-query";
 import { motion, AnimatePresence } from "framer-motion";
 import { ReservationDialog } from "@/components/ReservationDialog";
+import { Recomienda, quienRecomienda } from "@/components/Recomienda";
+import { CURSOS } from "@shared/planFamilia";
 import SalesChatbot, { abrirChat } from "@/components/SalesChatbot";
 import { MicroUXPremium } from "@/components/MicroUXPremium";
 import { useIsMobile } from "@/hooks/use-mobile";
@@ -337,7 +339,6 @@ function ConsultaSection() {
 }
 
 // Una sola pantalla: curso, nombre y correo. Los apoyos son opcionales y van plegados.
-const CURSOS = ["1° Básico","2° Básico","3° Básico","4° Básico","5° Básico","6° Básico","7° Básico","8° Básico","1° Medio","2° Medio","3° Medio","4° Medio"];
 
 function InscripcionForm() {
   const [paes] = useState(() => leerSeleccionPaes(window.location.search));
@@ -345,6 +346,8 @@ function InscripcionForm() {
   const [email, setEmail] = useState("");
   const [level, setLevel] = useState(paes?.nivel ?? "");
   const [learningProfile, setLearningProfile] = useState("");
+  const [autoriza, setAutoriza] = useState(false); // el apoyo es un dato de salud de un menor: pide permiso aparte
+  const [recomienda] = useState(quienRecomienda);
   const [revisado, setRevisado] = useState(false);
   const [st, setSt] = useState<"idle"|"loading"|"success"|"error"|"duplicate">("idle");
   const [err, setErr] = useState("");
@@ -374,6 +377,13 @@ function InscripcionForm() {
     return () => obs.disconnect();
   }, []);
 
+  // «Arma el 2027» deja elegido el curso.
+  useEffect(() => {
+    const elegir = (e: Event) => setLevel((e as CustomEvent<string>).detail);
+    window.addEventListener("bk-curso", elegir);
+    return () => window.removeEventListener("bk-curso", elegir);
+  }, []);
+
   const marcarInicio = () => {
     if (empezado.current) return;
     empezado.current = true;
@@ -382,6 +392,7 @@ function InscripcionForm() {
 
   const faltaNombre = name.trim().length < 2;
   const faltaCorreo = !/^\S+@\S+\.\S+$/.test(email.trim());
+  const faltaPermiso = learningProfile !== "" && !autoriza;
 
   const enviar = async (e: React.FormEvent) => {
     e.preventDefault();
@@ -392,12 +403,13 @@ function InscripcionForm() {
       formRef.current?.querySelector<HTMLInputElement>(faltaNombre ? "#ins-nombre" : "#ins-correo")?.focus();
       return;
     }
+    if (faltaPermiso) { formRef.current?.querySelector<HTMLInputElement>("#ins-permiso")?.focus(); return; }
     enviando.current = true;
     setSt("loading"); setErr("");
     const corte = new AbortController();
     const reloj = setTimeout(() => corte.abort(), 25_000);
     try {
-      const res = await fetch("/api/waitlist", { method: "POST", signal: corte.signal, headers: { "Content-Type": "application/json" }, body: JSON.stringify({ email: email.trim(), name: name.trim(), levelInterest: level||undefined, notes: paes?.resumen, learningProfileInterest: learningProfile||undefined, cohortYear: "2027" }) });
+      const res = await fetch("/api/waitlist", { method: "POST", signal: corte.signal, headers: { "Content-Type": "application/json" }, body: JSON.stringify({ email: email.trim(), name: name.trim(), levelInterest: level||undefined, notes: [paes?.resumen, recomienda && `Recomendada por: ${recomienda}`].filter(Boolean).join("\n") || undefined, learningProfileInterest: learningProfile||undefined, cohortYear: "2027" }) });
       const d = await res.json().catch(() => ({}));
       if (!res.ok) { setErr(d.message || "No pudimos enviar tu postulación. Intenta de nuevo."); setSt("error"); return; }
       setSt(d.alreadySubscribed ? "duplicate" : "success");
@@ -464,6 +476,11 @@ function InscripcionForm() {
           <option value="motor">Dificultades motoras</option>
           <option value="ambos">TDAH y dislexia</option>
         </select>
+        {learningProfile && <label className="ins-permiso">
+          <input id="ins-permiso" type="checkbox" checked={autoriza} onChange={(e) => setAutoriza(e.target.checked)} aria-describedby={revisado && faltaPermiso ? "ins-permiso-error" : undefined} />
+          <span>Soy su madre, padre o apoderado y autorizo a Barkley a usar este dato solo para preparar sus apoyos.</span>
+        </label>}
+        {revisado && faltaPermiso && <p id="ins-permiso-error" className="ins-error">Marca la autorización o elige «Prefiero no decir».</p>}
       </details>
 
       {st === "error" && <p role="alert" className="ins-error">{err}</p>}
@@ -472,7 +489,7 @@ function InscripcionForm() {
         {st === "loading" ? <><Loader2 size={18} className="animate-spin" aria-hidden="true" /> Enviando</> : "Quiero inscribirme"}
       </button>
       <p className="ins-nota">
-        Hoy no pagas nada. Un asesor te contactará, y el pago parte en febrero (anual) o marzo de 2027 (cuotas).
+        {recomienda && <>Vienes de parte de {recomienda}. </>}Hoy no pagas nada. Un asesor te contactará, y el pago parte en febrero (anual) o marzo de 2027 (cuotas). Usamos tus datos solo para tu postulación: <a href="/privacidad">Privacidad</a>.
       </p>
     </form>
   );
@@ -1036,6 +1053,7 @@ export default function Home() {
         </div>
       </section>
 
+      <Recomienda />
       <ConsultaSection />
       </main>}
       {ruta === "/admision" && <main>

@@ -13,6 +13,7 @@ export const LIMITES = {
   tutorIa: { ambito: "tutor_ia", max: 20, ventanaSeg: 600 }, // por usuario autenticado (serverless-safe)
   confirmacion: { ambito: "confirmacion", max: 1, ventanaSeg: 86_400 }, // por correo del interesado
   aviso: { ambito: "aviso", max: 3, ventanaSeg: 86_400 }, // por correo del interesado
+  plan: { ambito: "plan", max: 3, ventanaSeg: 86_400 }, // por correo: plan 2027 y guía
   consulta: { ambito: "consulta", max: 5, ventanaSeg: 86_400 }, // por correo; no gasta el cupo de avisos
 } satisfies Record<string, Limite>;
 

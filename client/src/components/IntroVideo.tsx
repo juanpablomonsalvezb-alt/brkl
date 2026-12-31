@@ -1,18 +1,18 @@
 import { useEffect, useRef, useState } from "react";
-import { Volume2, VolumeX, Play } from "lucide-react";
+import { VolumeX, Play } from "lucide-react";
 
 const NAVY = "#14294B";
 const GOLD = "#F6CE86";
 
 const FORMATOS = {
-  horizontal: { base: "/videos/institucional-2027", poster: "/videos/institucional-2027-poster.webp", ratio: "16 / 9" },
-  vertical: { base: "/videos/institucional-2027-vertical", poster: "/videos/institucional-2027-vertical-poster.webp", ratio: "9 / 16" },
+  horizontal: { base: "/videos/que-es-barkley", poster: "/videos/que-es-barkley-poster.webp", ratio: "16 / 9" },
+  movil: { base: "/videos/que-es-barkley-movil", poster: "/videos/que-es-barkley-movil-poster.webp", ratio: "1080 / 832" },
 };
 
 /**
- * Video institucional de 90 s. Se descarga recién cuando el módulo se acerca a la pantalla,
+ * Video de 3 minutos que explica qué es Barkley. Se descarga recién cuando el módulo se acerca a la pantalla,
  * corre sin sonido mientras está visible y se pausa al salir. En celular usa
- * el corte 9:16. Con "reducir movimiento" activo no arranca sola.
+ * un corte con los subtítulos grandes debajo. Con el sonido activo aparecen los controles. Con "reducir movimiento" activo no arranca sola.
  */
 export function IntroVideo() {
   const ref = useRef<HTMLVideoElement>(null);
@@ -23,7 +23,7 @@ export function IntroVideo() {
   const yaConSonido = useRef(false);
   const enVista = useRef(false);
   const reducirMovimiento = typeof window !== "undefined" && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-  const f = movil ? FORMATOS.vertical : FORMATOS.horizontal;
+  const f = movil ? FORMATOS.movil : FORMATOS.horizontal;
 
   useEffect(() => {
     const mq = window.matchMedia("(max-width: 767px)");
@@ -47,7 +47,7 @@ export function IntroVideo() {
     return () => { cerca.disconnect(); visible.disconnect(); };
   }, [reducirMovimiento, movil]);
 
-  const alternarSonido = () => {
+  const activarSonido = () => {
     const v = ref.current;
     if (!v) return;
     if (!yaConSonido.current) {
@@ -55,8 +55,7 @@ export function IntroVideo() {
       yaConSonido.current = true;
       v.currentTime = 0;
     }
-    v.muted = !v.muted;
-    setSilencio(v.muted);
+    v.muted = false;
     v.play().catch(() => {});
   };
 
@@ -65,27 +64,34 @@ export function IntroVideo() {
 
   const reproducir = () => { setCargado(true); ref.current?.play().catch(() => {}); };
 
+  const botonSonido = (
+    <button type="button" onClick={activarSonido}
+      style={{ ...(movil ? { width: "100%", marginTop: 14, justifyContent: "center" } : { position: "absolute" as const, right: 14, bottom: 14 }), display: "flex", alignItems: "center", gap: 8, border: "none", borderRadius: 999, padding: "12px 18px", background: movil ? GOLD : "rgba(0,11,28,.82)", color: movil ? NAVY : "#fff", fontSize: 15, fontWeight: 700, cursor: "pointer" }}>
+      <VolumeX style={{ width: 18, height: 18 }} aria-hidden="true" /> Activar sonido
+    </button>
+  );
+
   return (
-    <section id="intro-video" aria-label="Conoce Barkley en 90 segundos" style={{ background: "#1A312C", padding: movil ? "28px 16px 36px" : "56px 24px 64px" }}>
+    <section id="intro-video" aria-label="Conoce Barkley en 3 minutos" style={{ background: "#1A312C", padding: movil ? "28px 12px 36px" : "56px 24px 64px" }}>
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
           __html: JSON.stringify({
             "@context": "https://schema.org",
             "@type": "VideoObject",
-            name: "Conoce Barkley en 90 segundos: colegio online de 1.º básico a 4.º medio",
-            description: "Colegio online de preparación para Exámenes Libres MINEDUC, de 1° básico a 4° medio. Recorrido por Vórtice, Umbral, Brújula, Together, tutor, tutor de IA, ensayos, Ruta PAES y Portal Familia. Admisión 2027.",
-            thumbnailUrl: "https://www.barkleyinstituto.cl/videos/institucional-2027-poster.webp",
-            uploadDate: "2026-12-25T12:00:00-03:00",
-            duration: "PT1M31S",
-            contentUrl: "https://www.barkleyinstituto.cl/videos/institucional-2027.mp4",
+            name: "Conoce Barkley en 3 minutos: colegio online de 1.º básico a 4.º medio",
+            description: "Qué es Barkley, para quién es y cómo se estudia sin clases en vivo. Recorrido por Vórtice, Umbral, Brújula, Together, tutor y Portal Familia, y los cuatro pasos de los Exámenes Libres del MINEDUC.",
+            thumbnailUrl: "https://www.barkleyinstituto.cl/videos/que-es-barkley-poster.webp",
+            uploadDate: "2026-12-31T18:00:00-03:00",
+            duration: "PT3M12S",
+            contentUrl: "https://www.barkleyinstituto.cl/videos/que-es-barkley.mp4",
             embedUrl: "https://www.barkleyinstituto.cl/#intro-video",
           }),
         }}
       />
-      <div style={{ maxWidth: movil ? 420 : 1180, margin: "0 auto" }}>
+      <div style={{ maxWidth: movil ? 640 : 1180, margin: "0 auto" }}>
         <p style={{ margin: "0 0 16px", textAlign: "center", color: GOLD, fontSize: 13, fontWeight: 700, letterSpacing: "0.18em", textTransform: "uppercase" }}>
-          Conoce Barkley en 90 segundos
+          Conoce Barkley en 3 minutos
         </p>
         <div style={{ position: "relative", aspectRatio: f.ratio, maxHeight: movil ? "80vh" : undefined, margin: "0 auto", borderRadius: movil ? 18 : 24, overflow: "hidden", boxShadow: "0 30px 80px rgba(0,0,0,.45)", background: NAVY }}>
           <video
@@ -94,6 +100,8 @@ export function IntroVideo() {
             poster={f.poster}
             muted
             loop
+            controls={!silencio}
+            onVolumeChange={(e) => setSilencio(e.currentTarget.muted)}
             playsInline
             preload="none"
             onLoadedData={(e) => { if (enVista.current && !reducirMovimiento) e.currentTarget.play().catch(() => {}); }}
@@ -110,12 +118,10 @@ export function IntroVideo() {
               <Play style={{ width: 34, height: 34, marginLeft: 4 }} fill={NAVY} />
             </button>
           )}
-          <button type="button" onClick={alternarSonido} aria-label={silencio ? "Activar sonido" : "Silenciar"}
-            style={{ position: "absolute", right: 14, bottom: 14, display: "flex", alignItems: "center", gap: 8, border: "none", borderRadius: 999, padding: "10px 16px", background: "rgba(0,11,28,.72)", color: "#fff", fontSize: 14, fontWeight: 700, cursor: "pointer", backdropFilter: "blur(6px)" }}>
-            {silencio ? <VolumeX style={{ width: 18, height: 18 }} /> : <Volume2 style={{ width: 18, height: 18 }} />}
-            {silencio ? "Activar sonido" : "Silenciar"}
-          </button>
+          {!movil && silencio && botonSonido}
         </div>
+        {/* En celular va debajo: encima taparía los subtítulos. */}
+        {movil && silencio && botonSonido}
       </div>
     </section>
   );

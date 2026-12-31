@@ -258,7 +258,7 @@ function Explorador() {
             <p style={{ fontFamily: FONT_DISPLAY, fontSize: "clamp(19px,2.4vw,23px)", lineHeight: 1.5, color: "#fff", margin: 0 }}>{nivel.barkley}</p>
           </div>
         </div>
-        <div style={{ marginTop: 26 }}><MicroCta href="/#consultas">Preguntar por el temario de mi curso</MicroCta></div>
+        <div style={{ marginTop: 26 }}><MicroCta href="/familias#consultas">Preguntar por el temario de mi curso</MicroCta></div>
       </Reveal>
     </Seccion>
   );
@@ -338,7 +338,7 @@ function CierreCta() {
           </p>
           <div style={{ display: "flex", justifyContent: "center", gap: 14, flexWrap: "wrap" }}>
             <MicroCta href="/admision#inscripcion" tono="oscuro">Inscribirme</MicroCta>
-            <a href="/#consultas" style={{ fontFamily: FONT_UI, fontWeight: 700, fontSize: 15, color: "#fff", textDecoration: "underline", textUnderlineOffset: 4, display: "inline-flex", alignItems: "center", minHeight: 46 }}>Tengo una consulta</a>
+            <a href="/familias#consultas" style={{ fontFamily: FONT_UI, fontWeight: 700, fontSize: 15, color: "#fff", textDecoration: "underline", textUnderlineOffset: 4, display: "inline-flex", alignItems: "center", minHeight: 46 }}>Tengo una consulta</a>
           </div>
         </Reveal>
       </div>

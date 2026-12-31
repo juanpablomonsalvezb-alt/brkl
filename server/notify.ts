@@ -1,6 +1,7 @@
 // Aviso por correo cuando alguien completa un formulario del sitio (inscripción o reserva).
 // No bloquea la respuesta al usuario: se dispara y se ignoran errores de envío.
-import { matriculaGratisVigente } from "../shared/precios";
+import { PRECIOS, matriculaGratisVigente } from "../shared/precios";
+import { PREOCUPACIONES, etapaDe, horasTexto, nombreCurso, semanaDe, type Plan } from "../shared/planFamilia";
 
 const esc = (v: string) => v.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 
@@ -94,6 +95,34 @@ export async function sendConfirmationEmail(to: string, name: string) {
   } catch (err) {
     console.error("No se pudo enviar la confirmación al usuario:", err);
   }
+}
+
+// Plan 2027 que la familia armó en la portada, con la guía. Solo si lo pidió y aceptó recibirlo.
+export async function sendPlanEmail(p: Plan): Promise<boolean> {
+  const apiKey = process.env.RESEND_API_KEY?.trim();
+  if (!apiKey) return false;
+  const etapa = etapaDe(p.curso), S = "https://www.barkleyinstituto.cl";
+  const titulo = p.apodo ? `El 2027 de ${esc(p.apodo)}` : "El plan 2027 de tu hijo";
+  const boton = (href: string, texto: string) => `<p style="margin:24px 0"><a href="${href}" style="display:inline-block;background:#0369A1;color:#fff;text-decoration:none;font-weight:bold;padding:15px 26px;border-radius:12px">${texto}</a></p>`;
+  const html = `<div style="font-family:sans-serif;max-width:600px;margin:0 auto;color:#324966;line-height:1.6;font-size:16px">
+    <h1 style="color:#0A192F;font-family:Georgia,serif;font-weight:normal;font-size:32px">${titulo}</h1>
+    <p>${nombreCurso(p.curso)}, desde las ${p.hora}:00. Estudia ${horasTexto(etapa.horas)} horas al día.</p>
+    <table style="width:100%;border-collapse:collapse">${semanaDe(p.curso).map((d) => `<tr><td style="padding:10px 0;border-bottom:1px solid #CFDCEB;font-weight:bold;color:#0A192F">${d.dia}</td><td style="padding:10px 0;border-bottom:1px solid #CFDCEB">${d.ramos.join(" y ")}</td></tr>`).join("")}</table>
+    <p>Es un ejemplo: no hay horario fijo ni clases en vivo.</p>
+    <h2 style="color:#0A192F;font-size:19px">${PREOCUPACIONES[p.preocupacion].texto}</h2><p>${PREOCUPACIONES[p.preocupacion].respuesta}</p>
+    <h2 style="color:#0A192F;font-size:19px">Valor</h2><p>${PRECIOS.escolar} al mes en ${PRECIOS.escolarPagos}, o ${PRECIOS.escolarAnual} en un solo pago.</p>
+    ${boton(`${S}/guia-examenes-libres`, "Abrir la guía de Exámenes Libres 2027")}
+    <p>También puedes <a href="${S}/#clase-de-prueba" style="color:#0369A1">probar una clase</a> o <a href="${S}/admision#inscripcion" style="color:#0369A1">postular a Admisión 2027</a>.</p>
+    <p style="font-size:14px">Te escribimos porque pediste este plan en nuestro sitio. Es un solo correo. <a href="${S}/privacidad" style="color:#0369A1">Privacidad</a></p></div>`;
+  try {
+    const res = await fetch("https://api.resend.com/emails", {
+      method: "POST", signal: AbortSignal.timeout(8000),
+      headers: { Authorization: `Bearer ${apiKey}`, "Content-Type": "application/json" },
+      body: JSON.stringify({ from: "Barkley Online <notificaciones@barkleyinstituto.cl>", to: [p.email], subject: p.apodo ? `El 2027 de ${p.apodo}` : "El plan 2027 de tu hijo", html }),
+    });
+    if (!res.ok) console.error("Resend rechazó el plan:", res.status);
+    return res.ok;
+  } catch (err) { console.error("No se pudo enviar el plan:", err); return false; }
 }
 
 // Transporte real de las notificaciones de aprendizaje (server/notificaciones.ts).

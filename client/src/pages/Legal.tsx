@@ -42,7 +42,7 @@ function Ul({ children }: { children: React.ReactNode }) {
 
 export function PrivacyPolicy() {
   return (
-    <LegalPage title="Política de privacidad" description="Cómo Barkley Online recopila, usa y protege los datos personales de estudiantes y apoderados." updated="julio 2026">
+    <LegalPage title="Política de privacidad" description="Cómo Barkley Online recopila, usa y protege los datos personales de estudiantes y apoderados." updated="diciembre 2026">
       <P>
         Barkley Online ("Barkley", "nosotros") recopila y trata los datos personales de estudiantes y apoderados
         exclusivamente para operar el servicio educativo: crear la cuenta del estudiante, hacer seguimiento de su
@@ -51,6 +51,8 @@ export function PrivacyPolicy() {
       <H2>Qué datos recopilamos</H2>
       <Ul>
         <li>Datos de identificación del estudiante y del apoderado (nombre, RUT, correo, teléfono).</li>
+        <li>Apoyos que necesita el estudiante (por ejemplo TDAH, dislexia o TEA), solo si su madre, padre o apoderado los informa y autoriza su uso. Es opcional y sirve únicamente para preparar esos apoyos.</li>
+        <li>Correo y respuestas de «Arma el 2027 de tu hijo», si pides recibir el plan. No los guardamos en nuestra base: se usan para enviarte ese correo y avisar al equipo.</li>
         <li>Datos académicos: avance por lección, notas, entregas, mensajes con tutor y asesor.</li>
         <li>Datos de uso de la plataforma (días activos, tiempo por lección) para medir el progreso.</li>
         <li>Datos de pago, procesados por nuestro proveedor de pagos — Barkley no almacena números de tarjeta.</li>
@@ -59,7 +61,13 @@ export function PrivacyPolicy() {
       <P>
         La información académica del estudiante solo es visible para el propio estudiante, su apoderado vinculado,
         su tutor y su asesor asignado. El acceso está segmentado por rol y protegido a nivel de base de datos.
-        No vendemos ni compartimos datos con terceros para fines publicitarios.
+        No vendemos ni compartimos datos con terceros para fines publicitarios. Usamos proveedores para alojar el
+        sitio, enviar correos y procesar pagos; reciben solo lo necesario para esa tarea.
+      </P>
+      <H2>Cookies y medición</H2>
+      <P>
+        No usamos cookies publicitarias. Contamos las visitas de forma anónima, con un identificador que se borra al
+        cerrar la pestaña, sin guardar tu nombre ni tu dirección IP.
       </P>
       <H2>Tus derechos</H2>
       <P>

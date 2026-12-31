@@ -79,7 +79,8 @@ import {
   listEvidenceVersions,
   listStudentEvidences,
 } from "./portafolio";
-import { notifyByEmail, sendConfirmationEmail, sendLearningEmail } from "./notify";
+import { notifyByEmail, sendConfirmationEmail, sendLearningEmail, sendPlanEmail } from "./notify";
+import { PREOCUPACIONES, planSchema } from "@shared/planFamilia";
 import { LIMITES, limitarPorIp, permitido } from "./limiteEnvios";
 import { activarMapa, cargarPreguntas, estadoContenido } from "./contenido";
 import { TIPO_ARCHIVO_PREGUNTAS } from "@shared/contenido";
@@ -471,6 +472,21 @@ export async function registerRoutes(
     });
     if (!enviada) return res.status(502).json({ message: "No pudimos enviar tu consulta. Escríbenos a admisiones@barkleyinstituto.cl" });
     res.status(201).json({ message: "Consulta recibida" });
+  });
+
+  // «Arma el 2027 de tu hijo»: manda a la familia su plan y la guía. No se guarda nada en la base.
+  app.post("/api/plan", limiteFormulario, async (req, res) => {
+    const parsed = planSchema.safeParse(req.body);
+    if (!parsed.success) return res.status(400).json({ message: "Revisa tu correo y marca la casilla para poder escribirte." });
+    if (!(await permitido(dbClient, LIMITES.plan, parsed.data.email))) {
+      return res.status(429).json({ message: "Ya te enviamos varios planes hoy. Revisa también tu correo no deseado." });
+    }
+    if (!(await sendPlanEmail(parsed.data))) return res.status(502).json({ message: "No pudimos enviarlo. Intenta de nuevo en unos minutos." });
+    // El apodo del niño no se comparte con el equipo: no hace falta para nada.
+    await notifyByEmail("Una familia armó su plan 2027 (no es una inscripción)", {
+      Correo: parsed.data.email, Curso: parsed.data.curso, "Lo que le preocupa": PREOCUPACIONES[parsed.data.preocupacion].texto,
+    });
+    res.status(201).json({ message: "Plan enviado" });
   });
 
   // Together — presencia anónima para la sala de estudio en silencio (body
@@ -3714,6 +3730,13 @@ h1{font-size:2rem;line-height:1.2}a{color:#173a83}
           }))
         });
       }
+
+      // Sin nombre y un correo válido no hay a quién responder: no se guarda una reserva vacía.
+      const d = result.data;
+      const contacto = z.object({ nombre: z.string().trim().min(2), correo: z.string().trim().email() }).safeParse({
+        nombre: d.fullName || d.guardianFullName || d.studentFullName, correo: d.email || d.guardianEmail || d.studentEmail,
+      });
+      if (!contacto.success) return res.status(400).json({ message: "Falta tu nombre o un correo válido" });
 
       // Create reservation
       const reservation = await storage.createReservation(result.data);

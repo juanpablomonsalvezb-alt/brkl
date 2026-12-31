@@ -165,7 +165,7 @@ function MatrizMiedos() {
             </motion.div>
           </AnimatePresence>
         </div>
-        <div style={{ marginTop: 26 }}><MicroCta href="/#consultas">Contarnos mi caso</MicroCta></div>
+        <div style={{ marginTop: 26 }}><MicroCta href="/familias#consultas">Contarnos mi caso</MicroCta></div>
       </Reveal>
     </Seccion>
   );
@@ -286,7 +286,7 @@ function Cierre() {
           <p style={{ fontFamily: FONT_UI, fontSize: 17, color: "#cfe0f5", margin: "0 0 30px", lineHeight: 1.6 }}>Inscribe a tu hijo hoy o escríbenos si prefieres conversar primero.</p>
           <div style={{ display: "flex", justifyContent: "center", gap: 14, flexWrap: "wrap" }}>
             <MicroCta href="/admision#inscripcion" tono="oscuro">Inscribirme</MicroCta>
-            <a href="/#consultas" style={{ fontFamily: FONT_UI, fontWeight: 700, fontSize: 15, color: "#fff", textDecoration: "underline", textUnderlineOffset: 4, display: "inline-flex", alignItems: "center", minHeight: 46 }}>Tengo una consulta</a>
+            <a href="/familias#consultas" style={{ fontFamily: FONT_UI, fontWeight: 700, fontSize: 15, color: "#fff", textDecoration: "underline", textUnderlineOffset: 4, display: "inline-flex", alignItems: "center", minHeight: 46 }}>Tengo una consulta</a>
           </div>
         </Reveal>
       </div>
