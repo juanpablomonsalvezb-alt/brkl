@@ -5,6 +5,7 @@
 import type { Client } from "@libsql/client";
 import { oaIdDesdeCodigo } from "../shared/mapaConocimiento";
 import { K6_FAMILIAS } from "../shared/politica";
+import { mezclarAlternativas } from "../shared/pruebaModulo";
 import {
   calcularAgendaRetencion,
   diaChileDesdeSegundos,
@@ -214,7 +215,7 @@ export async function cargarAgendaRetencion(
             preguntaVersionId: elegida.questionVersionId,
             preguntaId: elegida.questionVersionId.replace(/^qv-prac-/, ""),
             enunciado: elegida.stem,
-            opciones: parseOpciones(elegida.optionsJson),
+            opciones: mezclarAlternativas(parseOpciones(elegida.optionsJson), elegida.questionVersionId),
           }
         : null,
     });

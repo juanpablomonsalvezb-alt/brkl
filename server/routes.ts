@@ -566,7 +566,7 @@ export async function registerRoutes(
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>${titulo} · Barkley Instituto</title>
+<title>${titulo} · Barkley, Colegio Online</title>
 <style>
 body{margin:0;background:#f5f4ef;color:#14283e;font:1rem/1.6 system-ui,sans-serif}
 main{max-width:34rem;margin:12vh auto;padding:2rem}
@@ -3411,11 +3411,11 @@ h1{font-size:2rem;line-height:1.2}a{color:#173a83}
       }
       let correctCount = 0;
       for (const question of questions) {
-        const userAnswer = answers.find((a: { questionId: number }) => a.questionId === question.id);
+        const userAnswer = answers.find((a: { questionId: number } | null) => a?.questionId === question.id);
         if (userAnswer && userAnswer.answer === question.correctAnswer) correctCount++;
       }
 
-      const score = Math.round((correctCount / questions.length) * 100);
+      const score = Math.floor((correctCount * 100) / questions.length); // sin redondeo: 59,5 % no es 60 %
       const passed = score >= (evaluation.passingScore ?? 60);
 
       const ventana = ventanaIntentoDiario(ahora);
@@ -3806,7 +3806,7 @@ h1{font-size:2rem;line-height:1.2}a{color:#173a83}
   // ========== PLAN CONFIGURATIONS API ==========
   
   // Get all plan configurations (Public - for displaying on landing page)
-  app.get("/api/plans", async (req, res) => {
+  app.get("/api/plans", isAdmin, async (req, res) => {
     try {
       const plans = await storage.getAllPlanConfigurations();
       res.json(plans);
@@ -3817,7 +3817,7 @@ h1{font-size:2rem;line-height:1.2}a{color:#173a83}
   });
 
   // Get plan by key (Public)
-  app.get("/api/plans/key/:planKey", async (req, res) => {
+  app.get("/api/plans/key/:planKey", isAdmin, async (req: any, res) => {
     try {
       const plan = await storage.getPlanConfigurationByKey(req.params.planKey);
       if (!plan) {
@@ -3880,7 +3880,7 @@ h1{font-size:2rem;line-height:1.2}a{color:#173a83}
   // ========== SITE CONFIGURATION API ==========
   
   // Get all site configurations (Public)
-  app.get("/api/site-config", async (req, res) => {
+  app.get("/api/site-config", isAdmin, async (req, res) => {
     try {
       const configs = await storage.getAllSiteConfigurations();
       res.json(configs);
@@ -3891,7 +3891,7 @@ h1{font-size:2rem;line-height:1.2}a{color:#173a83}
   });
 
   // Get site configuration by key (Public)
-  app.get("/api/site-config/:key", async (req, res) => {
+  app.get("/api/site-config/:key", isAdmin, async (req: any, res) => {
     try {
       const config = await storage.getSiteConfigurationByKey(req.params.key);
       if (!config) {
@@ -3929,7 +3929,7 @@ h1{font-size:2rem;line-height:1.2}a{color:#173a83}
   // ========== ADULT CYCLE CONFIGURATIONS API ==========
   
   // Get all adult cycles (Public)
-  app.get("/api/adult-cycles", async (req, res) => {
+  app.get("/api/adult-cycles", isAdmin, async (req, res) => {
     try {
       const cycles = await storage.getAllAdultCycleConfigurations();
       res.json(cycles);
@@ -3940,7 +3940,7 @@ h1{font-size:2rem;line-height:1.2}a{color:#173a83}
   });
 
   // Get adult cycle by key (Public)
-  app.get("/api/adult-cycles/key/:cycleKey", async (req, res) => {
+  app.get("/api/adult-cycles/key/:cycleKey", isAdmin, async (req: any, res) => {
     try {
       const cycle = await storage.getAdultCycleConfigurationByKey(req.params.cycleKey);
       if (!cycle) {
@@ -4192,7 +4192,7 @@ h1{font-size:2rem;line-height:1.2}a{color:#173a83}
   // ============================================
 
   // GET: Get all level-based plans
-  app.get("/api/level-plans", async (req, res) => {
+  app.get("/api/level-plans", isAdmin, async (req, res) => {
     try {
       const plans = await storage.getAllLevelPlanConfigurations();
       res.json(plans);
@@ -4203,7 +4203,7 @@ h1{font-size:2rem;line-height:1.2}a{color:#173a83}
   });
 
   // GET: Get level plan by ID
-  app.get("/api/level-plans/:id", async (req, res) => {
+  app.get("/api/level-plans/:id", isAdmin, async (req: any, res) => {
     try {
       const plan = await storage.getLevelPlanConfigurationById(req.params.id);
       if (!plan) {
@@ -4217,7 +4217,7 @@ h1{font-size:2rem;line-height:1.2}a{color:#173a83}
   });
 
   // GET: Get level plan by key
-  app.get("/api/level-plans/key/:levelGroupKey", async (req, res) => {
+  app.get("/api/level-plans/key/:levelGroupKey", isAdmin, async (req: any, res) => {
     try {
       const plan = await storage.getLevelPlanConfigurationByKey(req.params.levelGroupKey);
       if (!plan) {

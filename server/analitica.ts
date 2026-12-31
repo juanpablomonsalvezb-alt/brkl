@@ -87,7 +87,7 @@ export type AnaliticaResumen =
       }[];
     };
 
-const pct = (n: number, d: number) => (d > 0 ? Math.round((n / d) * 100) : null);
+const pct = (n: number, d: number) => (d > 0 ? Math.floor((n * 100) / d) : null);
 
 // Solo cuenta a estudiantes con matrícula activa hoy; las tasas cubren lo que quede dentro
 // de la retención.

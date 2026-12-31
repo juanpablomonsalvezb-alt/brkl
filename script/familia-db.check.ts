@@ -34,8 +34,8 @@ await db.insert(weeklyResources).values([
   { id: "r2", learningObjectiveId: "oa1", resourceType: "audio", title: "Pódcast", sortOrder: 1 },
 ]);
 await db.insert(moduleEvaluations).values([
-  { id: "e1", learningObjectiveId: "oa1", evaluationNumber: 1, title: "Mini evaluación 1", releaseWeek: 1 },
-  { id: "e2", learningObjectiveId: "oa1", evaluationNumber: 2, title: "Cierre", releaseWeek: 1 },
+  { id: "e1", learningObjectiveId: "oa1", evaluationNumber: 1, title: "Mini evaluación 1", releaseWeek: 1, questionsJson: "[]" },
+  { id: "e2", learningObjectiveId: "oa1", evaluationNumber: 2, title: "Cierre", releaseWeek: 1, questionsJson: "[]" },
 ]);
 
 // 15 de junio 2026, mediodía en Chile.

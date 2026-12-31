@@ -1,7 +1,7 @@
 // Brújula™, panel: ritmo, métricas y mensajes (lógica pura, sin base de datos).
 // Ejecutar: npm run check:vortice
 import assert from "node:assert/strict";
-import { calcularPanel, type FechasDeModulo } from "../shared/brujulaPanel";
+import { calcularPanel, resumenBrujulaParaApoderado, type FechasDeModulo } from "../shared/brujulaPanel";
 import type { OverviewSubjectInput } from "../shared/vortice";
 
 const dia = (n: number) => new Date(Date.UTC(2026, 2, 1) + n * 86_400_000); // día 0 = 1-mar-2026
@@ -47,7 +47,7 @@ caso("P3 adelantado: cerró el módulo en curso", () => {
 caso("P4 métricas: porcentaje, faltan y módulo actual", () => {
   const p = panel([mat], ["a1", "a2", "b1", "b2", "c1"], ["e1", "e2"]);
   const m = p.metricas[0];
-  assert.equal(m.total, 9); assert.equal(m.completados, 7); assert.equal(m.faltan, 2); assert.equal(m.percent, 78);
+  assert.equal(m.total, 9); assert.equal(m.completados, 7); assert.equal(m.faltan, 2); assert.equal(m.percent, 77); // 7 de 9, truncado
   assert.deepEqual(m.moduloActual, { code: "OA m3", title: "Módulo m3", diasParaTerminar: 11, faltan: 2 });
 });
 caso("P5 próxima evaluación: la más cercana, con días; aviso si faltan ≤ 7", () => {
@@ -71,6 +71,13 @@ caso("P8 sin contenido: mensaje claro y sin porcentajes inventados", () => {
   const p = panel([asig("Len", [oa("l1", 1, [])])], []);
   assert.equal(p.avanceTotal, null); assert.equal(p.metricas[0].percent, null); assert.equal(p.metricas[0].ritmo, "sin_datos");
   assert.ok(p.mensajes.some((m) => m.id === "sin-contenido"));
+});
+caso("P8b solo Aula Universal: suma sus lecciones y no dice que falta contenido", () => {
+  const p = panel([{ ...asig("Cie", [oa("k1", 1, [])]), aulaProgreso: { logradas: 3, total: 8 } }], []);
+  assert.deepEqual([p.avanceTotal, p.faltanTotal, p.metricas[0].ritmo], [37, 5, "a_su_ritmo"]);
+  assert.ok(!p.mensajes.some((m) => m.id === "sin-contenido" || m.id === "al-dia"));
+  const r = resumenBrujulaParaApoderado(p, { intensidad: "normal", bloquesPlanificados: 0, bloquesCompletados: 0 });
+  assert.equal(r.etiquetaEstado, "A su ritmo");
 });
 caso("P9 varias asignaturas: orden por gravedad y tope de mensajes", () => {
   const otras = ["A", "B", "C", "D"].map((a) => asig(a, [oa(a + "1", 1, [a + "r"]), oa(a + "2", 2, [a + "s"])]));

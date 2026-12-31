@@ -151,6 +151,7 @@ assert.ok(!/reprob/i.test(JSON.stringify(recsBase)), "Recomendaciones nunca debe
 
 const dir = fs.mkdtempSync(path.join(os.tmpdir(), "vortice-planificador-"));
 process.env.TEST_DATABASE_URL = `file:${path.join(dir, "planificador.db")}`;
+process.env.VORTICE_EVALUACION_RUTAS = "1"; // con E2 encendida, la evaluación de cierre cuenta en el plan
 
 const { sql } = await import("drizzle-orm");
 const { generateSQLiteDrizzleJson, generateSQLiteMigration } = await import("drizzle-kit/api");

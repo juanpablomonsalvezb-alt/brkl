@@ -122,7 +122,7 @@ export interface EntradaNotificaciones {
   diasSinActividad?: number | null;
   // Resumen cualitativo de Brújula parte 2 para el correo del apoderado (sin notas ni porcentajes de E2).
   brujulaApoderado?: {
-    estadoGeneral: "al_dia" | "por_recuperar" | "adelantado" | "sin_datos";
+    estadoGeneral: import("./brujulaPanel").EstadoRitmoApoderado;
     bloquesPlanificados: number;
     bloquesCompletados: number;
     orientacion?: string;

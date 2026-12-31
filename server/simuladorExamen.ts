@@ -81,7 +81,7 @@ export async function listarEnsayosDisponibles(
       0,
     );
 
-    const porcentajePreparacion = Math.round((oasDominados / totalOas) * 100);
+    const porcentajePreparacion = Math.floor((oasDominados * 100) / totalOas);
     out.push({
       dominioId: dom.dominioId,
       nombre: dom.nombre,
@@ -285,7 +285,7 @@ export async function corregirSimuladorExamen(
   }
 
   const total = detallePreguntas.length;
-  const porcentaje = total > 0 ? Math.round((totalCorrectas / total) * 100) : 0;
+  const porcentaje = total > 0 ? Math.floor((totalCorrectas * 100) / total) : 0;
 
   // Fix-It Playlist: ordenar por menor tasa de acierto primero, incluyendo solo OAs con fallos.
   const rutaRescate: ItemRutaRescateDTO[] = Array.from(statsPorOa.values())

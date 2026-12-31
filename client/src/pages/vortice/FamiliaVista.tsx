@@ -34,6 +34,7 @@ async function getJson<T>(url: string): Promise<T | null> {
 const RITMO_CLASE: Record<EstadoRitmoApoderado, string> = {
   al_dia: "ok",
   adelantado: "ok",
+  a_su_ritmo: "ok",
   por_recuperar: "atraso",
   sin_datos: "nada",
 };

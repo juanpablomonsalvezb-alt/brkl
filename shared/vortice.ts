@@ -196,7 +196,7 @@ export function summarizeSubject(
     ...(input.aulaProgreso ? { aulaProgreso: input.aulaProgreso } : {}),
     totalItems: totalEfectivo,
     completedItems: doneEfectivo,
-    percent: totalEfectivo ? Math.round((doneEfectivo / totalEfectivo) * 100) : null,
+    percent: totalEfectivo ? Math.floor((doneEfectivo * 100) / totalEfectivo) : null,
     waitingForRelease: !next && lockedPending > 0,
     currentObjective: current,
     next,
@@ -235,7 +235,7 @@ export function buildOverview(
     totals: {
       totalItems,
       completedItems,
-      percent: totalItems ? Math.round((completedItems / totalItems) * 100) : null,
+      percent: totalItems ? Math.floor((completedItems * 100) / totalItems) : null,
     },
   };
 }

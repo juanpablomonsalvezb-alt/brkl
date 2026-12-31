@@ -1,5 +1,11 @@
 # Memoria técnica viva de Vórtice
 
+- 2026-12-31, auditoría completa (servidor, evaluación, 410 lecciones, 2.622 preguntas, enlaces y 332 pantallas de los 12 cursos). Corregido:
+  - Las 4.620 evaluaciones heredadas no tienen preguntas. Ya no cuentan en el avance, el siguiente paso, el calendario ni los correos (`rendible`, en `server/vortice.ts`). Con `VORTICE_EVALUACION_RUTAS=1` vuelven a contar.
+  - Brújula suma las lecciones del Aula y usa el ritmo `a_su_ritmo` cuando no hay módulos con fecha.
+  - Porcentajes truncados en todas las pantallas. Alternativas mezcladas también en ensayos, repasos y autonomía (en el banco, la correcta es la A en el 59 %).
+  - Cabeceras de seguridad, 404 JSON en `/api` y errores internos sin detalle (`server/respuestasBase.ts`). Configuración de planes antigua solo para administración.
+  - Pendiente: tres videos privados en YouTube (Ciencias 8.º, OA 14); asignaturas sin lecciones (febrero de 2027); evaluación E2 apagada en producción.
 - 2026-12-25: empezó la carga de contenido por tramos, de 4.º medio hacia abajo, una asignatura por PR. Orden: validar, CI en verde, fusionar, respaldar la base y cargar con `script/cargar-contenido.ts`. Estado en [Carga de contenidos](CARGA_CONTENIDOS.md). Quedan fuera los videos, podcasts e infografías.
 - 2026-12-11: paquete MINEDUC de Vórtice por módulo y contenido, con 2 videos horizontales, 1 podcast y 2 infografías. Procedimiento y reanudación en [Fábrica Multimedia](piloto/flujo-multimedia.txt).
 **Actualizar al cerrar cada tarea importante. Es la única fuente del estado actual.** (El `HANDOFF.md` del 2026-11-21 es histórico.) Última actualización: 2026-11-30.

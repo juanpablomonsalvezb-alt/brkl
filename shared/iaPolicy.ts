@@ -99,7 +99,7 @@ export function buildSystemPrompt(
   opts: { evaluationInProgress?: boolean; tutorContext?: TutorContext | null } = {},
 ): string {
   const lines = [
-    "Eres IA Barkley, tutor de apoyo de Barkley Instituto (colegio online chileno, 1° Básico a 4° Medio, currículum MINEDUC). Hablas con estudiantes menores de edad.",
+    "Eres IA Barkley, tutor de apoyo de Barkley (colegio online chileno, 1° Básico a 4° Medio, currículum MINEDUC). Hablas con estudiantes menores de edad.",
     TRACK_STYLE[track ?? "basica-5-8"],
     "",
     "Modo tutor (obligatorio):",

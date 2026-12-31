@@ -384,12 +384,18 @@ export async function toggleBrujulaBlock(
 export async function getBrujulaPanel(db: Db, userId: string, now: Date): Promise<PanelBrujula> {
   const { level, input, completed, passed } = await loadVorticeInput(db, userId, now);
   const cfg = await resolveCalendarConfig(db, level?.id, now);
+  // Las fechas dependen solo del módulo: se calculan una vez, no por cada objetivo.
+  const calcular = (m: number) => ({
+    inicio: getModuleStartDate(m, cfg), fin: getModuleEndDate(m, cfg),
+    evaluaciones: { 1: getEvaluation1ReleaseDate(m, cfg), 2: getEvaluation2ReleaseDate(m, cfg), 3: getEvaluation3ReleaseDate(m, cfg), 4: getEvaluation4ReleaseDate(m, cfg) },
+  });
+  const porModulo = new Map<number, ReturnType<typeof calcular>>();
+  const fechas = (_levelSubjectId: string, m: number) => {
+    if (!porModulo.has(m)) porModulo.set(m, calcular(m));
+    return porModulo.get(m)!;
+  };
   return calcularPanel({
-    subjects: input, completed, passed, now,
-    fechas: (_levelSubjectId, m) => ({
-      inicio: getModuleStartDate(m, cfg), fin: getModuleEndDate(m, cfg),
-      evaluaciones: { 1: getEvaluation1ReleaseDate(m, cfg), 2: getEvaluation2ReleaseDate(m, cfg), 3: getEvaluation3ReleaseDate(m, cfg), 4: getEvaluation4ReleaseDate(m, cfg) },
-    }),
+    subjects: input, completed, passed, now, fechas,
     ymdIn: (d) => ymdIn(CHILE_TZ, d),
     midnightIn: (ymd) => midnightIn(CHILE_TZ, ymd),
   });

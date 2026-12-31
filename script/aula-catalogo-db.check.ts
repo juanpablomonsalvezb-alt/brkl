@@ -168,8 +168,13 @@ try {
   assert.equal(matSub?.deliveryMode, "aula_universal");
   assert.equal(lenSub?.deliveryMode, "legacy");
   assert.deepEqual(matSub?.aulaProgreso, { logradas: 2, total: 5 });
-  // 2 lecciones logradas / (5 lecciones Aula + 1 evaluación de cierre) = 33 %
-  assert.equal(matSub?.percent, 33);
+  // La evaluación de cierre no se puede rendir con sus rutas apagadas: no hunde el avance ni es el siguiente paso.
+  assert.equal(matSub?.percent, 40); // 2 de 5 lecciones
+  assert.notEqual(overview.nextStep?.kind, "evaluation");
+  process.env.VORTICE_EVALUACION_RUTAS = "1";
+  const conE2 = (await loadVorticeOverview(db, "est-ola3", ahora)).subjects.find((s) => s.levelSubjectId === "5b-matematica");
+  delete process.env.VORTICE_EVALUACION_RUTAS;
+  assert.equal(conE2?.percent, 33); // 2 de 5 lecciones + 1 evaluación de cierre
 
   // Atención / Tutoría: estudiante desaparece de «inactivos» gracias a la actividad del nuevo circuito.
   const ultAct = await ultimaActividad(db, "est-ola3");

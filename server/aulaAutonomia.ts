@@ -3,6 +3,7 @@ import { createHash } from "node:crypto";
 import type { Client } from "@libsql/client";
 import { envioAutonomiaSchema, MINIMO_AUTONOMIA, TOTAL_AUTONOMIA, type EstadoAutonomia } from "@shared/aulaAutonomia";
 import type { AlternativaItem } from "@shared/aulaUniversal";
+import { mezclarAlternativas } from "@shared/pruebaModulo";
 import type { PerfilEstudiante } from "@shared/perfiles";
 import { PRERREQUISITOS_PILOTO_MAT5_U3 } from "@shared/mapaConocimiento";
 import { obtenerLeccionPrivadaPorOa, obtenerLeccionesPilotoPublicas } from "./aulaUniversalCatalogo";
@@ -168,7 +169,7 @@ export async function cargarAutonomia(client: Client, contexto: Contexto): Promi
   const { userId, oaId, perfil } = contexto;
   const unidadCtx = await resolverContextoAutonomia(client, oaId);
   if (!unidadCtx) return { ok: false, status: 404, reason: "Tema no encontrado" };
-  const preguntas = unidadCtx.preguntas.map(({ id, enunciado, alternativas }) => ({ id, enunciado, alternativas }));
+  const preguntas = unidadCtx.preguntas.map(({ id, enunciado, alternativas }) => ({ id, enunciado, alternativas: mezclarAlternativas(alternativas, id) }));
 
   // Una aprobación previa sigue disponible aunque se entregue después otro intento.
   const [tema, unidad] = await client.batch([

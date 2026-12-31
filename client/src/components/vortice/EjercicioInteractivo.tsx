@@ -16,7 +16,7 @@ export default function EjercicioInteractivo({ ejercicio, valor, onChange, disab
     const elegida = typeof valor === "string" ? valor : "";
     return (
       <div role="radiogroup" aria-label="Alternativas" className="space-y-2">
-        {(ejercicio.alternativas ?? []).map((alt) => {
+        {(ejercicio.alternativas ?? []).map((alt, i) => {
           const marcada = elegida === alt.id;
           return (
             <button
@@ -32,7 +32,7 @@ export default function EjercicioInteractivo({ ejercicio, valor, onChange, disab
                   : "border-(--vx-line) bg-(--vx-card) text-(--vx-ink) hover:border-(--vx-primary)"
               }`}
             >
-              <span className="font-mono text-xs font-semibold text-(--vx-primary) mt-0.5">{alt.id}.</span>
+              <span className="font-mono text-xs font-semibold text-(--vx-primary) mt-0.5">{String.fromCharCode(65 + i)}.</span>
               <span>{alt.texto}</span>
             </button>
           );

@@ -178,7 +178,7 @@ export function VorticeShell({
       )}
       <aside className="vx-side" aria-label="Menú principal">
         <Link className="vx-brand" href={hrefMarca}>
-          BARKLEY<span>{esEstudiante ? "INSTITUTO" : "FAMILIA"}</span>
+          BARKLEY<span>{esEstudiante ? "COLEGIO ONLINE" : "FAMILIA"}</span>
         </Link>
         <nav className="vx-nav" aria-label="Secciones">
           {items.map((item) => (

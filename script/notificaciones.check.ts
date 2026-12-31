@@ -272,8 +272,8 @@ await db.insert(weeklyResources).values([
   { id: "r2", learningObjectiveId: "oa2", resourceType: "video", title: "Video OA2", sortOrder: 0 },
 ]);
 await db.insert(moduleEvaluations).values([
-  { id: "e1", learningObjectiveId: "oa1", evaluationNumber: 1, title: "Mini evaluación 1", releaseWeek: 1 },
-  { id: "e2", learningObjectiveId: "oa1", evaluationNumber: 2, title: "Cierre de módulo", releaseWeek: 1 },
+  { id: "e1", learningObjectiveId: "oa1", evaluationNumber: 1, title: "Mini evaluación 1", releaseWeek: 1, questionsJson: "[]" },
+  { id: "e2", learningObjectiveId: "oa1", evaluationNumber: 2, title: "Cierre de módulo", releaseWeek: 1, questionsJson: "[]" },
 ]);
 
 // Calendario 2026: módulo 1 abre el lunes 9 de marzo; evaluación 2 se libera el viernes 13; módulo 2 abre el lunes 23.

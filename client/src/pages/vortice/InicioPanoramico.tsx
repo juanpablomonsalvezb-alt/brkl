@@ -79,9 +79,10 @@ export function InicioPanoramico({ datos, muestra, nombre, linkSiguiente, aEvalu
       return { numero: idx + 1, nombreMod, contenidos, desbloqueado: idx === 0 || !!estado?.abierto, aprobado: !!estado?.aprobado, pctPropio: estado?.pct ?? 0 };
     });
   }, [ov?.level, asigRutaActiva, estadoModulos]);
-  const asignaturaAula = ov?.subjects.find((s) =>
-    s.deliveryMode === "aula_universal" && (s.aulaProgreso?.total ?? 0) > 0,
-  );
+  // La menos avanzada primero, igual que el siguiente paso del servidor.
+  const asignaturaAula = ov?.subjects
+    .filter((s) => s.deliveryMode === "aula_universal" && (s.aulaProgreso?.total ?? 0) > 0)
+    .sort((a, b) => (a.percent ?? 0) - (b.percent ?? 0))[0];
   const tieneAsignaturas = !!ov?.subjects.length;
   const inicioVacio = datos?.overview.isSuccess && !tieneAsignaturas && !siguiente;
   const escena = ov?.track ?? "basica-5-8";
