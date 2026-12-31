@@ -18,8 +18,8 @@
 .rpl-nombre { margin: 0 0 12px; color: #7CC7F2; font: 700 15px/1 'Instrument Sans', system-ui, sans-serif; }
 .rpl-texto h3 { margin: 0 0 16px; color: #fff; font: 400 clamp(30px, 3vw, 48px)/1.08 Newsreader, Georgia, serif; letter-spacing: -.025em; text-wrap: balance; }
 .rpl-texto > p:not(.rpl-nombre) { margin: 0 0 22px; max-width: 44ch; color: #D5E1EF; font-size: 17.5px; line-height: 1.6; }
-.rpl-texto a { display: inline-flex; align-items: center; gap: 10px; min-height: 48px; padding: 0 22px; border-radius: 999px; background: #0284C7; color: #fff; font-weight: 700; text-decoration: none; }
-.rpl-texto a:hover { background: #0369A1; }
+.rpl-texto a { display: inline-flex; align-items: center; gap: 10px; min-height: 48px; padding: 0 22px; border-radius: 999px; background: #0369A1; color: #fff; font-weight: 700; text-decoration: none; }
+.rpl-texto a:hover { background: #075985; }
 .rpl-mazo { position: relative; aspect-ratio: 16 / 10; perspective: 1400px; max-height: 72svh; width: 100%; justify-self: center; }
 .rpl-lamina { position: absolute; inset: 0; overflow: hidden; border-radius: 20px; background: #fff; transform-origin: 50% 0; box-shadow: 0 40px 80px -30px rgba(0, 0, 0, .65), 0 0 0 1px rgba(255, 255, 255, .14); will-change: transform; }
 .rpl-zoom, .rpl-zoom picture { position: absolute; inset: 0; }

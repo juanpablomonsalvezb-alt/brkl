@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from "react";
 import { Check, Play } from "lucide-react";
+import { AvisoMedio } from "@/components/AvisoMedio";
 import contenidos from "@/data/demo-ciencias.json";
 import { FRAGMENTO_CLASE, recorridoCiencias } from "@/data/recorridoCiencias";
 import { medir, medirUnaVez } from "@/lib/medir";
@@ -32,7 +33,7 @@ export function ClasePrueba() {
     const v = video.current;
     if (!v) return;
     if (v.readyState > 0) v.currentTime = INICIO;
-    v.play().catch(() => {});
+    v.play().catch(() => {}); // AvisoMedio muestra el error de carga
   };
   const responder = (i: number) => {
     if (bien) return;
@@ -56,7 +57,7 @@ export function ClasePrueba() {
           <p>Es una clase real de Ciencias, de 8.º básico. Mira 40 segundos del video y responde dos preguntas, como lo haría tu hijo. Sin registrarte.</p>
         </div>
         <div className="cp-clase">
-          <div className="cp-video">
+          <AvisoMedio className="cp-video">
             <video
               ref={video} src={`${VIDEO}#t=${INICIO},${FIN}`} poster="/images/clase-de-prueba.webp"
               preload="none" playsInline controls={conVideo} aria-label={`Video de la clase: ${CLASE.titulo}`}
@@ -66,7 +67,7 @@ export function ClasePrueba() {
                 <span className="cp-play"><Play size={18} fill="currentColor" aria-hidden="true" /> Ver el video, 40 segundos</span>
               </button>
             )}
-          </div>
+          </AvisoMedio>
 
           <div className="cp-pregunta">
             {lista ? (

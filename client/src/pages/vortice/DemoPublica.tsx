@@ -1,4 +1,5 @@
 import { medirUnaVez } from "@/lib/medir";
+import { AvisoMedio } from "@/components/AvisoMedio";
 import { BannerModulo } from "@/components/vortice/BannerModulo";
 import { InicioContenido, RutaContenido, TramosContenido, type EtapaContenido, type PaginasContenido, type TramoContenido } from "@/components/vortice/RutaContenido";
 import { etapasLogradas } from "@/components/vortice/etapasLogradas";
@@ -6,7 +7,9 @@ import { ActividadDemo } from "./ActividadesDemoCiencias";
 import { FRAGMENTO_CLASE, recorridoCiencias } from "@/data/recorridoCiencias";
 import { BienvenidaDemo, CierreDemo } from "./DemoFamilias";
 import "./aula-limpia.css";
-import { lazy, Suspense, useEffect, useState } from "react";
+import { lazy, Suspense, useEffect, useState, type ComponentProps, type ComponentType } from "react";
+import type GuiaDemo from "./GuiaDemoCiencias";
+import type VisorLibro from "@/components/vortice/VisorLibro";
 import { Link, useRoute } from "wouter";
 import { VorticeShell } from "@/components/vortice/VorticeShell";
 import contenidos from "@/data/demo-ciencias.json";
@@ -17,8 +20,12 @@ import "./vortice-editorial.css";
 
 import { obtenerLibroMineducParaOa } from "@/data/libros-mineduc/registroMineduc";
 
-const Guia = lazy(() => import("./GuiaDemoCiencias"));
-const Visor = lazy(() => import("@/components/vortice/VisorLibro"));
+// Sin conexión, un trozo que no llega no debe botar la demo entera.
+const NoCargo = () => (
+  <p role="alert">No se pudo cargar. Revisa tu conexión. <button type="button" className="min-h-11 font-semibold underline underline-offset-4" onClick={() => window.location.reload()}>Volver a cargar</button></p>
+);
+const Guia = lazy<ComponentType<ComponentProps<typeof GuiaDemo>>>(() => import("./GuiaDemoCiencias").catch(() => ({ default: NoCargo })));
+const Visor = lazy<ComponentType<ComponentProps<typeof VisorLibro>>>(() => import("@/components/vortice/VisorLibro").catch(() => ({ default: NoCargo })));
 
 const inicio = "/vortice/demo";
 const modulo = inicio + "/modulo-1";
@@ -151,9 +158,9 @@ function ModuloDemo() {
               onCerrar={() => cambiarTipo("guia")} />
           </Suspense>
         ) : !recurso ? <p>Libro no disponible.</p> : tipo.startsWith("video") ? (
-          <video key={recurso.url + corto} controls playsInline preload="metadata" className="aspect-video w-full rounded-lg bg-black" src={recurso.url + (corto && tipo === "video2" ? FRAGMENTO : "")} aria-label={etiqueta} />
+          <AvisoMedio key={recurso.url + corto}><video controls playsInline preload="metadata" className="aspect-video w-full rounded-lg bg-black" src={recurso.url + (corto && tipo === "video2" ? FRAGMENTO : "")} aria-label={etiqueta} /></AvisoMedio>
         ) : tipo === "podcast" ? (
-          <audio key={recurso.url} controls preload="metadata" className="w-full" src={recurso.url} aria-label={etiqueta} />
+          <AvisoMedio key={recurso.url}><audio controls preload="metadata" className="w-full" src={recurso.url} aria-label={etiqueta} /></AvisoMedio>
         ) : (
           <a href={recurso.url} target="_blank" rel="noreferrer" className="block underline">
             <img className="mb-3 h-auto w-full" src={recurso.url} alt={etiqueta + " · " + contenido.titulo} />

@@ -349,7 +349,12 @@ function InscripcionForm() {
   const [st, setSt] = useState<"idle"|"loading"|"success"|"error"|"duplicate">("idle");
   const [err, setErr] = useState("");
   const formRef = useRef<HTMLFormElement>(null);
+  const recibido = useRef<HTMLDivElement>(null);
   const empezado = useRef(false);
+  const enviando = useRef(false); // el estado llega tarde a un segundo envío inmediato
+
+  // El formulario desaparece al terminar: el foco pasa a la confirmación.
+  useEffect(() => { recibido.current?.focus(); }, [st]);
 
   // "Vio el formulario": entró al viewport. Distingue a quien llegó a la página
   // de quien de verdad bajó hasta la inscripción.
@@ -380,25 +385,36 @@ function InscripcionForm() {
 
   const enviar = async (e: React.FormEvent) => {
     e.preventDefault();
-    if (st === "loading") return;
+    if (enviando.current) return;
     marcarInicio();
     setRevisado(true);
     if (faltaNombre || faltaCorreo) {
       formRef.current?.querySelector<HTMLInputElement>(faltaNombre ? "#ins-nombre" : "#ins-correo")?.focus();
       return;
     }
+    enviando.current = true;
     setSt("loading"); setErr("");
+    const corte = new AbortController();
+    const reloj = setTimeout(() => corte.abort(), 25_000);
     try {
-      const res = await fetch("/api/waitlist", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ email: email.trim(), name: name.trim(), levelInterest: level||undefined, notes: paes?.resumen, learningProfileInterest: learningProfile||undefined, cohortYear: "2027" }) });
+      const res = await fetch("/api/waitlist", { method: "POST", signal: corte.signal, headers: { "Content-Type": "application/json" }, body: JSON.stringify({ email: email.trim(), name: name.trim(), levelInterest: level||undefined, notes: paes?.resumen, learningProfileInterest: learningProfile||undefined, cohortYear: "2027" }) });
       const d = await res.json().catch(() => ({}));
       if (!res.ok) { setErr(d.message || "No pudimos enviar tu postulación. Intenta de nuevo."); setSt("error"); return; }
       setSt(d.alreadySubscribed ? "duplicate" : "success");
       medir("envia_formulario");
-    } catch { setErr("No hay conexión. Revisa tu internet e intenta de nuevo."); setSt("error"); }
+    } catch {
+      setErr(corte.signal.aborted
+        ? "Está tardando más de lo normal. Revisa tu internet y vuelve a enviarla: si ya nos llegó, no se duplica."
+        : "No hay conexión. Revisa tu internet e intenta de nuevo.");
+      setSt("error");
+    } finally {
+      clearTimeout(reloj);
+      enviando.current = false;
+    }
   };
 
   if (st === "success" || st === "duplicate") return (
-    <div role="status" style={{ display: "flex", flexDirection: "column", gap: 16, padding: "40px 0" }}>
+    <div ref={recibido} tabIndex={-1} role="status" style={{ outline: "none", display: "flex", flexDirection: "column", gap: 16, padding: "40px 0" }}>
       <Check style={{ width: 32, height: 32, color: NAVY }} aria-hidden="true" />
       <p style={{ fontSize: 24, fontWeight: 600, margin: 0, color: NAVY }}>{st === "duplicate" ? "Ya tenemos tu inscripción." : "Inscripción recibida."}</p>
       <p style={{ fontSize: 16, color: TEXT, margin: 0 }}>Un asesor te contactará a la brevedad.</p>
@@ -451,7 +467,8 @@ function InscripcionForm() {
       </details>
 
       {st === "error" && <p role="alert" className="ins-error">{err}</p>}
-      <button type="submit" disabled={st === "loading"}>
+      {/* aria-disabled y no disabled: así el botón no pierde el foco si hay que reintentar */}
+      <button type="submit" aria-disabled={st === "loading"}>
         {st === "loading" ? <><Loader2 size={18} className="animate-spin" aria-hidden="true" /> Enviando</> : "Quiero inscribirme"}
       </button>
       <p className="ins-nota">

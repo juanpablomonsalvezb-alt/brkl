@@ -1,4 +1,6 @@
-.bk-landing{--ink:#0A192F;--ink-deep:#061021;--ink-rgb:10,25,47;--ink-soft:#324966;--sand:#F5F8FC;--sand-soft:#E9F0F8;--card-bg:#FFFFFF;--line:#CFDCEB;--tangerine:#0284C7;--tangerine-hover:#075985;--cta:#0369A1;--tangerine-text:#0369A1;--blue:#E9F0F8;--serif:Newsreader,Georgia,serif;--paper:#F5F8FC;--ease:cubic-bezier(.23,1,.32,1);background:var(--sand)}
+/* Respaldo con el ancho de Newsreader: al llegar la fuente, los títulos no cambian de líneas. */
+@font-face{font-family:"Newsreader respaldo";src:local("Georgia"),local("Noto Serif");size-adjust:95.5%}
+.bk-landing{--ink:#0A192F;--ink-deep:#061021;--ink-rgb:10,25,47;--ink-soft:#324966;--sand:#F5F8FC;--sand-soft:#E9F0F8;--card-bg:#FFFFFF;--line:#CFDCEB;--tangerine:#0284C7;--tangerine-hover:#075985;--cta:#0369A1;--tangerine-text:#0369A1;--blue:#E9F0F8;--serif:Newsreader,"Newsreader respaldo",Georgia,serif;--paper:#F5F8FC;--ease:cubic-bezier(.23,1,.32,1);background:var(--sand)}
 .bi-wrap{width:min(87%,1480px);margin-inline:auto}
 .bi-head{position:absolute;inset:0 0 auto;z-index:20;color:white}
 .bi-head a,.bi-home a,.bi-intro a{color:inherit;text-decoration:none;display:inline-flex;align-items:center;gap:10px}
@@ -158,6 +160,6 @@
 .ins details[open] summary{margin-bottom:8px}
 .ins button{display:flex;align-items:center;justify-content:center;gap:10px;min-height:56px;border:0;border-radius:14px;background:var(--cta);color:#fff;font:700 17px/1 'Instrument Sans',system-ui,sans-serif;cursor:pointer;transition:background .2s var(--ease)}
 .ins button:hover{background:var(--tangerine-hover)}
-.ins button:disabled{opacity:.7;cursor:progress}
+.ins button[aria-disabled=true]{opacity:.7;cursor:progress}
 .ins-nota{margin:-6px 0 0;color:var(--ink-soft);font-size:14.5px;line-height:1.5}
 @media(max-width:480px){.ins-cursos{grid-template-columns:repeat(3,minmax(0,1fr))}}
