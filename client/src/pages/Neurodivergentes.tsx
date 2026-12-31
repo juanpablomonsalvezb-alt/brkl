@@ -216,7 +216,7 @@ export default function Neurodivergentes() {
     if (desc) {
       desc.setAttribute(
         "content",
-        "Cómo trabaja Barkley Instituto con estudiantes con TEA, dislexia y TDAH en Chile: secuencia de 5 pasos, 0 clases obligatorias por Zoom, mismo temario MINEDUC y sin recargo.",
+        "Cómo estudia en Barkley un niño con TEA, TDAH o dislexia: pasos claros, sin clases por Zoom, mismo temario MINEDUC y sin recargo.",
       );
     }
     return () => {

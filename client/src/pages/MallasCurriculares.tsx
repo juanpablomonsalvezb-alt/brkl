@@ -23,8 +23,8 @@ export default function MallasCurriculares() {
   const [asignaturaFiltro, setAsignaturaFiltro] = useState<string>("todas");
 
   useEffect(() => {
-    document.title = "Mallas Curriculares 2027 (1.º Básico a 4.º Medio) | Exámenes Libres MINEDUC · Barkley";
-    const desc = "Explora y descarga en PDF las Mallas Curriculares 2027 de Barkley Instituto (1.º Básico a 4.º Medio), alineadas al temario oficial de Exámenes Libres MINEDUC Chile.";
+    document.title = "Mallas curriculares 2027 en PDF, todos los cursos | Barkley";
+    const desc = "Descarga la malla curricular 2027 de cada curso, de 1.º básico a 4.º medio, con asignaturas y unidades alineadas al temario de Exámenes Libres.";
     let metaDesc = document.querySelector('meta[name="description"]');
     if (!metaDesc) {
       metaDesc = document.createElement("meta");
@@ -98,7 +98,7 @@ export default function MallasCurriculares() {
             Planificación anual · Barkley 2027
           </p>
           <h1 className="font-serif text-3xl font-semibold tracking-tight text-[#14171F] sm:text-4xl">
-            Mallas Curriculares Anuales
+            Mallas curriculares 2027, de 1.º básico a 4.º medio
           </h1>
           <p className="mt-3 max-w-3xl text-justify text-base leading-relaxed text-[#464E5F]">
             Todas las asignaturas desarrollan contenidos de marzo a agosto. El repaso comienza el 1 de septiembre y termina el 15 de octubre, excepto en 4.º medio, que cierra el 15 de septiembre.
@@ -320,6 +320,22 @@ export default function MallasCurriculares() {
             </p>
           </section>
         )}
+
+        <nav className="mt-10 rounded-3xl border border-[#E6E0D6] bg-white p-6 sm:p-8 print:hidden" aria-label="Mallas y temarios por curso">
+          <h2 className="font-serif text-2xl font-semibold text-[#14171F]">Malla y temario de cada curso</h2>
+          <ul className="mt-4 grid gap-x-8 gap-y-3 sm:grid-cols-2">
+            {MALLAS_CURRICULARES.map((m) => {
+              const curso = `${m.nivelId.slice(0, -1)}-${m.nivelId.endsWith("b") ? "basico" : "medio"}`;
+              return (
+                <li key={m.nivelId} className="flex flex-wrap items-baseline gap-x-4 text-base text-[#464E5F]">
+                  <strong className="min-w-24 text-[#14171F]">{m.nombre}</strong>
+                  <a className="text-[#1A4B8C] underline underline-offset-4" href={`/mallas-pdf/malla-${curso}.pdf`} aria-label={`Malla de ${m.nombre} en PDF`}>Malla en PDF</a>
+                  <a className="text-[#1A4B8C] underline underline-offset-4" href={`/examenes-libres-${curso}/`} aria-label={`Temario de ${m.nombre}`}>Temario</a>
+                </li>
+              );
+            })}
+          </ul>
+        </nav>
       </div>
     </div>
   );

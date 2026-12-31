@@ -994,7 +994,7 @@ export default function Home() {
           </div>
           <Reveal delay={0.24}>
             <div style={{ background: MIST, border: `1px solid ${LINE}`, borderRadius: 16, padding: "32px 36px", marginTop: 40, marginBottom: 28 }}>
-              <p style={{ fontSize: 13, fontWeight: 700, color: AZUL_TEXTO, textTransform: "uppercase", letterSpacing: "0.14em", margin: "0 0 6px" }}>Fechas oficiales MINEDUC 2026</p>
+              <p style={{ fontSize: 13, fontWeight: 700, color: AZUL_TEXTO, textTransform: "uppercase", letterSpacing: "0.14em", margin: "0 0 6px" }}>Fechas oficiales MINEDUC 2026, como referencia: las de 2027 aún no se publican</p>
               <p style={{ fontSize: 20, fontWeight: 700, color: NAVY, margin: "0 0 18px" }}>Períodos de inscripción y rendición de Exámenes Libres (menores de 18 años)</p>
               <div style={{ display: "flex", flexWrap: "wrap", gap: 20, marginBottom: 22 }}>
                 <div style={{ ...CARD, flex: "1 1 260px", padding: "20px 22px" }}>
@@ -1011,7 +1011,7 @@ export default function Home() {
                 </div>
                 <div style={{ ...CARD, flex: "1 1 260px", padding: "20px 22px" }}>
                   <p style={{ fontSize: 13, fontWeight: 700, color: AZUL_TEXTO, textTransform: "uppercase", letterSpacing: "0.06em", margin: "0 0 8px", lineHeight: 1.4 }}>Tercer período · todos los cursos excepto 4° medio y NEE</p>
-                  <p style={{ fontSize: 16, lineHeight: 1.6, color: TEXT, margin: "0 0 4px" }}><strong style={{ color: NAVY }}>Inscripción:</strong> mismo plazo del primer período (6 al 29 de abril)</p>
+                  <p style={{ fontSize: 16, lineHeight: 1.6, color: TEXT, margin: "0 0 4px" }}><strong style={{ color: NAVY }}>Inscripción:</strong> 12 de mayo al 17 de julio de 2026</p>
                   <p style={{ fontSize: 16, lineHeight: 1.6, color: TEXT, margin: "0 0 4px" }}><strong style={{ color: NAVY }}>Rendición:</strong> 19 al 30 de octubre de 2026</p>
                   <p style={{ fontSize: 16, lineHeight: 1.6, color: TEXT, margin: 0 }}><strong style={{ color: NAVY }}>Resultados:</strong> 20 de noviembre de 2026</p>
                 </div>

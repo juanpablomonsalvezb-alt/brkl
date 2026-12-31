@@ -39,8 +39,8 @@ const ACOMPANAMIENTO = [
 
 export default function HomeEn() {
   usePageMeta({
-    title: "Barkley Online School · Chile's 100% asynchronous online school",
-    description: "Barkley is a 100% asynchronous online school in Chile for grades 1–12, built on mastery learning and designed for every learner — including students with ADHD, dyslexia and autism.",
+    title: "Barkley: Chile's 100% asynchronous online school",
+    description: "A 100% asynchronous online school in Chile for grades 1 to 12, built on mastery learning, including students with ADHD, dyslexia and autism.",
     ogLocale: "en_US",
   });
   useIdioma("en", "/en");

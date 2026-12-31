@@ -98,6 +98,8 @@ export default defineConfig({
         // cambie el código de la app, y reducen el chunk inicial.
         manualChunks(id) {
           if (!id.includes("node_modules")) return;
+          // clsx caía dentro de "charts" y la portada bajaba recharts entero sin usarlo.
+          if (id.includes("/clsx/")) return "react";
           if (id.includes("/react/") || id.includes("/react-dom/") || id.includes("/scheduler/")) return "react";
           if (id.includes("/framer-motion/") || id.includes("/motion-dom/")) return "motion";
           if (id.includes("/lucide-react/")) return "icons";

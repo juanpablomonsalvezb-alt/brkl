@@ -1,5 +1,5 @@
 import { spawn, type ChildProcess } from "child_process";
-import { mkdir, writeFile } from "fs/promises";
+import { mkdir, rm, writeFile } from "fs/promises";
 import { dirname, resolve } from "path";
 import puppeteer from "puppeteer";
 import { PRERENDER_ROUTES, SITE_URL, snapshotFile } from "../shared/prerender-routes";
@@ -83,6 +83,9 @@ function waitForServer(url: string, timeoutMs = 20000): Promise<void> {
 }
 
 async function main() {
+  // El server sirve los snapshots que trae el build: sin borrarlos, cada pasada fotografía
+  // la anterior y los cambios de client/index.html (descripción, JSON-LD) nunca llegan.
+  await rm("dist/public/prerendered", { recursive: true, force: true });
   const server: ChildProcess = spawn("node", ["dist/index.cjs"], {
     env: { ...process.env, PORT: String(PORT), NODE_ENV: "production" },
     stdio: "inherit",

@@ -1,7 +1,7 @@
 import express, { type Express } from "express";
 import fs from "fs";
 import path from "path";
-import { ESTATICOS_CON_VIGENCIA, PRERENDER_ROUTES, snapshotFile } from "../shared/prerender-routes";
+import { ESTATICOS_CON_VIGENCIA, PRERENDER_ROUTES, esRutaSpa, limpiarFallback, snapshotFile } from "../shared/prerender-routes";
 import { matriculaGratisVigente, vencerMatriculaGratis } from "../shared/precios";
 
 const ASSET_TAG = /<(?:script|link)\b[^>]*["']\/assets\/[^>]*>(?:\s*<\/script>)?/gi;
@@ -151,10 +151,12 @@ export function serveStatic(app: Express) {
     }),
   );
 
-  // 4. Fallback SPA
-  app.use("/{*path}", (_req, res) => {
+  // 4. Fallback SPA. Una ruta inexistente responde 404 real (con 200, Google la trata como soft 404);
+  // la persona igual ve la página "no encontrada" que pinta el SPA.
+  const fallback = limpiarFallback(spaShellHtml);
+  app.use("/{*path}", (req, res) => {
     res.setHeader("Cache-Control", "no-cache");
     res.setHeader("Speculation-Rules", '"/speculation-rules.json"');
-    res.sendFile(shellPath);
+    res.status(esRutaSpa(req.baseUrl || "/") ? 200 : 404).type("html").send(fallback);
   });
 }

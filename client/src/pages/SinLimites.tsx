@@ -126,7 +126,7 @@ const PILARES_FILOSOFIA = [
 function useDocumentMeta() {
   useEffect(() => {
     const prevTitle = document.title;
-    document.title = "Aprende sin estar atrapado — Por qué Barkley no tiene clases en vivo";
+    document.title = "Por qué Barkley no tiene clases en vivo | Colegio online";
     const desc = document.querySelector('meta[name="description"]');
     const prevDesc = desc?.getAttribute("content") ?? null;
     desc?.setAttribute(

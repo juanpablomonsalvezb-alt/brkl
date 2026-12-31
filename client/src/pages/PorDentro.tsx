@@ -20,12 +20,12 @@ const BASE = "https://www.barkleyinstituto.cl";
 
 const PAGINAS: Record<string, { titulo: string; descripcion: string; Seccion: React.ComponentType }> = {
   "/adulto-acompanante": {
-    titulo: "Adulto Acompañante: cómo se acompaña a un niño en un colegio online | Barkley",
+    titulo: "Adulto acompañante en un colegio online: qué hace | Barkley",
     descripcion: "Cuántas horas diarias acompaña un adulto en casa de 1° básico a 4° medio, qué hace y qué no, y cómo lo hacen K12, Laurel Springs y Wolsey Hall.",
     Seccion: AdultoAcompananteSection,
   },
   "/asi-esta-construido": {
-    titulo: "Así está construido Barkley: asignaturas, unidades y lecciones | Barkley",
+    titulo: "Cómo se organiza el año: unidades y lecciones | Barkley",
     descripcion: "El mismo esquema de 1° básico a 4° medio: unidades que se desbloquean con 70%, lecciones con video, pódcast, infografía, guía y evaluación.",
     Seccion: EstructuraSection,
   },
@@ -35,7 +35,7 @@ const PAGINAS: Record<string, { titulo: string; descripcion: string; Seccion: Re
     Seccion: ServiciosSection,
   },
   "/herramientas-de-estudio": {
-    titulo: "Herramientas de estudio en Barkley: Google Workspace, GeoGebra y más | Barkley",
+    titulo: "Herramientas de estudio: GeoGebra, Canva y más | Barkley",
     descripcion: "Las aplicaciones reales que complementan la plataforma Barkley: Google Workspace, WhatsApp, GeoGebra, Canva y Quizlet.",
     Seccion: HerramientasSection,
   },

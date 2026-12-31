@@ -3,7 +3,7 @@ import { build as viteBuild } from "vite";
 import { rm, readFile, rename, writeFile, copyFile } from "fs/promises";
 import { existsSync, readFileSync } from "fs";
 import type { Plugin } from "esbuild";
-import { ESTATICOS_CON_VIGENCIA, PRERENDER_ROUTES, snapshotFile } from "../shared/prerender-routes";
+import { ESTATICOS_CON_VIGENCIA, PRERENDER_ROUTES, limpiarFallback, snapshotFile } from "../shared/prerender-routes";
 import { aplicarPrecios, marcadoresDesconocidos } from "../shared/precios";
 import { readdir } from "fs/promises";
 import { join } from "path";
@@ -57,22 +57,6 @@ const estaticosPlugin: Plugin = {
     });
   },
 };
-
-/**
- * app.html es el fallback de las rutas del SPA sin snapshot (dashboard, salas
- * privadas de Together, 404…). Heredaba la canónica, og:url y el FAQPage de la
- * home: cada una de esas URLs le decía a Google "soy la home". Sin canónica,
- * Google asume la propia URL.
- */
-function limpiarFallback(html: string): string {
-  return html
-    // El shell es estático: no puede vencer solo, así que no anuncia el plazo de la matrícula gratis.
-    .replace(/ \(gratis hasta el 31 de diciembre\)/g, "")
-    .replace(/\s*<link rel="canonical"[^>]*>/i, "")
-    .replace(/\s*<meta property="og:url"[^>]*>/i, "")
-    .replace(/\s*<link rel="preload" as="image"[^>]*>/gi, "")
-    .replace(/\s*<script type="application\/ld\+json">(?:(?!<\/script>)[\s\S])*?"FAQPage"[\s\S]*?<\/script>/gi, "");
-}
 
 // server deps to bundle to reduce openat(2) syscalls
 // which helps cold start times
