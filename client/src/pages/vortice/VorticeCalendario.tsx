@@ -316,11 +316,9 @@ export default function VorticeCalendario() {
 
                 {!esBasica14 && data.comparacion.brechaPct !== null && (
                   <p className="text-sm text-(--vx-ink-soft) m-0">
-                    {data.comparacion.brechaItems > 0
-                      ? `Llevas ${Math.abs(data.comparacion.brechaItems).toFixed(1)} actividades por sobre lo planificado a hoy (+${data.comparacion.brechaPct} %).`
-                      : data.comparacion.brechaItems < 0
-                        ? `Tienes una diferencia de ${Math.abs(data.comparacion.brechaItems).toFixed(1)} actividades respecto de lo planificado a hoy (${data.comparacion.brechaPct} %).`
-                        : "Tu avance coincide exactamente con lo planificado a la fecha."}
+                    {data.comparacion.completadas >= Math.round(data.comparacion.esperadoALaFecha)
+                      ? "Vas al día con lo planificado."
+                      : `A hoy el plan sugiere ${Math.round(data.comparacion.esperadoALaFecha)} actividades y llevas ${data.comparacion.completadas}. Puedes retomar a tu ritmo.`}
                   </p>
                 )}
               </article>
@@ -563,7 +561,7 @@ export default function VorticeCalendario() {
                   <div className="vx-cal-lista-asigs">
                     {data.comparacion.porAsignatura.map((asig) => {
                       const pct = asig.totalActividades > 0
-                        ? Math.round((asig.completadas / asig.totalActividades) * 100)
+                        ? Math.floor((asig.completadas * 100) / asig.totalActividades)
                         : 0;
                       return (
                         <div key={asig.levelSubjectId} className="vx-cal-asig-row">

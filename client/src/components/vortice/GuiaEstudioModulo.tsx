@@ -223,7 +223,7 @@ function construirPaginasGenericas(
           )}
 
           <p className="vx-libro-fuente">
-            Guía de Estudio Teórica · Instituto Barkley · {modulo} · {leccion.codigo}.
+            Guía de Estudio Teórica · Barkley, Colegio Online · {modulo} · {leccion.codigo}.
           </p>
         </>
       ),
@@ -636,7 +636,7 @@ export default function GuiaEstudioModulo({
         {paginas.map((p) => (
           <article key={p.numero} className="vx-libro-hoja" data-escala="normal">
             <div className="vx-libro-cornisa">
-              <span>Instituto Barkley · {asignatura} {curso}</span>
+              <span>Barkley, Colegio Online · {asignatura} {curso}</span>
               <span className="vx-libro-cornisa-cap">{capituloEtiqueta} · Página {p.numero}/{total}</span>
             </div>
             <div className="vx-libro-cuerpo">{p.render()}</div>

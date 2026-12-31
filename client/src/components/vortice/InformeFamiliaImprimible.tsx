@@ -127,7 +127,7 @@ export default function InformeFamiliaImprimible({ studentUserId, asignaturas, o
       <div className="rounded-xl border border-(--vx-line) bg-(--vx-card) p-4 space-y-3">
         <div className="flex flex-wrap items-baseline justify-between gap-2 border-b border-(--vx-line) pb-2">
           <div>
-            <p className="text-xs font-mono text-(--vx-primary)">BARKLEY INSTITUTO · INFORME DE COBERTURA CURRICULAR</p>
+            <p className="text-xs font-mono text-(--vx-primary)">BARKLEY, COLEGIO ONLINE · INFORME DE COBERTURA CURRICULAR</p>
             <h3 className="text-base font-semibold text-(--vx-ink)">
               {digest.studentName} · {digest.curso}
             </h3>

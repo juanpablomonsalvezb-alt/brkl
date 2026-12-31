@@ -4,6 +4,7 @@
 // Se almacena de forma 100 % compatible dentro de `question_versions.options_json`.
 import { z } from "zod";
 import type { AlternativaItem } from "./aulaUniversal";
+import { mezclarAlternativas } from "./pruebaModulo";
 
 export const TIPOS_EJERCICIO = ["alternativas", "numerica", "respuesta_corta", "ordenar_pasos"] as const;
 export type TipoEjercicio = (typeof TIPOS_EJERCICIO)[number];
@@ -199,7 +200,8 @@ export function decodificarPreguntaDesdeBd(row: {
         id: row.id,
         tipo: "alternativas",
         enunciado: row.stem,
-        alternativas: parsed.map((o: any) => ({ id: String(o.id), texto: String(o.texto) })),
+        // En el banco la correcta suele ser la primera: se muestran en un orden al azar, estable por pregunta.
+        alternativas: mezclarAlternativas(parsed.map((o: any) => ({ id: String(o.id), texto: String(o.texto) })), row.id),
       },
       spec: {
         tipo: "alternativas",

@@ -96,3 +96,6 @@ try {
   client.close();
   fs.rmSync(dir, { recursive: true, force: true });
 }
+// Salida inmediata: al liberar miles de sentencias, la librería nativa de SQLite local (libsql 0.5.22) puede caerse con SIGSEGV.
+// Si algo falló arriba, la excepción ya cortó la ejecución con código distinto de cero.
+process.exit(0);

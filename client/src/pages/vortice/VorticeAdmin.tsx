@@ -436,7 +436,7 @@ function Escritorio({ data }: { data: ResumenInstitucionalVortice }) {
       <aside className="vxa-sidebar" id="vxa-nav" data-abierto={menuAbierto}>
         <Link href={hrefSeccion("inicio")} className="vxa-brand" onClick={() => setMenuAbierto(false)}>
           <span className="vxa-mark"><BookOpen size={21} strokeWidth={1.7} aria-hidden="true" /></span>
-          <span><strong>Vórtice</strong><small>Barkley Instituto</small></span>
+          <span><strong>Vórtice</strong><small>Barkley, Colegio Online</small></span>
         </Link>
         <nav aria-label="Administración de Vórtice">
           {GRUPOS.map((grupo) => {
@@ -466,7 +466,7 @@ function Escritorio({ data }: { data: ResumenInstitucionalVortice }) {
             onClick={() => setMenuAbierto(!menuAbierto)} aria-label={menuAbierto ? "Cerrar navegación" : "Abrir navegación"}>
             {menuAbierto ? <X size={21} /> : <Menu size={21} />}
           </button>
-          <span className="vxa-mobile-brand">Vórtice <small>Barkley Instituto</small></span>
+          <span className="vxa-mobile-brand">Vórtice <small>Barkley, Colegio Online</small></span>
           <span className="vxa-header-admin">Administración</span>
           <ChevronRight size={14} aria-hidden="true" />
           <strong>{SECCIONES[seccion].enlace}</strong>
@@ -477,7 +477,7 @@ function Escritorio({ data }: { data: ResumenInstitucionalVortice }) {
         {local && <p className="vxa-environment">{datosDePrueba ? "Revisión local · Datos de prueba" : "Entorno local"}</p>}
         <div className="vxa-page-title">
           <h1 ref={titulo} tabIndex={-1}>{SECCIONES[seccion].titulo}</h1>
-          {seccion === "inicio" && <p>Panorama institucional de Barkley Instituto</p>}
+          {seccion === "inicio" && <p>Panorama institucional de Barkley</p>}
         </div>
         {seccion === "inicio" && <Inicio data={data} />}
         {seccion === "planificacion" && <AdminPlanificacionGantt />}

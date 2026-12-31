@@ -596,7 +596,7 @@ export default function VorticeAula() {
   };
 
   const totalLogradas = lecciones.filter((l) => mapaProgreso[l.oaId]?.practicaLograda).length;
-  const pctAvance = lecciones.length > 0 ? Math.round((totalLogradas / lecciones.length) * 100) : 0;
+  const pctAvance = lecciones.length > 0 ? Math.floor((totalLogradas * 100) / lecciones.length) : 0;
 
   if (pilotoQuery.isLoading) {
     return (
@@ -1134,7 +1134,7 @@ export default function VorticeAula() {
             ) : leccionActualBloqueada ? (
               <div className="vx-aula-card vx-aula-placeholder">
                 <Lock size={40} style={{ color: "#B8531E", margin: "0 auto" }} />
-                <h3>Módulo {indiceModuloDeLeccion + 1} bloqueado</h3>
+                <h1>Módulo {indiceModuloDeLeccion + 1} bloqueado</h1>
                 <p>
                   Para abrir <strong>{leccion.titulo}</strong>, primero debes aprobar con un <strong>{umbralPrueba} % o más</strong> la prueba final del Módulo {indiceModuloDeLeccion}.
                 </p>

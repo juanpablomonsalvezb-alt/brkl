@@ -19,7 +19,7 @@ import type { PanelBrujula, Ritmo, Tono } from "@shared/brujulaPanel";
 import "./brujula.css";
 
 const RITMO: Record<Ritmo, [string, string]> = {
-  al_dia: ["Al día", "ok"], adelantado: ["Adelantado", "ok"], atrasado: ["Por recuperar", "atraso"], sin_datos: ["Sin contenido", "nada"],
+  al_dia: ["Al día", "ok"], adelantado: ["Adelantado", "ok"], atrasado: ["Por recuperar", "atraso"], a_su_ritmo: ["A tu ritmo", "ok"], sin_datos: ["Sin contenido", "nada"],
 };
 const TONO_ETIQUETA: Record<Tono, string> = { alerta: "Importante", aviso: "Atención", info: "Para tener presente", ok: "Todo en orden" };
 const DIAS_CORTO = ["L", "M", "X", "J", "V", "S", "D"] as const;

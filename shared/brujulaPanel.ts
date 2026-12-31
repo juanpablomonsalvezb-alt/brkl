@@ -18,7 +18,8 @@ export type YmdInFn = (d: Date) => string;
 /** Convierte un día calendario "YYYY-MM-DD" a instante (medianoche) en la zona del calendario. */
 export type MidnightInFn = (ymd: string) => Date;
 
-export type Ritmo = "al_dia" | "atrasado" | "adelantado" | "sin_datos";
+/** `a_su_ritmo`: tiene lecciones en el Aula Universal, que no llevan fecha de cierre. */
+export type Ritmo = "al_dia" | "atrasado" | "adelantado" | "a_su_ritmo" | "sin_datos";
 export type Tono = "alerta" | "aviso" | "info" | "ok";
 
 export interface MetricaAsignatura {
@@ -107,11 +108,14 @@ export function calcularPanel(p: {
       }
     }
 
-    const ritmo: Ritmo = sTotal === 0 ? "sin_datos" : vencidosCerrados < vencidos ? "atrasado" : cerrados > vencidos ? "adelantado" : "al_dia";
+    const sinModulos = sTotal === 0; // el ritmo solo mira módulos con fecha; las lecciones del Aula suman al avance
+    sTotal += s.aulaProgreso?.total ?? 0; sHechos += s.aulaProgreso?.logradas ?? 0;
+
+    const ritmo: Ritmo = sinModulos ? (sTotal > 0 ? "a_su_ritmo" : "sin_datos") : vencidosCerrados < vencidos ? "atrasado" : cerrados > vencidos ? "adelantado" : "al_dia";
     total += sTotal; hechos += sHechos;
     metricas.push({
       levelSubjectId: s.levelSubjectId, subjectName: s.subjectName,
-      percent: sTotal === 0 ? null : Math.round((sHechos / sTotal) * 100),
+      percent: sTotal === 0 ? null : Math.floor((sHechos * 100) / sTotal),
       completados: sHechos, total: sTotal, faltan: sTotal - sHechos,
       modulosVencidos: vencidos, modulosVencidosCerrados: vencidosCerrados, ritmo, moduloActual: actual,
     });
@@ -151,7 +155,7 @@ export function calcularPanel(p: {
     });
   }
 
-  if (metricas.length && metricas.every((m) => m.ritmo === "sin_datos")) {
+  if (metricas.length && total === 0) {
     mensajes.push({ id: "sin-contenido", tono: "info", texto: "Aún no hay contenido liberado para mostrarte avance. Vuelve cuando se abra tu primer módulo." });
   } else if (!metricas.some((m) => m.ritmo === "atrasado") && metricas.some((m) => m.ritmo === "al_dia" || m.ritmo === "adelantado")) {
     mensajes.push({ id: "al-dia", tono: "ok", texto: "Vas al día con tu calendario. Sigue con el plan de la semana." });
@@ -159,7 +163,7 @@ export function calcularPanel(p: {
 
   mensajes.sort((a, b) => ORDEN[a.tono] - ORDEN[b.tono]);
   return {
-    avanceTotal: total === 0 ? null : Math.round((hechos / total) * 100),
+    avanceTotal: total === 0 ? null : Math.floor((hechos * 100) / total),
     faltanTotal: total - hechos,
     metricas,
     proximaEvaluacion: proxima,
@@ -167,7 +171,7 @@ export function calcularPanel(p: {
   };
 }
 
-export type EstadoRitmoApoderado = "al_dia" | "por_recuperar" | "adelantado" | "sin_datos";
+export type EstadoRitmoApoderado = "al_dia" | "por_recuperar" | "adelantado" | "a_su_ritmo" | "sin_datos";
 
 export interface ResumenBrujulaApoderado {
   estadoGeneral: EstadoRitmoApoderado;
@@ -186,6 +190,7 @@ const ETIQUETA_ESTADO_APODERADO: Record<EstadoRitmoApoderado, string> = {
   al_dia: "Al día",
   por_recuperar: "Por retomar a su ritmo",
   adelantado: "Adelantado",
+  a_su_ritmo: "A su ritmo",
   sin_datos: "Sin contenido aún",
 };
 
@@ -216,6 +221,8 @@ export function resumenBrujulaParaApoderado(
     estadoGeneral = "adelantado";
   } else if (asignaturas.some((a) => a.estado === "al_dia")) {
     estadoGeneral = "al_dia";
+  } else if (asignaturas.some((a) => a.estado === "a_su_ritmo")) {
+    estadoGeneral = "a_su_ritmo";
   }
 
   const orientacionComunes: string[] = [];
@@ -225,6 +232,8 @@ export function resumenBrujulaParaApoderado(
     orientacionComunes.push("Tiene módulos pendientes por retomar; acompañarlo con bloques cortos esta semana ayuda a ponerse al día a su ritmo.");
   } else if (estadoGeneral === "al_dia" || estadoGeneral === "adelantado") {
     orientacionComunes.push("Va al día con su calendario semanal.");
+  } else if (estadoGeneral === "a_su_ritmo") {
+    orientacionComunes.push("Avanza en el Aula a su ritmo: cada módulo se abre al aprobar el anterior.");
   } else {
     orientacionComunes.push("Aún no hay contenido liberado para observar el ritmo esta semana.");
   }

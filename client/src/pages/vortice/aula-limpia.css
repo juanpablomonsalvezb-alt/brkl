@@ -342,7 +342,7 @@
   padding: 40px 20px;
 }
 
-.vx-aula-placeholder h3 {
+.vx-aula-placeholder h3, .vx-aula-placeholder h1 {
   font-family: "Newsreader", Georgia, serif;
   font-size: 22px;
   margin: 12px 0 8px;

@@ -557,7 +557,7 @@ export default function VorticeMapa() {
                             </div>
                             <p className="font-medium text-[15.5px] text-(--vx-ink) leading-snug">{preg.enunciado}</p>
                             <div role="radiogroup" aria-label={`Pregunta de repaso ${activoRet.oaId}`} className="grid gap-2">
-                              {preg.opciones.map((opt) => {
+                              {preg.opciones.map((opt, i) => {
                                 const elegida = retencionOpcion === opt.id;
                                 return (
                                   <button
@@ -572,7 +572,7 @@ export default function VorticeMapa() {
                                         : ""
                                     }`}
                                   >
-                                    <span className="vx-code-meta">{opt.id}</span>
+                                    <span className="vx-code-meta">{String.fromCharCode(65 + i)}</span>
                                     <span>{opt.texto}</span>
                                   </button>
                                 );
