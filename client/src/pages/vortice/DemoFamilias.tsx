@@ -1,7 +1,6 @@
 import { useEffect, useRef } from "react";
 import { Link } from "wouter";
 import { medir, medirUnaVez } from "@/lib/medir";
-import { matriculaGratisVigente } from "@shared/precios";
 
 /** Quien llega a la demo suele ser un papá o una mamá, no un estudiante: aquí se le explica qué va a ver. */
 export function BienvenidaDemo({ corto, completa }: { corto: string; completa: string }) {
@@ -37,7 +36,6 @@ export function CierreDemo() {
         <li>Si se equivoca, repasa y vuelve a intentarlo.</li>
         <li>Abre el módulo siguiente cuando aprueba con 70 % o más.</li>
       </ul>
-      {matriculaGratisVigente() && <p><strong>Matrícula $0</strong> hasta el 31 de diciembre.</p>}
       <div className="flex flex-wrap gap-2">
         <a href="/admision#inscripcion" className="vx-aula-btn-primario !h-12" onClick={() => medir("demo_postula")}>Postular a Admisión 2027</a>
         <a href="/es-para-mi-hijo/" className="vx-aula-btn-suave !h-12 !px-4 !text-[15px]" onClick={() => medir("demo_test")}>¿Es para mi hijo? Test de 3 minutos</a>

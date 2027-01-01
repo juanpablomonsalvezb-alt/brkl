@@ -13,7 +13,6 @@ import snapshots from "virtual:prerendered";
 // @ts-ignore
 import estaticos from "virtual:estaticos";
 import { PRERENDER_ROUTES, aligerarSnapshot, assetsTrasPintado } from "../shared/prerender-routes";
-import { matriculaGratisVigente, vencerMatriculaGratis } from "../shared/precios";
 
 /**
  * Cada ruta pública se sirve con el MISMO HTML a personas y a bots:
@@ -90,16 +89,14 @@ for (const ruta of PRERENDER_ROUTES) {
 // Create Express app for Vercel
 const app = express();
 
-// Snapshots, llms.txt y la entrada del blog que ofrecen matrícula gratis: la oferta vence sola,
-// así que el texto se decide en cada petición.
+// Snapshots y llms.txt.
 for (const [ruta, texto] of [...paginas, ...Object.entries(estaticos as Record<string, string>)]) {
-  const vencido = vencerMatriculaGratis(texto, Number.POSITIVE_INFINITY);
   app.get(ruta, (_req, res) => {
     // no-cache (no no-store): revalida en cada visita, así nunca sirve un build
     // viejo, pero no bloquea el back/forward cache del navegador.
     res.setHeader("Cache-Control", "no-cache");
     res.type(ruta.endsWith(".txt") ? "text/plain; charset=utf-8" : "html")
-      .send(matriculaGratisVigente() ? texto : vencido);
+      .send(texto);
   });
 }
 

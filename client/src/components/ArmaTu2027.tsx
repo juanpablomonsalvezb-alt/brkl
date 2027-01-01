@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import { ESCOLAR_NUMEROS, PRECIOS, matriculaGratisVigente } from "@shared/precios";
+import { ESCOLAR_NUMEROS, PRECIOS } from "@shared/precios";
 import { APODO, CURSOS, PREOCUPACIONES, etapaDe, horasTexto, nombreCurso, semanaDe, type Curso, type Preocupacion } from "@shared/planFamilia";
 import { medirUnaVez } from "@/lib/medir";
 import "./arma-2027.css";
@@ -80,7 +80,7 @@ export function ArmaTu2027() {
                   <strong>{clp((pago === "cuotas" ? ESCOLAR_NUMEROS.mensual : ESCOLAR_NUMEROS.pagoUnico) * hijos)}</strong>
                   {pago === "cuotas" ? ` al mes, de marzo a septiembre. Total del año: ${clp(ESCOLAR_NUMEROS.listaAnual * hijos)}. Octubre no se cobra.` : ` por todo el año. Ahorras ${clp(ESCOLAR_NUMEROS.ahorro * hijos)}.`}
                 </p>
-                <p className="a27-nota">{matriculaGratisVigente() ? "Matrícula gratis si postulas hasta el 31 de diciembre." : `Matrícula: ${PRECIOS.matricula} por estudiante.`} El valor es el mismo en todos los cursos.</p>
+                <p className="a27-nota">Matrícula: {PRECIOS.matricula} por estudiante. El valor es el mismo en todos los cursos.</p>
               </fieldset>
               <a className="a27-si" href="#inscripcion" onClick={postular}>Postular con este plan</a>
               <button type="button" className="a27-volver" onClick={() => ir(0)}>Cambiar respuestas</button>

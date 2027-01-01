@@ -1,4 +1,4 @@
-import { matriculaGratisVigente, PRECIOS } from "../shared/precios";
+import { PRECIOS } from "../shared/precios";
 import type { Express, Request, Response } from "express";
 import { eq } from "drizzle-orm";
 import { client as dbClient, db } from "./db";
@@ -16,14 +16,9 @@ const MODELOS = ["openai/gpt-oss-120b", "openai/gpt-oss-20b"];
 // Base de conocimiento curada — solo hechos reales verificados contra el código
 // del producto y las landings publicadas. Nunca inventar mecanismos, precios o
 // plazos que no estén acá.
-// La gratuidad vence sola (shared/precios.ts): la regla se elige en cada conversación.
-export const reglaMatricula = (ahora = Date.now()) => matriculaGratisVigente(ahora)
-  ? `Matrícula: ${PRECIOS.matricula}. Al preguntar por la matrícula, SIEMPRE menciona el monto (${PRECIOS.matricula}) Y la condición
-de gratuidad juntos — nunca digas solo "es gratis" sin decir cuánto cuesta normalmente. Es gratis
-únicamente para quienes se inscriban hasta el 31 de diciembre; fuera de ese plazo se cobra el
-${PRECIOS.matricula} completo.`
-  : `Matrícula ${PRECIOS.matricula}. Quienes se inscribieron hasta el 31 de diciembre de 2026 no pagan matrícula;
-no ofrezcas matrícula gratis a nadie más.`;
+// Las familias inscritas en 2026 conservan su condición: el chat no debe cobrarles por error.
+const REGLA_MATRICULA = `Matrícula ${PRECIOS.matricula}. No ofrezcas descuentos ni gratuidad. Solo si la persona dice que
+ya se inscribió en 2026, indícale que su condición se mantiene y que escriba a admisiones@barkleyinstituto.cl.`;
 
 const BARKLEY_CONTEXT = `
 Eres el asistente virtual de Barkley Online, colegio 100% asincrónico en Chile (1° básico a 4° medio),
@@ -141,12 +136,12 @@ interface ChatTurn {
 }
 
 // Si ningún modelo responde, la familia igual recibe el dato correcto. El orden importa: gana el primero que calza.
-export function respuestaSinModelo(pregunta: string, ahora = Date.now()): string {
+export function respuestaSinModelo(pregunta: string): string {
   const q = pregunta.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
   const respuestas: [RegExp, string][] = [
     [/reconocid|certificad|validez|\brbd\b|mineduc/, "Ningún colegio online en Chile está certificado por el MINEDUC, y Barkley tampoco. Preparamos para los Exámenes Libres, la vía oficial: si tu hijo aprueba, el MINEDUC emite su certificado de estudios a través del colegio examinador."],
     [/retract|devoluc|reembols|retirar/, "Tienes derecho a retracto: si decides retirarte, no pagas el resto del año. Se cobran solo los días usados de ese mes."],
-    [/preci|cuest|cuant.*(vale|pag|sale)|arancel|mensual|matricula|cuota|pago/, `El plan mensual cuesta ${PRECIOS.escolar} (${PRECIOS.escolarPagos} de 2027). El pago anual es de ${PRECIOS.escolarAnual}, desde febrero de 2027. ${matriculaGratisVigente(ahora) ? `La matrícula cuesta ${PRECIOS.matricula} y es gratis si te inscribes hasta el 31 de diciembre.` : `La matrícula cuesta ${PRECIOS.matricula}.`} Reservar el cupo no tiene costo.`],
+    [/preci|cuest|cuant.*(vale|pag|sale)|arancel|mensual|matricula|cuota|pago/, `El plan mensual cuesta ${PRECIOS.escolar} (${PRECIOS.escolarPagos} de 2027). El pago anual es de ${PRECIOS.escolarAnual}, desde febrero de 2027. La matrícula cuesta ${PRECIOS.matricula}. Reservar el cupo no tiene costo.`],
     [/reprueb|reprob|repet|examen|fecha/, "Los Exámenes Libres se rinden ante un colegio examinador del MINEDUC. En 2026 fueron entre fines de septiembre y fines de octubre, según el curso; el calendario 2027 lo publica el MINEDUC. Si se reprueba, no se repiten el mismo año. Más detalle en https://www.barkleyinstituto.cl/guia-examenes-libres/"],
     [/tdah|\btea\b|autis|dislex|ansiedad|bullying|neurodiver/, "Sí. Tu hijo estudia sin clases en vivo ni cámara, en bloques cortos, con recursos visuales y auditivos y a su propio ritmo. El temario oficial es el mismo."],
     [/demo|plataforma|vortice|como (es|funciona)|ver /, "Puedes recorrer una lección real de Vórtice, gratis y sin registrarte: https://www.barkleyinstituto.cl/vortice/demo"],
@@ -271,7 +266,7 @@ export function registerSalesChatRoutes(app: Express) {
         : [];
 
       const conversation: unknown[] = [
-        { role: "system", content: BARKLEY_CONTEXT.replace("{{regla_matricula}}", () => reglaMatricula()) },
+        { role: "system", content: BARKLEY_CONTEXT.replace("{{regla_matricula}}", () => REGLA_MATRICULA) },
         ...priorTurns,
         { role: "user", content: message.trim() },
       ];

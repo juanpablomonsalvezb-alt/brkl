@@ -1,6 +1,6 @@
 // Aviso por correo cuando alguien completa un formulario del sitio (inscripción o reserva).
 // No bloquea la respuesta al usuario: se dispara y se ignoran errores de envío.
-import { PRECIOS, matriculaGratisVigente } from "../shared/precios";
+import { PRECIOS } from "../shared/precios";
 import { PREOCUPACIONES, etapaDe, horasTexto, nombreCurso, semanaDe, type Plan } from "../shared/planFamilia";
 
 const esc = (v: string) => v.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
@@ -61,13 +61,11 @@ export async function notifyByEmail(subject: string, rows: Record<string, string
 export async function sendConfirmationEmail(to: string, name: string) {
   const apiKey = process.env.RESEND_API_KEY?.trim();
   if (!apiKey || !to) return;
-  const matriculaGratis = matriculaGratisVigente();
 
   const html = `
     <div style="font-family: sans-serif; max-width: 600px; margin: 0 auto; color: #3a3a3a; line-height: 1.6;">
       <h2 style="color: #003366;">¡Hola${name ? `, ${esc(name)}` : ""}!</h2>
       <p>Qué alegría tenerte con nosotros. Tu inscripción a Barkley Online quedó <strong>confirmada</strong> — diste el primer paso hacia un año escolar distinto, a tu propio ritmo, sin clases en vivo, sin horarios que te aprieten.</p>
-      ${matriculaGratis ? `<p>Y tenemos una buena noticia: como te inscribiste hasta el 31 de diciembre, <strong>tu matrícula es completamente gratuita</strong>. No necesitas pagar nada hoy — el pago anual se hace a partir de <strong>febrero 2027</strong> y, si eliges cuotas, la primera es en <strong>marzo</strong>, con tiempo de sobra para organizarte.</p>` : ""}
       <p>Mientras se acerca el inicio, queremos que estés cerca de nosotros. Síguenos en <a href="https://www.instagram.com/ibarkley.cl" style="color: #003366;">Instagram</a> y <a href="https://www.tiktok.com/@barkleyonline" style="color: #003366;">TikTok</a> — ahí vamos a ir compartiendo novedades, contenido y todo lo que necesitas saber antes de que arranque el año. Revísalas seguido, así no te pierdes nada.</p>
       <p>Si tienes cualquier duda o consulta en el camino, escríbenos directo a <a href="mailto:admisiones@barkleyinstituto.cl" style="color: #003366;">admisiones@barkleyinstituto.cl</a> — estamos para ayudarte.</p>
       <p><strong>Bienvenido a Barkley. Esto recién empieza.</strong></p>

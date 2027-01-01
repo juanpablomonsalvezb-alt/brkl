@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import { PRECIOS, matriculaGratisVigente } from "../../../shared/precios";
+import { PRECIOS } from "../../../shared/precios";
 import { PROMEDIO_APROBACION } from "./paginas-confianza/datos-examenes";
 import { luces, momento, reloj } from "@/lib/horasDelDia";
 import "./hero-horas.css";
@@ -34,7 +34,6 @@ export function HeroHoras() {
   }, []);
 
   const { tarde, noche } = luces(min);
-  const gratis = matriculaGratisVigente();
   const hora = reloj(min);
 
   return (
@@ -69,7 +68,7 @@ export function HeroHoras() {
         />
         <div className="hh-marcas" aria-hidden="true"><span>00</span><span>06</span><span>12</span><span>18</span><span>24</span></div>
         <ul className="hh-datos">
-          <li>{gratis ? <><b>Matrícula $0</b> hasta el 31 de diciembre</> : <><b>Sin pago hoy.</b> Te responde un asesor</>}</li>
+          <li><b>Sin pago hoy.</b> Te responde un asesor</li>
           <li><a href="#precio"><b>{PRECIOS.escolar}</b> al mes, de marzo a septiembre</a></li>
           <li><a href="/examenes-libres-y-resultados"><b>{PROMEDIO_APROBACION} %</b> aprobó sus Exámenes Libres, 2023 a 2025</a></li>
         </ul>
