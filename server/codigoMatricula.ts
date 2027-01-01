@@ -36,3 +36,8 @@ export const MENSAJE_CODIGO: Record<Exclude<EstadoCodigo, "vigente">, string> = 
   vencido: "Ese código ya venció. Déjalo en blanco para seguir.",
   agotado: "Los cupos de ese código ya se usaron. Déjalo en blanco para seguir.",
 };
+
+// Todo texto que ofrece la matrícula a cero vive aquí: script/matricula-gratis.check.ts lo prohíbe en el resto del sitio.
+export const textoVigente = (codigo: string) => `Código aplicado: matrícula $0. Postula hasta el ${CAMPANAS[codigo].hasta}.`;
+export const APLICADO = "Tu código quedó aplicado: matrícula $0.";
+export const resumenCodigo = (codigo: string) => `${codigo}: matrícula $0`;

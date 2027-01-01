@@ -82,7 +82,7 @@ import {
 import { notifyByEmail, sendConfirmationEmail, sendLearningEmail, sendPlanEmail } from "./notify";
 import { PREOCUPACIONES, planSchema } from "@shared/planFamilia";
 import { LIMITES, limitarPorIp, permitido } from "./limiteEnvios";
-import { CAMPANAS, MENSAJE_CODIGO, conMarca, estadoCodigo, marca, normalizarCodigo, sinMarca, usosDe } from "./codigoMatricula";
+import { APLICADO, MENSAJE_CODIGO, conMarca, estadoCodigo, marca, normalizarCodigo, resumenCodigo, sinMarca, textoVigente, usosDe } from "./codigoMatricula";
 import { activarMapa, cargarPreguntas, estadoContenido } from "./contenido";
 import { TIPO_ARCHIVO_PREGUNTAS } from "@shared/contenido";
 import { cronAutorizado, despacharNotificaciones, guardarPreferencias, leerPreferencias } from "./notificaciones";
@@ -393,7 +393,7 @@ export async function registerRoutes(
     let usados = 0;
     try { usados = await usosDe(codigo); } catch (e: any) { console.error("codigo: no se pudo contar:", e?.message || e); }
     const estado = estadoCodigo(codigo, usados);
-    res.json(estado === "vigente" ? { estado, hasta: CAMPANAS[codigo].hasta } : { estado, message: MENSAJE_CODIGO[estado] });
+    res.json({ estado, message: estado === "vigente" ? textoVigente(codigo) : MENSAJE_CODIGO[estado] });
   });
 
   app.post("/api/waitlist", limiteFormulario, async (req, res) => {
@@ -428,7 +428,7 @@ export async function registerRoutes(
       // volvía a postular (o probaba el formulario) no recibía nada y el equipo
       // tampoco se enteraba — con la pantalla de éxito igual mostrándose.
       const yaInscrito = existing.length > 0;
-      // Un código malo se avisa antes de guardar: la familia no debe creer que quedó con matrícula gratis.
+      // Un código malo se avisa antes de guardar: la familia no debe creer que quedó con el beneficio.
       // Quien ya lo usó puede reenviar aunque el código haya vencido.
       const yaConCodigo = !!codigo && !!existing[0]?.notes?.includes(marca(codigo));
       if (codigo && !yaConCodigo) {
@@ -456,15 +456,16 @@ export async function registerRoutes(
         Nombre: parsed.data.name,
         Correo: parsed.data.email,
         Nivel: parsed.data.levelInterest,
-        "Código": codigo ? `${codigo}: matrícula $0` : undefined,
+        "Código": codigo ? resumenCodigo(codigo) : undefined,
         "Selección de la familia": sinMarca(datos.notes),
         "Perfil Adaptativo": parsed.data.learningProfileInterest,
       });
-      await Promise.all([aviso, puedeConfirmar && sendConfirmationEmail(parsed.data.email, parsed.data.name || "", codigo)]);
+      await Promise.all([aviso, puedeConfirmar && sendConfirmationEmail(parsed.data.email, parsed.data.name || "", codigo && `${APLICADO} Código ${codigo}.`)]);
+      const aplicado = codigo ? APLICADO : undefined;
       if (yaInscrito) {
-        return res.status(200).json({ message: "Ya estabas en la lista", alreadySubscribed: true });
+        return res.status(200).json({ message: "Ya estabas en la lista", alreadySubscribed: true, aplicado });
       }
-      res.status(201).json({ message: "Listo, te avisamos apenas abramos inscripciones" });
+      res.status(201).json({ message: "Listo, te avisamos apenas abramos inscripciones", aplicado });
     } catch (error: any) {
       if (String(error?.message || "").includes("UNIQUE")) {
         return res.status(200).json({ message: "Ya estabas en la lista", alreadySubscribed: true });

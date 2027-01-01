@@ -349,6 +349,7 @@ function InscripcionForm() {
   const [autoriza, setAutoriza] = useState(false); // el apoyo es un dato de salud de un menor: pide permiso aparte
   const [recomienda] = useState(quienRecomienda);
   const [codigo, setCodigo] = useState("");
+  const [aplicado, setAplicado] = useState("");
   const [cod, setCod] = useState<{ de: string; ok: boolean; texto: string } | null>(null);
   const [revisado, setRevisado] = useState(false);
   const [st, setSt] = useState<"idle"|"loading"|"success"|"error"|"duplicate">("idle");
@@ -397,7 +398,7 @@ function InscripcionForm() {
     if (!de || cod?.de === de) return;
     try {
       const d = await (await fetch("/api/codigo", { method: "POST", signal: AbortSignal.timeout(10_000), headers: { "Content-Type": "application/json" }, body: JSON.stringify({ codigo: de }) })).json();
-      if (d.estado) setCod({ de, ok: d.estado === "vigente", texto: d.estado === "vigente" ? `Código aplicado: matrícula $0. Postula hasta el ${d.hasta}.` : d.message });
+      if (d.estado) setCod({ de, ok: d.estado === "vigente", texto: d.message });
     } catch { /* sin conexión: se revisa al enviar */ }
   };
 
@@ -424,6 +425,7 @@ function InscripcionForm() {
       const d = await res.json().catch(() => ({}));
       if (d.codigo) { setCod({ de: codigo.trim(), ok: false, texto: d.message }); setSt("idle"); formRef.current?.querySelector<HTMLInputElement>("#ins-codigo")?.focus(); return; }
       if (!res.ok) { setErr(d.message || "No pudimos enviar tu postulación. Intenta de nuevo."); setSt("error"); return; }
+      setAplicado(d.aplicado || "");
       setSt(d.alreadySubscribed ? "duplicate" : "success");
       medir("envia_formulario");
     } catch {
@@ -441,7 +443,7 @@ function InscripcionForm() {
     <div ref={recibido} tabIndex={-1} role="status" style={{ outline: "none", display: "flex", flexDirection: "column", gap: 16, padding: "40px 0" }}>
       <Check style={{ width: 32, height: 32, color: NAVY }} aria-hidden="true" />
       <p style={{ fontSize: 24, fontWeight: 600, margin: 0, color: NAVY }}>{st === "duplicate" ? "Ya tenemos tu inscripción." : "Inscripción recibida."}</p>
-      {codigo.trim() && <p style={{ fontSize: 18, fontWeight: 700, color: "#187676", margin: 0 }}>Tu código quedó aplicado: matrícula $0.</p>}
+      {aplicado && <p style={{ fontSize: 18, fontWeight: 700, color: "#187676", margin: 0 }}>{aplicado}</p>}
       <p style={{ fontSize: 16, color: TEXT, margin: 0 }}>Un asesor te contactará a la brevedad.</p>
       <a href="/vortice/demo" style={{ color: AZUL_TEXTO, fontWeight: 700, fontSize: 16, textUnderlineOffset: 4 }}>Mientras tanto, prueba la demo con tu hijo</a>
     </div>

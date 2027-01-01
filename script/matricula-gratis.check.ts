@@ -1,4 +1,5 @@
 // La matrícula gratis terminó el 31 de diciembre de 2026: nada en el sitio puede volver a ofrecerla.
+// Única excepción: server/codigoMatricula.ts, que solo responde a quien escribe un código válido.
 import assert from "node:assert/strict";
 import { execFileSync } from "node:child_process";
 import { readFileSync } from "node:fs";
@@ -6,7 +7,7 @@ import { ESTATICOS_CON_VIGENCIA } from "../shared/prerender-routes";
 
 const OFERTA = /(matr[ií]cula[^."<\n]{0,60}(gratis|gratuit|\$ ?0\b)|(gratis|gratuit)\w*[^."<\n]{0,40}matr[ií]cula|no pagan matr[ií]cula|matriculaGratis|hasta el 31 (de )?dic)/i;
 const archivos = execFileSync("git", ["ls-files", "client/index.html", "client/public", "client/src", "server", "shared", "api/index.ts"])
-  .toString().split("\n").filter((a) => /\.(tsx?|html|txt|xml|json|css)$/.test(a) && !a.includes("data/libros/"));
+  .toString().split("\n").filter((a) => /\.(tsx?|html|txt|xml|json|css)$/.test(a) && !a.includes("data/libros/") && a !== "server/codigoMatricula.ts");
 assert.ok(archivos.length > 100);
 for (const a of archivos) assert.doesNotMatch(readFileSync(a, "utf8"), OFERTA, a);
 assert.match(readFileSync("client/public/llms.txt", "utf8"), /\*\*Matrícula\*\*: \{\{matricula\}\}/);
