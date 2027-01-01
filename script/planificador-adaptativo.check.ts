@@ -7,6 +7,7 @@
 //    sin doble conteo, no-mutación verificada por huella SHA-256 de tablas antes/después de `/simular`,
 //    compatibilidad de `aplicableABrujula` con `POST /api/vortice/brujula/bloques`, y cero filtración E2.
 // Ejecutar: npx tsx script/planificador-adaptativo.check.ts (incluido en npm run check:vortice)
+import "./lib/relojAbril2027";
 import assert from "node:assert/strict";
 import { createHash } from "node:crypto";
 import fs from "node:fs";

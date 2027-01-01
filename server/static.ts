@@ -2,7 +2,6 @@ import express, { type Express } from "express";
 import fs from "fs";
 import path from "path";
 import { ESTATICOS_CON_VIGENCIA, PRERENDER_ROUTES, aligerarSnapshot, assetsTrasPintado, esRutaSpa, limpiarFallback, snapshotFile } from "../shared/prerender-routes";
-import { matriculaGratisVigente, vencerMatriculaGratis } from "../shared/precios";
 
 const ASSET_TAG = /<(?:script|link)\b[^>]*["']\/assets\/[^>]*>(?:\s*<\/script>)?/gi;
 const HEAD = /(<head[^>]*>)([\s\S]*?)(<\/head>)/i;
@@ -111,11 +110,10 @@ export function serveStatic(app: Express) {
     const archivo = path.resolve(prerenderDir, snapshotFile(ruta));
     if (!fs.existsSync(archivo) || !spaShellHtml) continue;
     const html = componer(spaShellHtml, aligerarSnapshot(fs.readFileSync(archivo, "utf-8")));
-    const vencido = vencerMatriculaGratis(html, Number.POSITIVE_INFINITY);
     app.get(ruta, (_req, res) => {
       res.setHeader("Cache-Control", "no-cache");
       res.setHeader("Speculation-Rules", '"/speculation-rules.json"');
-      res.type("html").send(matriculaGratisVigente() ? html : vencido);
+      res.type("html").send(html);
     });
   }
 
@@ -123,11 +121,10 @@ export function serveStatic(app: Express) {
     const archivo = path.resolve(distPath, archivoRel);
     if (!fs.existsSync(archivo)) continue;
     const texto = fs.readFileSync(archivo, "utf-8");
-    const vencido = vencerMatriculaGratis(texto, Number.POSITIVE_INFINITY);
     app.get(ruta, (_req, res) => {
       res.setHeader("Cache-Control", "no-cache");
       res.type(ruta.endsWith(".txt") ? "text/plain; charset=utf-8" : "html")
-        .send(matriculaGratisVigente() ? texto : vencido);
+        .send(texto);
     });
   }
 

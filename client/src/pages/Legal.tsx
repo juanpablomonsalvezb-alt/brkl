@@ -1,7 +1,6 @@
 import { Link } from "wouter";
 import { ArrowLeft } from "lucide-react";
 import { usePageMeta } from "@/lib/usePageMeta";
-import { matriculaGratisVigente } from "@shared/precios";
 
 const NAVY = "#003366";
 const GOLD = "#FFC548";
@@ -110,9 +109,7 @@ export function RefundPolicy() {
   return (
     <LegalPage title="Política de reembolso y cancelación" description="Condiciones de reserva de cupo, cancelación y reembolso en Barkley Online." updated="diciembre 2026">
       <P>
-        {matriculaGratisVigente()
-          ? "Matrícula $30.000, gratis si se inscriben hasta el 31 de diciembre del 2026."
-          : "Matrícula $30.000. Quienes se inscribieron hasta el 31 de diciembre de 2026 no pagan matrícula."} Puedes reservar tu cupo ahora y pagar a partir de febrero 2027 con pago anual, o desde marzo
+        Matrícula $30.000. Puedes reservar tu cupo ahora y pagar a partir de febrero 2027 con pago anual, o desde marzo
         en cuotas.
       </P>
       <H2>Cancelación antes de marzo</H2>

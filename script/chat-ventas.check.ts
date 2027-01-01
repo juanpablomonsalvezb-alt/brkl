@@ -4,10 +4,8 @@ process.env.GROQ_API_KEY = "prueba";
 const { correoEscrito, respuestaTramite, registerSalesChatRoutes, respuestaSinModelo } = await import("../server/salesChatRoutes");
 const { PRECIOS } = await import("../shared/precios");
 
-const antes = Date.parse("2026-12-31T12:00:00-03:00"), despues = Date.parse("2027-01-02T12:00:00-03:00");
-assert.ok(respuestaSinModelo("¿Cuánto cuesta?", antes).includes(PRECIOS.escolar));
-assert.match(respuestaSinModelo("precio", antes), /gratis/);
-assert.doesNotMatch(respuestaSinModelo("precio", despues), /gratis/);
+assert.ok(respuestaSinModelo("¿Cuánto cuesta?").includes(PRECIOS.escolar));
+assert.doesNotMatch(respuestaSinModelo("precio"), /gratis/);
 assert.match(respuestaSinModelo("¿Son reconocidos por el Mineduc?"), /tampoco/);
 assert.match(respuestaSinModelo("¿Qué pasa si reprueba?"), /no se repiten el mismo año/);
 assert.match(respuestaSinModelo("Quiero ver la plataforma"), /vortice\/demo/);

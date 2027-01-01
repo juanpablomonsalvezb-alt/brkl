@@ -2,7 +2,7 @@ import {
   Bot, ClipboardCheck, DoorOpen, Gift, LayoutDashboard, Lightbulb,
   LineChart, Route, ShieldCheck, UserRound, Users,
 } from "lucide-react";
-import { ESCOLAR_NUMEROS, PRECIOS, matriculaGratisVigente } from "@shared/precios";
+import { ESCOLAR_NUMEROS, PRECIOS } from "@shared/precios";
 import { PROMEDIO_APROBACION } from "@/components/paginas-confianza/datos-examenes";
 
 // Cuota mensual repartida en 30 días, redondeada a la centena.
@@ -130,14 +130,7 @@ export default function BloqueValor() {
           </div>
 
           <p className="bv-matricula">
-            {matriculaGratisVigente() ? (
-              <>
-                <strong>MATRÍCULA GRATIS</strong>
-                <span>Gratis si te inscribes hasta el 31 de diciembre. Desde el 1 de enero cuesta {PRECIOS.matricula}.</span>
-              </>
-            ) : (
-              <strong>Matrícula {PRECIOS.matricula}</strong>
-            )}
+            <strong>Matrícula {PRECIOS.matricula}</strong>
           </p>
 
           <a className="bv-prueba" href="/examenes-libres-y-resultados">
@@ -147,7 +140,7 @@ export default function BloqueValor() {
 
           <div className="bv-cta-caja">
             <a className="bv-cta" href="#inscripcion">
-              {matriculaGratisVigente() ? "Asegurar matrícula $0 →" : "Reservar cupo 2027 →"}
+              Reservar cupo 2027 →
             </a>
             <div className="bv-garantia">
               <ShieldCheck size={18} aria-hidden />

@@ -40,8 +40,6 @@ export const ESTATICOS_CON_VIGENCIA: Record<string, string> = {
 /** Shell del SPA sin la identidad de la portada (canónica, og:url, FAQ): sirve a rutas privadas y al 404. */
 export function limpiarFallback(html: string): string {
   return html
-    // El shell es estático: no puede vencer solo, así que no anuncia el plazo de la matrícula gratis.
-    .replace(/ \(gratis hasta el 31 de diciembre\)/g, "")
     .replace(/\s*<link rel="canonical"[^>]*>/i, "")
     .replace(/\s*<meta property="og:url"[^>]*>/i, "")
     .replace(/\s*<link rel="preload" as="image"[^>]*>/gi, "")

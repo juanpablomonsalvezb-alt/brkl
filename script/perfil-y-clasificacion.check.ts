@@ -2,6 +2,7 @@
 // clasificación funcional real de evaluaciones (0 = diagnóstico, 1..3 = proceso, 4 = módulo)
 // con compatibilidad histórica (P7) en progresión, almacenamiento, analítica y rutas HTTP.
 // Ejecutar: npm run check:vortice
+import "./lib/relojAbril2027";
 import assert from "node:assert/strict";
 import fs from "node:fs";
 import os from "node:os";
