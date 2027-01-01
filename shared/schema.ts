@@ -60,6 +60,7 @@ export const insertWaitlistSchema = z.object({
   levelInterest: z.string().trim().max(40).optional(),
   learningProfileInterest: z.enum(["tdah", "dislexia", "tea", "motor", "ambos", "ninguno"]).optional(),
   notes: z.string().trim().max(1000).optional(),
+  codigo: z.string().trim().max(40).optional(),
 });
 
 export type WaitlistSignup = typeof waitlistSignups.$inferSelect;

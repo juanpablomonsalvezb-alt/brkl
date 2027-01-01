@@ -348,6 +348,8 @@ function InscripcionForm() {
   const [learningProfile, setLearningProfile] = useState("");
   const [autoriza, setAutoriza] = useState(false); // el apoyo es un dato de salud de un menor: pide permiso aparte
   const [recomienda] = useState(quienRecomienda);
+  const [codigo, setCodigo] = useState("");
+  const [cod, setCod] = useState<{ de: string; ok: boolean; texto: string } | null>(null);
   const [revisado, setRevisado] = useState(false);
   const [st, setSt] = useState<"idle"|"loading"|"success"|"error"|"duplicate">("idle");
   const [err, setErr] = useState("");
@@ -390,6 +392,15 @@ function InscripcionForm() {
     medir("empieza_formulario");
   };
 
+  const revisarCodigo = async () => {
+    const de = codigo.trim();
+    if (!de || cod?.de === de) return;
+    try {
+      const d = await (await fetch("/api/codigo", { method: "POST", signal: AbortSignal.timeout(10_000), headers: { "Content-Type": "application/json" }, body: JSON.stringify({ codigo: de }) })).json();
+      if (d.estado) setCod({ de, ok: d.estado === "vigente", texto: d.estado === "vigente" ? `Código aplicado: matrícula $0. Postula hasta el ${d.hasta}.` : d.message });
+    } catch { /* sin conexión: se revisa al enviar */ }
+  };
+
   const faltaNombre = name.trim().length < 2;
   const faltaCorreo = !/^\S+@\S+\.\S+$/.test(email.trim());
   const faltaPermiso = learningProfile !== "" && !autoriza;
@@ -409,8 +420,9 @@ function InscripcionForm() {
     const corte = new AbortController();
     const reloj = setTimeout(() => corte.abort(), 25_000);
     try {
-      const res = await fetch("/api/waitlist", { method: "POST", signal: corte.signal, headers: { "Content-Type": "application/json" }, body: JSON.stringify({ email: email.trim(), name: name.trim(), levelInterest: level||undefined, notes: [paes?.resumen, recomienda && `Recomendada por: ${recomienda}`].filter(Boolean).join("\n") || undefined, learningProfileInterest: learningProfile||undefined, cohortYear: "2027" }) });
+      const res = await fetch("/api/waitlist", { method: "POST", signal: corte.signal, headers: { "Content-Type": "application/json" }, body: JSON.stringify({ email: email.trim(), name: name.trim(), levelInterest: level||undefined, notes: [paes?.resumen, recomienda && `Recomendada por: ${recomienda}`].filter(Boolean).join("\n") || undefined, learningProfileInterest: learningProfile||undefined, codigo: codigo.trim()||undefined, cohortYear: "2027" }) });
       const d = await res.json().catch(() => ({}));
+      if (d.codigo) { setCod({ de: codigo.trim(), ok: false, texto: d.message }); setSt("idle"); formRef.current?.querySelector<HTMLInputElement>("#ins-codigo")?.focus(); return; }
       if (!res.ok) { setErr(d.message || "No pudimos enviar tu postulación. Intenta de nuevo."); setSt("error"); return; }
       setSt(d.alreadySubscribed ? "duplicate" : "success");
       medir("envia_formulario");
@@ -429,6 +441,7 @@ function InscripcionForm() {
     <div ref={recibido} tabIndex={-1} role="status" style={{ outline: "none", display: "flex", flexDirection: "column", gap: 16, padding: "40px 0" }}>
       <Check style={{ width: 32, height: 32, color: NAVY }} aria-hidden="true" />
       <p style={{ fontSize: 24, fontWeight: 600, margin: 0, color: NAVY }}>{st === "duplicate" ? "Ya tenemos tu inscripción." : "Inscripción recibida."}</p>
+      {codigo.trim() && <p style={{ fontSize: 18, fontWeight: 700, color: "#187676", margin: 0 }}>Tu código quedó aplicado: matrícula $0.</p>}
       <p style={{ fontSize: 16, color: TEXT, margin: 0 }}>Un asesor te contactará a la brevedad.</p>
       <a href="/vortice/demo" style={{ color: AZUL_TEXTO, fontWeight: 700, fontSize: 16, textUnderlineOffset: 4 }}>Mientras tanto, prueba la demo con tu hijo</a>
     </div>
@@ -463,6 +476,13 @@ function InscripcionForm() {
         <input id="ins-correo" type="email" value={email} onChange={(e) => setEmail(e.target.value)} autoComplete="email" maxLength={200}
           aria-invalid={revisado && faltaCorreo} aria-describedby={revisado && faltaCorreo ? "ins-correo-error" : undefined} data-testid="input-email" />
         {revisado && faltaCorreo && <p id="ins-correo-error" className="ins-error">Escribe un correo válido, como nombre@correo.cl.</p>}
+      </div>
+
+      <div>
+        <label htmlFor="ins-codigo">¿Tienes un código? <span style={{ fontWeight: 400 }}>Es opcional</span></label>
+        <input id="ins-codigo" value={codigo} onChange={(e) => { setCodigo(e.target.value.toUpperCase()); setCod(null); }} onBlur={revisarCodigo} autoComplete="off" autoCapitalize="characters" spellCheck={false} maxLength={20}
+          aria-invalid={cod?.ok === false} aria-describedby="ins-codigo-estado" data-testid="input-codigo" />
+        <p id="ins-codigo-estado" role="status" className={cod?.ok === false ? "ins-error" : undefined} style={cod?.ok ? { margin: "8px 0 0", fontWeight: 700, color: "#187676" } : cod ? undefined : { margin: 0 }}>{cod?.texto}</p>
       </div>
 
       <details>

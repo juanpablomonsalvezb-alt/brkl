@@ -58,7 +58,7 @@ export async function notifyByEmail(subject: string, rows: Record<string, string
 // Confirmación al propio apoderado/estudiante que llenó el formulario — distinto
 // del aviso interno de arriba (que va al admin). Sin esto, el usuario no tiene
 // ninguna señal de que su inscripción se recibió salvo la pantalla de éxito.
-export async function sendConfirmationEmail(to: string, name: string) {
+export async function sendConfirmationEmail(to: string, name: string, codigo = "") {
   const apiKey = process.env.RESEND_API_KEY?.trim();
   if (!apiKey || !to) return;
 
@@ -66,6 +66,7 @@ export async function sendConfirmationEmail(to: string, name: string) {
     <div style="font-family: sans-serif; max-width: 600px; margin: 0 auto; color: #3a3a3a; line-height: 1.6;">
       <h2 style="color: #003366;">¡Hola${name ? `, ${esc(name)}` : ""}!</h2>
       <p>Qué alegría tenerte con nosotros. Tu inscripción a Barkley Online quedó <strong>confirmada</strong> — diste el primer paso hacia un año escolar distinto, a tu propio ritmo, sin clases en vivo, sin horarios que te aprieten.</p>
+      ${codigo ? `<p style="background:#eef6f5;border-left:4px solid #187676;padding:14px 16px"><strong>Tu código ${esc(codigo)} quedó aplicado: matrícula $0.</strong> Guarda este correo como comprobante.</p>` : ""}
       <p>No necesitas pagar nada hoy. El pago anual se hace a partir de <strong>febrero 2027</strong> y, si eliges cuotas, la primera es en <strong>marzo</strong>.</p>
       <p>Mientras se acerca el inicio, queremos que estés cerca de nosotros. Síguenos en <a href="https://www.instagram.com/ibarkley.cl" style="color: #003366;">Instagram</a> y <a href="https://www.tiktok.com/@barkleyonline" style="color: #003366;">TikTok</a> — ahí vamos a ir compartiendo novedades, contenido y todo lo que necesitas saber antes de que arranque el año. Revísalas seguido, así no te pierdes nada.</p>
       <p>Si tienes cualquier duda o consulta en el camino, escríbenos directo a <a href="mailto:admisiones@barkleyinstituto.cl" style="color: #003366;">admisiones@barkleyinstituto.cl</a> — estamos para ayudarte.</p>

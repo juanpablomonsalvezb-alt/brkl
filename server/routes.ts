@@ -82,6 +82,7 @@ import {
 import { notifyByEmail, sendConfirmationEmail, sendLearningEmail, sendPlanEmail } from "./notify";
 import { PREOCUPACIONES, planSchema } from "@shared/planFamilia";
 import { LIMITES, limitarPorIp, permitido } from "./limiteEnvios";
+import { CAMPANAS, MENSAJE_CODIGO, conMarca, estadoCodigo, marca, normalizarCodigo, sinMarca, usosDe } from "./codigoMatricula";
 import { activarMapa, cargarPreguntas, estadoContenido } from "./contenido";
 import { TIPO_ARCHIVO_PREGUNTAS } from "@shared/contenido";
 import { cronAutorizado, despacharNotificaciones, guardarPreferencias, leerPreferencias } from "./notificaciones";
@@ -386,6 +387,15 @@ export async function registerRoutes(
   // Un solo cupo por IP para los tres formularios (inscripción, consulta y reserva).
   const limiteFormulario = limitarPorIp(dbClient, LIMITES.formulario);
 
+  // Revisa un código de matrícula sin gastarlo.
+  app.post("/api/codigo", limitarPorIp(dbClient, LIMITES.codigo), async (req, res) => {
+    const codigo = normalizarCodigo(req.body?.codigo);
+    let usados = 0;
+    try { usados = await usosDe(codigo); } catch (e: any) { console.error("codigo: no se pudo contar:", e?.message || e); }
+    const estado = estadoCodigo(codigo, usados);
+    res.json(estado === "vigente" ? { estado, hasta: CAMPANAS[codigo].hasta } : { estado, message: MENSAJE_CODIGO[estado] });
+  });
+
   app.post("/api/waitlist", limiteFormulario, async (req, res) => {
     try {
       const parsed = insertWaitlistSchema.safeParse(req.body);
@@ -397,13 +407,18 @@ export async function registerRoutes(
       // equipo la anote a mano, y la familia ve la pantalla de éxito. Antes esto
       // devolvía 500 y el formulario de inscripción dejaba de funcionar por completo.
       let bdDisponible = true;
-      let existing: { id: string | number }[] = [];
+      const { codigo: escrito, ...datos } = parsed.data;
+      datos.notes = sinMarca(datos.notes) || undefined;
+      const codigo = normalizarCodigo(escrito);
+      let existing: { id: string; notes: string | null }[] = [];
+      let usados = 0;
       try {
         existing = await db
-          .select({ id: waitlistSignups.id })
+          .select({ id: waitlistSignups.id, notes: waitlistSignups.notes })
           .from(waitlistSignups)
           .where(eq(waitlistSignups.email, parsed.data.email))
           .limit(1);
+        if (codigo) usados = await usosDe(codigo);
       } catch (e: any) {
         bdDisponible = false;
         console.error("waitlist: base no disponible al consultar; se continúa solo con correo:", e?.message || e);
@@ -413,9 +428,18 @@ export async function registerRoutes(
       // volvía a postular (o probaba el formulario) no recibía nada y el equipo
       // tampoco se enteraba — con la pantalla de éxito igual mostrándose.
       const yaInscrito = existing.length > 0;
-      if (!yaInscrito && bdDisponible) {
+      // Un código malo se avisa antes de guardar: la familia no debe creer que quedó con matrícula gratis.
+      // Quien ya lo usó puede reenviar aunque el código haya vencido.
+      const yaConCodigo = !!codigo && !!existing[0]?.notes?.includes(marca(codigo));
+      if (codigo && !yaConCodigo) {
+        const estado = estadoCodigo(codigo, usados);
+        if (estado !== "vigente") return res.status(409).json({ message: MENSAJE_CODIGO[estado], codigo: estado });
+      }
+      if (codigo) datos.notes = conMarca(datos.notes, codigo);
+      if (bdDisponible && (!yaInscrito || (codigo && !yaConCodigo))) {
         try {
-          await db.insert(waitlistSignups).values(parsed.data);
+          if (yaInscrito) await db.update(waitlistSignups).set({ notes: conMarca(existing[0].notes, codigo) }).where(eq(waitlistSignups.id, existing[0].id));
+          else await db.insert(waitlistSignups).values(datos);
         } catch (e: any) {
           if (String(e?.message || "").includes("UNIQUE")) throw e;
           bdDisponible = false;
@@ -432,10 +456,11 @@ export async function registerRoutes(
         Nombre: parsed.data.name,
         Correo: parsed.data.email,
         Nivel: parsed.data.levelInterest,
-        "Selección de la familia": parsed.data.notes,
+        "Código": codigo ? `${codigo}: matrícula $0` : undefined,
+        "Selección de la familia": sinMarca(datos.notes),
         "Perfil Adaptativo": parsed.data.learningProfileInterest,
       });
-      await Promise.all([aviso, puedeConfirmar && sendConfirmationEmail(parsed.data.email, parsed.data.name || "")]);
+      await Promise.all([aviso, puedeConfirmar && sendConfirmationEmail(parsed.data.email, parsed.data.name || "", codigo)]);
       if (yaInscrito) {
         return res.status(200).json({ message: "Ya estabas en la lista", alreadySubscribed: true });
       }
