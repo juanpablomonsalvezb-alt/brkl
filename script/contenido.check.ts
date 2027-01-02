@@ -80,6 +80,8 @@ async function main() {
   const mat = estado.find((e) => e.asignatura === "matematica")!;
   assert.deepEqual([mat.preguntas, mat.conDiez, mat.lecciones], [12, 1, oas.length]);
   assert.equal(estado.find((e) => e.asignatura === "ciencias-naturales")!.preguntas, 0);
+  // El detalle por lección cuadra con los totales de la asignatura.
+  for (const e of estado) assert.deepEqual([e.detalle.length, e.detalle.filter((l) => l.video).length, e.detalle.filter((l) => l.podcast).length, e.detalle.filter((l) => l.infografia).length, e.detalle.filter((l) => l.preguntas).length], [e.lecciones, e.video, e.podcast, e.infografia, e.conDiez]);
 
   // Lo cargado llega al estudiante: autonomía con diez, ensayo con nota y enlace a la lección.
   assert.ok((await cargarAutonomia(client, { userId: "est", oaId: oas[0], perfil: "regular" })).ok);

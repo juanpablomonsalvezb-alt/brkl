@@ -1,0 +1,19 @@
+/* Tabla de avance de contenidos (administración). */
+.av-marco { position: relative; overflow-x: auto; border: 1px solid var(--vx-line); border-radius: 12px; background: #fff; }
+.av-tabla { width: 100%; min-width: 740px; border-collapse: collapse; text-align: left; font-size: 15px; }
+.av-tabla th, .av-tabla td { padding: 9px 12px; border-bottom: 1px solid var(--vx-line); font-weight: 400; vertical-align: middle; }
+.av-tabla thead th { font-weight: 600; white-space: nowrap; }
+.av-tabla tbody tr:last-child > * { border-bottom: 0; }
+.av-tabla th:first-child { position: sticky; left: 0; background: #fff; min-width: 120px; }
+.av-tabla td { width: 11.5%; }
+.av-tabla th button { font: inherit; text-decoration: underline; text-underline-offset: 3px; min-height: 28px; white-space: nowrap; cursor: pointer; }
+.av-tabla tr.av-elegido > *, .av-tabla tr.av-asignatura > *, .av-tabla tr.av-elegido > th:first-child, .av-tabla tr.av-asignatura > th:first-child { background: #eef5f0; }
+.av-elegido button, .av-asignatura th { font-weight: 700; }
+.av-barra { display: block; height: 8px; border-radius: 4px; background: #e3e1d8; overflow: hidden; }
+.av-barra i { display: block; height: 100%; background: #2c7a56; }
+.av-n { display: block; margin-top: 3px; font-size: 13px; white-space: nowrap; }
+.av-detalle thead th:not(:first-child), .av-detalle tbody tr:not(.av-asignatura) td { text-align: center; }
+.av-si, .av-no { display: inline-grid; place-items: center; width: 28px; height: 28px; border-radius: 7px; font-weight: 700; }
+.av-si { background: #d5eedf; color: #17603f; }
+.av-no { background: #fbe3dd; color: #a3311a; }
+@media (max-width: 640px) { .av-detalle th:first-child { min-width: 168px; max-width: 168px; } }

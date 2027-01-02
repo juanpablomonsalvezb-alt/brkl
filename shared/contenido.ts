@@ -1,3 +1,16 @@
+/** Qué piezas tiene una lección, para la tabla de avance. */
+export interface AvanceLeccion {
+  oaId: string;
+  titulo: string;
+  modulo: string;
+  video: boolean;
+  podcast: boolean;
+  infografia: boolean;
+  presentacion: boolean;
+  /** Diez preguntas de práctica o más. */
+  preguntas: boolean;
+}
+
 export interface AsignaturaContenido {
   curso: string;
   nombreCurso: string;
@@ -14,6 +27,8 @@ export interface AsignaturaContenido {
   enMapa: number;
   /** Palabras con definición: las de las lecciones más las cargadas. Con ellas se arman los juegos. */
   palabras: number;
+  /** Cada lección, en el orden del Aula. */
+  detalle: AvanceLeccion[];
 }
 
 export type RevisionPreguntas =

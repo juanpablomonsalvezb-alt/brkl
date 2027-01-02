@@ -51,12 +51,15 @@ export async function estadoContenido(c: Lector): Promise<AsignaturaContenido[]>
     SELECT ls.level_id AS curso, l.name AS nombre_curso, s.slug AS asignatura, s.name AS nombre_asignatura,
       COUNT(x.oa_id) AS lecciones, COALESCE(SUM(x.video), 0) AS video, COALESCE(SUM(x.podcast), 0) AS podcast,
       COALESCE(SUM(x.infografia), 0) AS infografia, COALESCE(SUM(x.preguntas), 0) AS preguntas,
-      COALESCE(SUM(x.preguntas >= 10), 0) AS con_diez, COALESCE(SUM(x.en_mapa), 0) AS en_mapa, COALESCE(SUM(x.palabras), 0) AS palabras
+      COALESCE(SUM(x.preguntas >= 10), 0) AS con_diez, COALESCE(SUM(x.en_mapa), 0) AS en_mapa, COALESCE(SUM(x.palabras), 0) AS palabras,
+      json_group_array(json_array(x.sort_order, x.oa_id, x.titulo, x.modulo, x.video, x.podcast, x.infografia, x.presentacion, x.preguntas >= 10)) AS detalle
     FROM level_subjects ls
     JOIN levels l ON l.id = ls.level_id
     JOIN subjects s ON s.id = ls.subject_id
     JOIN (
-      SELECT ul.oa_id, ul.level_subject_id,
+      SELECT ul.oa_id, ul.level_subject_id, ul.sort_order,
+        json_extract(payload_json, '$.titulo') AS titulo, json_extract(payload_json, '$.modulo') AS modulo,
+        json_extract(payload_json, '$.puertas.presentacion.mediaUrl') IS NOT NULL AS presentacion,
         COALESCE(json_array_length(payload_json, '$.vocabulario'), 0)
           + COALESCE((SELECT json_array_length(w.words_json) FROM lesson_game_words w WHERE w.oa_id = ul.oa_id), 0) AS palabras,
         COALESCE(json_extract(payload_json, '$.puertas.video.mediaUrl'), json_extract(payload_json, '$.puertas.video.videos[0].url')) IS NOT NULL AS video,
@@ -77,6 +80,11 @@ export async function estadoContenido(c: Lector): Promise<AsignaturaContenido[]>
     asignatura: String(r.asignatura), nombreAsignatura: String(r.nombre_asignatura),
     lecciones: Number(r.lecciones), video: Number(r.video), podcast: Number(r.podcast),
     infografia: Number(r.infografia), preguntas: Number(r.preguntas), conDiez: Number(r.con_diez), enMapa: Number(r.en_mapa), palabras: Number(r.palabras),
+    detalle: (JSON.parse(String(r.detalle)) as [number, string, string, string, number, number, number, number, number][])
+      .sort((a, b) => a[0] - b[0])
+      .map(([, oaId, titulo, modulo, video, podcast, infografia, presentacion, diez]) => ({
+        oaId, titulo, modulo, video: !!video, podcast: !!podcast, infografia: !!infografia, presentacion: !!presentacion, preguntas: !!diez,
+      })),
   }));
 }
 
