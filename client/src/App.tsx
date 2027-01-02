@@ -102,6 +102,7 @@ const PaesAdmin = lazy(() => import("@/pages/PaesAdmin"));
 const ReservationsAdmin = lazy(() => import("@/pages/ReservationsAdmin"));
 const AcademicCopilot = lazy(() => import("@/pages/AcademicCopilot"));
 const SalesChatbot = lazy(() => import("@/components/SalesChatbot"));
+const PlanHijo = lazy(() => import("@/pages/PlanHijo"));
 const PaymentResult = lazy(() => import("@/pages/PaymentResult"));
 
 function SmoothScroll() {
@@ -133,7 +134,7 @@ function SmoothScroll() {
 const CON_CHAT = new Set([
   "/prepara-tus-examenes", "/neurodivergentes", "/sin-limites", "/asi-trabajamos", "/adulto-acompanante",
   "/asi-esta-construido", "/todo-incluido", "/herramientas-de-estudio", "/preguntas-frecuentes",
-  "/examenes-libres-y-resultados", "/por-que-barkley", "/electivos",
+  "/examenes-libres-y-resultados", "/por-que-barkley", "/electivos", "/plan",
 ]);
 
 function ChatPublico() {
@@ -164,6 +165,7 @@ function Router() {
       <Route path="/herramientas-de-estudio">{() => <PorDentro ruta="/herramientas-de-estudio" />}</Route>
       <Route path="/preguntas-frecuentes" component={PreguntasFrecuentes} />
       <Route path="/examenes-libres-y-resultados" component={ExamenesLibresResultados} />
+      <Route path="/plan" component={PlanHijo} />
       <Route path="/por-que-barkley" component={PorQueBarkley} />
       <Route path="/electivos" component={Electivos} />
       <Route path="/dashboard" component={Dashboard} />

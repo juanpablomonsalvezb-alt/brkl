@@ -258,6 +258,10 @@
       "destination": "/api/handler.js"
     },
     {
+      "source": "/plan",
+      "destination": "/api/handler.js"
+    },
+    {
       "source": "/prepara-tus-examenes",
       "destination": "/api/handler.js"
     },
