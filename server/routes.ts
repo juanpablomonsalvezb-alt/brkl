@@ -82,7 +82,7 @@ import {
 import { notifyByEmail, sendConfirmationEmail, sendLearningEmail, sendPlanEmail } from "./notify";
 import { PREOCUPACIONES, planSchema } from "@shared/planFamilia";
 import { LIMITES, limitarPorIp, permitido } from "./limiteEnvios";
-import { APLICADO, MENSAJE_CODIGO, conMarca, estadoCodigo, marca, normalizarCodigo, resumenCodigo, sinMarca, textoVigente, usosDe } from "./codigoMatricula";
+import { APLICADO, MENSAJE_CODIGO, conMarca, estadoCodigo, marca, normalizarCodigo, resumenCodigo, sinMarca, textoVigente } from "./codigoMatricula";
 import { activarMapa, cargarPreguntas, estadoContenido } from "./contenido";
 import { TIPO_ARCHIVO_PREGUNTAS } from "@shared/contenido";
 import { cronAutorizado, despacharNotificaciones, guardarPreferencias, leerPreferencias } from "./notificaciones";
@@ -388,11 +388,9 @@ export async function registerRoutes(
   const limiteFormulario = limitarPorIp(dbClient, LIMITES.formulario);
 
   // Revisa un código de matrícula sin gastarlo.
-  app.post("/api/codigo", limitarPorIp(dbClient, LIMITES.codigo), async (req, res) => {
+  app.post("/api/codigo", limitarPorIp(dbClient, LIMITES.codigo), (req, res) => {
     const codigo = normalizarCodigo(req.body?.codigo);
-    let usados = 0;
-    try { usados = await usosDe(codigo); } catch (e: any) { console.error("codigo: no se pudo contar:", e?.message || e); }
-    const estado = estadoCodigo(codigo, usados);
+    const estado = estadoCodigo(codigo);
     res.json({ estado, message: estado === "vigente" ? textoVigente(codigo) : MENSAJE_CODIGO[estado] });
   });
 
@@ -411,14 +409,12 @@ export async function registerRoutes(
       datos.notes = sinMarca(datos.notes) || undefined;
       const codigo = normalizarCodigo(escrito);
       let existing: { id: string; notes: string | null }[] = [];
-      let usados = 0;
       try {
         existing = await db
           .select({ id: waitlistSignups.id, notes: waitlistSignups.notes })
           .from(waitlistSignups)
           .where(eq(waitlistSignups.email, parsed.data.email))
           .limit(1);
-        if (codigo) usados = await usosDe(codigo);
       } catch (e: any) {
         bdDisponible = false;
         console.error("waitlist: base no disponible al consultar; se continúa solo con correo:", e?.message || e);
@@ -432,7 +428,7 @@ export async function registerRoutes(
       // Quien ya lo usó puede reenviar aunque el código haya vencido.
       const yaConCodigo = !!codigo && !!existing[0]?.notes?.includes(marca(codigo));
       if (codigo && !yaConCodigo) {
-        const estado = estadoCodigo(codigo, usados);
+        const estado = estadoCodigo(codigo);
         if (estado !== "vigente") return res.status(409).json({ message: MENSAJE_CODIGO[estado], codigo: estado });
       }
       if (codigo) datos.notes = conMarca(datos.notes, codigo);
