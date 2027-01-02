@@ -1,10 +1,14 @@
 import { Fragment, useState } from "react";
 import type { AsignaturaContenido, AvanceLeccion } from "@shared/contenido";
+import { tieneCapituloEditorial } from "@/data/libros/registroLibros";
 import "./avance-contenido.css";
 
 const PIEZAS = [
-  ["video", "Video"], ["podcast", "Podcast"], ["infografia", "Infografía"], ["presentacion", "Presentación"], ["preguntas", "10 preguntas"],
-] as const satisfies readonly (readonly [keyof AvanceLeccion, string])[];
+  ["guia", "Guía"], ["video", "Video"], ["podcast", "Podcast"], ["infografia", "Infografía"], ["presentacion", "Presentación"], ["preguntas", "10 preguntas"],
+] as const satisfies readonly (readonly [keyof AvanceLeccion | "guia", string])[];
+
+// Las guías viven en el sitio y no en la base: se consultan en su propio registro.
+const tiene = (l: AvanceLeccion, k: (typeof PIEZAS)[number][0]) => (k === "guia" ? tieneCapituloEditorial(l.oaId) : l[k]);
 
 /** Tablero de avance: todos los cursos arriba; al elegir uno, qué pieza tiene y cuál le falta a cada lección. */
 export default function AvanceContenido({ filas }: { filas: AsignaturaContenido[] }) {
@@ -13,7 +17,7 @@ export default function AvanceContenido({ filas }: { filas: AsignaturaContenido[
   const [soloFaltan, setSoloFaltan] = useState(false);
   const elegido = cursos.some(([id]) => id === curso) ? curso : cursos[0][0];
   const de = (id: string) => filas.filter((f) => f.curso === id);
-  const incompleta = (l: AvanceLeccion) => PIEZAS.some(([k]) => !l[k]);
+  const incompleta = (l: AvanceLeccion) => PIEZAS.some(([k]) => !tiene(l, k));
 
   const elegir = (id: string) => {
     setCurso(id);
@@ -22,7 +26,7 @@ export default function AvanceContenido({ filas }: { filas: AsignaturaContenido[
   };
 
   const barras = (lecciones: AvanceLeccion[]) => PIEZAS.map(([k, nombre]) => {
-    const n = lecciones.filter((l) => l[k]).length;
+    const n = lecciones.filter((l) => tiene(l, k)).length;
     return (
       <td key={k} data-t={nombre}>
         <span className="av-barra" aria-hidden="true"><i style={{ width: `${(100 * n) / lecciones.length}%` }} /></span>
@@ -70,7 +74,7 @@ export default function AvanceContenido({ filas }: { filas: AsignaturaContenido[
                       <tr key={l.oaId}>
                         <th scope="row">{f.detalle.indexOf(l) + 1}. {l.titulo}</th>
                         {PIEZAS.map(([k]) => (
-                          <td key={k}><span className={l[k] ? "av-si" : "av-no"}><span aria-hidden="true">{l[k] ? "✓" : "✗"}</span><span className="sr-only">{l[k] ? "Tiene" : "Falta"}</span></span></td>
+                          <td key={k}>{tiene(l, k) ? <span className="av-si"><span aria-hidden="true">✓</span><span className="sr-only">Tiene</span></span> : <span className="av-no"><span aria-hidden="true">✗</span><span className="sr-only">Falta</span></span>}</td>
                         ))}
                       </tr>
                     ))}
