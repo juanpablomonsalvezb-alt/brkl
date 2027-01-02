@@ -171,6 +171,203 @@
       }
     },
     {
+      "libroId": "his-5b-mineduc-2026",
+      "asignaturaSlug": "historia",
+      "titulo": "Texto del Estudiante · Historia, Geografía y Ciencias Sociales 5.º Básico",
+      "codigoMineduc": "HISSM26E5B",
+      "editorial": "Edición especial MINEDUC (SM)",
+      "pdfUrl": "https://pub-ad4fc10b506e4a40b982c72a01c4b1d2.r2.dev/libros-mineduc/5b/HISSM26E5B.pdf",
+      "enlaceOficial": "https://www.curriculumnacional.cl/recursos/historia-geografia-ciencias-sociales-5-basico-texto-estudiante",
+      "paginasTotales": 204,
+      "paginasImpresas": 200,
+      "desfase": 2,
+      "unidades": [
+        {
+          "titulo": "Unidad 1 · El territorio chileno y sus características",
+          "desde": 6,
+          "hasta": 61
+        },
+        {
+          "titulo": "Unidad 2 · Expansión y dominio europeo en América",
+          "desde": 62,
+          "hasta": 105
+        },
+        {
+          "titulo": "Unidad 3 · La Colonia",
+          "desde": 106,
+          "hasta": 147
+        },
+        {
+          "titulo": "Unidad 4 · Derechos, deberes y participación",
+          "desde": 148,
+          "hasta": 187
+        },
+        {
+          "titulo": "Glosario, bibliografía y atlas",
+          "desde": 188,
+          "hasta": 200
+        }
+      ],
+      "oas": {
+        "his-5b-oa9": {
+          "desde": 10,
+          "hasta": 29,
+          "unidad": "Unidad 1 · El territorio chileno y sus características",
+          "leccion": "Lección 1 · Las zonas naturales de Chile",
+          "subtemas": [
+            {
+              "titulo": "Describir paisajes y orientarse en el espacio",
+              "pagina": 10
+            },
+            {
+              "titulo": "Norte Grande y Norte Chico",
+              "pagina": 16
+            },
+            {
+              "titulo": "Zona Central, Sur y Austral",
+              "pagina": 22
+            },
+            {
+              "titulo": "Evaluación",
+              "pagina": 28
+            }
+          ]
+        },
+        "his-5b-oa10": {
+          "desde": 36,
+          "hasta": 45,
+          "unidad": "Unidad 1 · El territorio chileno y sus características",
+          "leccion": "Lección 2 · Recursos naturales de Chile",
+          "subtemas": [
+            {
+              "titulo": "Los recursos naturales de Chile",
+              "pagina": 36
+            },
+            {
+              "titulo": "El desarrollo sostenible",
+              "pagina": 42
+            }
+          ]
+        },
+        "his-5b-oa2": {
+          "desde": 66,
+          "hasta": 85,
+          "unidad": "Unidad 2 · Expansión y dominio europeo en América",
+          "leccion": "Lección 1 · El encuentro de dos mundos: exploración y conquista",
+          "subtemas": [
+            {
+              "titulo": "Los viajes de exploración",
+              "pagina": 66
+            },
+            {
+              "titulo": "La empresa de conquista y el rol de la Iglesia",
+              "pagina": 74
+            },
+            {
+              "titulo": "La conquista de América y de Chile",
+              "pagina": 76
+            },
+            {
+              "titulo": "Una nueva sociedad",
+              "pagina": 80
+            }
+          ]
+        },
+        "his-5b-oa3": {
+          "desde": 86,
+          "hasta": 101,
+          "unidad": "Unidad 2 · Expansión y dominio europeo en América",
+          "leccion": "Lección 2 · Tras la conquista de América",
+          "subtemas": [
+            {
+              "titulo": "El choque cultural y la catástrofe demográfica",
+              "pagina": 86
+            },
+            {
+              "titulo": "Nueva economía e intercambios",
+              "pagina": 90
+            },
+            {
+              "titulo": "Consecuencias para los pueblos indígenas",
+              "pagina": 94
+            }
+          ]
+        },
+        "his-5b-oa6": {
+          "desde": 110,
+          "hasta": 127,
+          "unidad": "Unidad 3 · La Colonia",
+          "leccion": "Lección 1 · La Colonia",
+          "subtemas": [
+            {
+              "titulo": "Dependencia de las colonias y rol de la Iglesia",
+              "pagina": 110
+            },
+            {
+              "titulo": "La sociedad y la vida colonial en Chile",
+              "pagina": 118
+            },
+            {
+              "titulo": "El legado colonial",
+              "pagina": 124
+            }
+          ]
+        },
+        "his-5b-oa7": {
+          "desde": 128,
+          "hasta": 143,
+          "unidad": "Unidad 3 · La Colonia",
+          "leccion": "Lección 2 · Relaciones hispano-mapuche",
+          "subtemas": [
+            {
+              "titulo": "La frontera y la vida fronteriza",
+              "pagina": 128
+            },
+            {
+              "titulo": "Sistemas de trabajo indígena durante la Colonia",
+              "pagina": 134
+            },
+            {
+              "titulo": "Los parlamentos",
+              "pagina": 136
+            }
+          ]
+        },
+        "his-5b-oa13": {
+          "desde": 152,
+          "hasta": 163,
+          "unidad": "Unidad 4 · Derechos, deberes y participación",
+          "leccion": "Lección 1 · Los derechos",
+          "subtemas": [
+            {
+              "titulo": "Los derechos en acuerdos y normas",
+              "pagina": 152
+            },
+            {
+              "titulo": "Derechos de grupos de especial protección",
+              "pagina": 158
+            }
+          ]
+        },
+        "his-5b-oa14": {
+          "desde": 164,
+          "hasta": 183,
+          "unidad": "Unidad 4 · Derechos, deberes y participación",
+          "leccion": "Lecciones 2 y 3 · Derechos, deberes y participación",
+          "subtemas": [
+            {
+              "titulo": "Derechos, deberes y responsabilidades",
+              "pagina": 164
+            },
+            {
+              "titulo": "La participación en nuestra comunidad",
+              "pagina": 174
+            }
+          ]
+        }
+      }
+    },
+    {
       "libroId": "ing-5b-mineduc-2026",
       "asignaturaSlug": "ingles",
       "titulo": "Student's Book · English 5.º Básico",
@@ -338,6 +535,159 @@
             {
               "titulo": "Project & Visual Synthesis",
               "pagina": 108
+            }
+          ]
+        }
+      }
+    },
+    {
+      "libroId": "len-5b-mineduc-2026",
+      "asignaturaSlug": "lenguaje",
+      "titulo": "Texto del Estudiante · Lenguaje y Comunicación 5.º Básico",
+      "codigoMineduc": "LYCSM26E5B",
+      "editorial": "Edición especial MINEDUC (SM)",
+      "pdfUrl": "https://pub-ad4fc10b506e4a40b982c72a01c4b1d2.r2.dev/libros-mineduc/5b/LYCSM26E5B.pdf",
+      "enlaceOficial": "https://www.curriculumnacional.cl/recursos/lenguaje-comunicacion-5o-basico-texto-estudiante",
+      "paginasTotales": 244,
+      "paginasImpresas": 240,
+      "desfase": 2,
+      "unidades": [
+        {
+          "titulo": "Unidad 1 · La unión hace la fuerza",
+          "desde": 6,
+          "hasta": 67
+        },
+        {
+          "titulo": "Unidad 2 · Emociones que sanan",
+          "desde": 68,
+          "hasta": 129
+        },
+        {
+          "titulo": "Unidad 3 · Coexistir en armonía",
+          "desde": 130,
+          "hasta": 189
+        },
+        {
+          "titulo": "Unidad 4 · Un mundo en movimiento",
+          "desde": 190,
+          "hasta": 237
+        },
+        {
+          "titulo": "Referencias bibliográficas",
+          "desde": 238,
+          "hasta": 240
+        }
+      ],
+      "oas": {
+        "len-5b-oa3": {
+          "desde": 8,
+          "hasta": 20,
+          "unidad": "Unidad 1 · La unión hace la fuerza",
+          "leccion": "Lección 1 · Fútbol y trabajo en equipo",
+          "subtemas": [
+            {
+              "titulo": "Lectura de la novela",
+              "pagina": 8
+            },
+            {
+              "titulo": "Cómo describir a un personaje",
+              "pagina": 18
+            }
+          ]
+        },
+        "len-5b-oa6": {
+          "desde": 24,
+          "hasta": 37,
+          "unidad": "Unidad 1 · La unión hace la fuerza",
+          "leccion": "Lección 2 · Jugar como niña",
+          "subtemas": [
+            {
+              "titulo": "Lectura del texto informativo",
+              "pagina": 24
+            },
+            {
+              "titulo": "Recursos gráficos y lectura de un reportaje",
+              "pagina": 33
+            }
+          ]
+        },
+        "len-5b-oa4": {
+          "desde": 104,
+          "hasta": 117,
+          "unidad": "Unidad 2 · Emociones que sanan",
+          "leccion": "Lección 6 · Vientos que arrasan",
+          "subtemas": [
+            {
+              "titulo": "Lectura y análisis del cuento",
+              "pagina": 104
+            },
+            {
+              "titulo": "Lenguaje figurado y comparación de textos",
+              "pagina": 113
+            }
+          ]
+        },
+        "len-5b-oa7": {
+          "desde": 166,
+          "hasta": 179,
+          "unidad": "Unidad 3 · Coexistir en armonía",
+          "leccion": "Lección 9 · Pueblos Originarios, Espíritu Verde",
+          "subtemas": [
+            {
+              "titulo": "Lectura de iniciativas que protegen el medioambiente",
+              "pagina": 166
+            },
+            {
+              "titulo": "Cómo comprender textos no literarios",
+              "pagina": 175
+            }
+          ]
+        },
+        "len-5b-oa5": {
+          "desde": 70,
+          "hasta": 83,
+          "unidad": "Unidad 2 · Emociones que sanan",
+          "leccion": "Lección 4 · Emociones en verso",
+          "subtemas": [
+            {
+              "titulo": "Lectura de poemas",
+              "pagina": 70
+            },
+            {
+              "titulo": "Rimas y figuras retóricas",
+              "pagina": 79
+            }
+          ]
+        },
+        "len-5b-oa14": {
+          "desde": 86,
+          "hasta": 103,
+          "unidad": "Unidad 2 · Emociones que sanan",
+          "leccion": "Lección 5 · Narrar para no olvidar",
+          "subtemas": [
+            {
+              "titulo": "Lectura de memorias",
+              "pagina": 86
+            },
+            {
+              "titulo": "Escribir una leyenda",
+              "pagina": 100
+            }
+          ]
+        },
+        "len-5b-oa15": {
+          "desde": 49,
+          "hasta": 55,
+          "unidad": "Unidad 1 · La unión hace la fuerza",
+          "leccion": "Lección 3 · Escribir un artículo informativo",
+          "subtemas": [
+            {
+              "titulo": "Lectura de un reportaje modelo",
+              "pagina": 49
+            },
+            {
+              "titulo": "Escribir un artículo informativo",
+              "pagina": 52
             }
           ]
         }

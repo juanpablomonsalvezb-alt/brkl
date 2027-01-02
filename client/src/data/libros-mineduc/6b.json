@@ -195,6 +195,271 @@
       }
     },
     {
+      "libroId": "his-6b-mineduc-2026",
+      "asignaturaSlug": "historia",
+      "titulo": "Texto del Estudiante · Historia, Geografía y Ciencias Sociales 6.º Básico",
+      "codigoMineduc": "HISSM26E6B",
+      "editorial": "Edición especial MINEDUC (SM)",
+      "pdfUrl": "https://pub-ad4fc10b506e4a40b982c72a01c4b1d2.r2.dev/libros-mineduc/6b/HISSM26E6B.pdf",
+      "enlaceOficial": "https://www.curriculumnacional.cl/recursos/historia-geografia-ciencias-sociales-6-basico-texto-estudiante",
+      "paginasTotales": 205,
+      "paginasImpresas": 201,
+      "desfase": 2,
+      "unidades": [
+        {
+          "titulo": "Unidad 1 · Organización política y derechos fundamentales en Chile",
+          "desde": 6,
+          "hasta": 45
+        },
+        {
+          "titulo": "Unidad 2 · Chile en el siglo XIX: Independencia, República y territorio",
+          "desde": 46,
+          "hasta": 97
+        },
+        {
+          "titulo": "Unidad 3 · Chile en el siglo XX: democracia, dictadura y transición",
+          "desde": 98,
+          "hasta": 145
+        },
+        {
+          "titulo": "Unidad 4 · Ambientes naturales y regiones de Chile",
+          "desde": 146,
+          "hasta": 189
+        },
+        {
+          "titulo": "Glosario, bibliografía y atlas",
+          "desde": 190,
+          "hasta": 200
+        }
+      ],
+      "oas": {
+        "his-6b-oa1": {
+          "desde": 50,
+          "hasta": 61,
+          "unidad": "Unidad 2 · Chile en el siglo XIX: Independencia, República y territorio",
+          "leccion": "Lección 1 · Antecedentes de la independencia",
+          "subtemas": [
+            {
+              "titulo": "Antecedentes internos",
+              "pagina": 50
+            },
+            {
+              "titulo": "Antecedentes externos y reacción de las colonias",
+              "pagina": 56
+            }
+          ]
+        },
+        "his-6b-oa2": {
+          "desde": 62,
+          "hasta": 69,
+          "unidad": "Unidad 2 · Chile en el siglo XIX: Independencia, República y territorio",
+          "leccion": "Lección 1 · Proceso de independencia de Chile",
+          "subtemas": [
+            {
+              "titulo": "Patria Vieja y Reconquista",
+              "pagina": 62
+            },
+            {
+              "titulo": "La Patria Nueva y cierre de la lección",
+              "pagina": 66
+            }
+          ]
+        },
+        "his-6b-oa3": {
+          "desde": 70,
+          "hasta": 83,
+          "unidad": "Unidad 2 · Chile en el siglo XIX: Independencia, República y territorio",
+          "leccion": "Lección 2 · Organización del Estado",
+          "subtemas": [
+            {
+              "titulo": "Visiones en torno a la organización del Estado",
+              "pagina": 70
+            },
+            {
+              "titulo": "Las reformas liberales",
+              "pagina": 78
+            }
+          ]
+        },
+        "his-6b-oa5": {
+          "desde": 84,
+          "hasta": 93,
+          "unidad": "Unidad 2 · Chile en el siglo XIX: Independencia, República y territorio",
+          "leccion": "Lección 2 · Ocupación del territorio",
+          "subtemas": [
+            {
+              "titulo": "Conformación del territorio chileno",
+              "pagina": 84
+            },
+            {
+              "titulo": "Los pueblos originarios hoy y sus reivindicaciones",
+              "pagina": 90
+            }
+          ]
+        },
+        "his-6b-oa7": {
+          "desde": 102,
+          "hasta": 121,
+          "unidad": "Unidad 3 · Chile en el siglo XX: democracia, dictadura y transición",
+          "leccion": "Lección 1 · Democratización y desarrollo social en el siglo XX chileno",
+          "subtemas": [
+            {
+              "titulo": "La sociedad chilena a inicios del siglo XX",
+              "pagina": 102
+            },
+            {
+              "titulo": "Ampliación social del Estado y de la participación",
+              "pagina": 110
+            },
+            {
+              "titulo": "Ampliación del voto en el siglo XX",
+              "pagina": 118
+            }
+          ]
+        },
+        "his-6b-oa8": {
+          "desde": 122,
+          "hasta": 137,
+          "unidad": "Unidad 3 · Chile en el siglo XX: democracia, dictadura y transición",
+          "leccion": "Lección 2 · Quiebre y recuperación de la democracia en Chile",
+          "subtemas": [
+            {
+              "titulo": "Contexto previo y golpe de Estado",
+              "pagina": 122
+            },
+            {
+              "titulo": "Transformaciones de la dictadura",
+              "pagina": 128
+            },
+            {
+              "titulo": "Violación de derechos humanos en dictadura",
+              "pagina": 132
+            },
+            {
+              "titulo": "Recuperación y transición a la democracia",
+              "pagina": 136
+            }
+          ]
+        },
+        "his-6b-oa9": {
+          "desde": 136,
+          "hasta": 141,
+          "unidad": "Unidad 3 · Chile en el siglo XX: democracia, dictadura y transición",
+          "leccion": "Lección 2 · Chile en el paso del siglo XX al siglo XXI",
+          "subtemas": [
+            {
+              "titulo": "Recuperación y transición a la democracia",
+              "pagina": 136
+            },
+            {
+              "titulo": "Chile en el paso del siglo XX al siglo XXI",
+              "pagina": 138
+            }
+          ]
+        },
+        "his-6b-oa12": {
+          "desde": 150,
+          "hasta": 169,
+          "unidad": "Unidad 4 · Ambientes naturales y regiones de Chile",
+          "leccion": "Lección 1 · Territorio y ambientes naturales de Chile",
+          "subtemas": [
+            {
+              "titulo": "Localización del territorio chileno",
+              "pagina": 150
+            },
+            {
+              "titulo": "Ambientes naturales de Chile",
+              "pagina": 158
+            }
+          ]
+        },
+        "his-6b-oa11": {
+          "desde": 170,
+          "hasta": 185,
+          "unidad": "Unidad 4 · Ambientes naturales y regiones de Chile",
+          "leccion": "Lección 2 · Regiones de Chile",
+          "subtemas": [
+            {
+              "titulo": "Las regiones y sus características físicas",
+              "pagina": 170
+            },
+            {
+              "titulo": "Población y pueblos originarios",
+              "pagina": 176
+            },
+            {
+              "titulo": "Características económicas",
+              "pagina": 180
+            }
+          ]
+        },
+        "his-6b-oa16": {
+          "desde": 10,
+          "hasta": 15,
+          "unidad": "Unidad 1 · Organización política y derechos fundamentales en Chile",
+          "leccion": "Lección 1 · Constitución Política",
+          "subtemas": [
+            {
+              "titulo": "Bases de la organización política",
+              "pagina": 10
+            },
+            {
+              "titulo": "Constitución Política y organización democrática",
+              "pagina": 14
+            }
+          ]
+        },
+        "his-6b-oa15": {
+          "desde": 14,
+          "hasta": 25,
+          "unidad": "Unidad 1 · Organización política y derechos fundamentales en Chile",
+          "leccion": "Lección 1 · Organización democrática de Chile",
+          "subtemas": [
+            {
+              "titulo": "Constitución y división de poderes",
+              "pagina": 14
+            },
+            {
+              "titulo": "Representación y participación ciudadana",
+              "pagina": 18
+            }
+          ]
+        },
+        "his-6b-oa17": {
+          "desde": 26,
+          "hasta": 33,
+          "unidad": "Unidad 1 · Organización política y derechos fundamentales en Chile",
+          "leccion": "Lección 2 · Derechos de las personas",
+          "subtemas": [
+            {
+              "titulo": "Los derechos fundamentales",
+              "pagina": 26
+            },
+            {
+              "titulo": "Derechos de la niñez y su protección",
+              "pagina": 30
+            }
+          ]
+        },
+        "his-6b-oa18": {
+          "desde": 34,
+          "hasta": 41,
+          "unidad": "Unidad 1 · Organización política y derechos fundamentales en Chile",
+          "leccion": "Lección 2 · Deberes y responsabilidades",
+          "subtemas": [
+            {
+              "titulo": "Deberes y responsabilidades de las personas",
+              "pagina": 34
+            },
+            {
+              "titulo": "Conecto con el medioambiente",
+              "pagina": 36
+            }
+          ]
+        }
+      }
+    },
+    {
       "libroId": "ing-6b-mineduc-2026",
       "asignaturaSlug": "ingles",
       "titulo": "Student's Book · English 6.º Básico",
