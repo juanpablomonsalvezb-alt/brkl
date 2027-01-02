@@ -2,6 +2,7 @@ import { useState } from "react";
 import { useQuery, useQueryClient } from "@tanstack/react-query";
 import { Link } from "wouter";
 import { TIPO_ARCHIVO_PREGUNTAS, type AsignaturaContenido, type ResultadoMapa, type RevisionPreguntas } from "@shared/contenido";
+import AvanceContenido from "@/components/vortice/AvanceContenido";
 import "./vortice-editorial.css";
 
 const API = "/api/admin/contenido";
@@ -115,8 +116,10 @@ export default function ContenidoAdmin() {
         <header className="space-y-2">
           <Link href="/vortice/admin" className="underline">Volver a administración</Link>
           <h1 className="text-3xl">Contenido de Vórtice</h1>
-          <p>Qué tiene cada asignatura y qué falta cargar. En negrita, lo incompleto.</p>
+          <p>Qué tiene cada lección y qué falta cargar.</p>
         </header>
+
+        {filas.length > 0 && <AvanceContenido filas={filas} />}
 
         <section aria-labelledby="cargar" className="vx-card space-y-4">
           <h2 id="cargar" className="text-xl">Cargar contenido de estudio</h2>
@@ -180,7 +183,8 @@ export default function ContenidoAdmin() {
         )}
 
         <section aria-labelledby="estado" className="space-y-3">
-          <h2 id="estado" className="text-xl">Estado por curso</h2>
+          <h2 id="estado" className="text-xl">Totales por asignatura</h2>
+          <p>En negrita, lo incompleto.</p>
           {estado.isLoading ? <p>Cargando…</p> : filas.length === 0 ? <p>Todavía no hay lecciones cargadas.</p> : (
             <div className="overflow-x-auto" tabIndex={0} role="region" aria-labelledby="estado">
               <table className="w-full text-left">
